@@ -1,0 +1,10 @@
+,C1,C2,C3,C4,C5,C6,C7,C8,C9,C10,C11
+cap0.5x_atp0.5x,False,False,True,True,True,True,False,False,False,False,True
+cap0.5x_atp1.5x,False,False,True,True,True,True,False,False,False,False,True
+cap0.5x_atp1x,False,False,True,True,True,True,False,False,False,False,True
+cap1.5x_atp0.5x,True,True,True,True,True,True,True,True,False,False,True
+cap1.5x_atp1.5x,True,True,True,True,True,True,True,True,True,False,True
+cap1.5x_atp1x,True,True,True,True,True,True,True,True,True,False,True
+cap1x_atp0.5x,True,True,True,True,True,True,True,True,True,True,True
+cap1x_atp1.5x,True,True,True,True,True,True,True,True,True,False,True
+cap1x_atp1x,True,True,True,True,True,True,True,True,True,True,True

@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.vscode/
+
+# Generated model variants and simulation outputs (reproducible, large)
+runtime/data/M_Subtilisin_*/
+runtime/data/M_Lys/
+runtime/data/sensitivity_models/
+runtime/outputs/
+
+# Sensitivity sweep run artifacts (bulky per-task CSVs live under runtime/outputs/)
+# sensitivity/results/ is kept: it holds only the small final summary tables and figures

@@ -1,0 +1,1501 @@
+bsu,gene_name,definition,pathway_id,pathway_name
+BSU13890,PTS system-glucose-specific transporter subunit EIICBA,,bsu00010,Glycolysis / Gluconeogenesis
+BSU13890,PTS system-glucose-specific transporter subunit EIICBA,,bsu00520,Amino sugar and nucleotide sugar metabolism
+BSU13890,PTS system-glucose-specific transporter subunit EIICBA,,bsu01100,Metabolic pathways
+BSU13890,PTS system-glucose-specific transporter subunit EIICBA,,bsu02060,Phosphotransferase system (PTS)
+BSU38170,quinol oxidase subunit 2,,bsu00190,Oxidative phosphorylation
+BSU38170,quinol oxidase subunit 2,,bsu01100,Metabolic pathways
+BSU38160,quinol oxidase subunit 1,,bsu00190,Oxidative phosphorylation
+BSU38160,quinol oxidase subunit 1,,bsu01100,Metabolic pathways
+BSU38150,quinol oxidase subunit 3,,bsu00190,Oxidative phosphorylation
+BSU38150,quinol oxidase subunit 3,,bsu01100,Metabolic pathways
+BSU38140,quinol oxidase subunit 4,,bsu00190,Oxidative phosphorylation
+BSU38140,quinol oxidase subunit 4,,bsu01100,Metabolic pathways
+BSU14890,cytochrome c oxidase subunit 2,,bsu00190,Oxidative phosphorylation
+BSU14890,cytochrome c oxidase subunit 2,,bsu01100,Metabolic pathways
+BSU14900,cytochrome c oxidase subunit 1,,bsu00190,Oxidative phosphorylation
+BSU14900,cytochrome c oxidase subunit 1,,bsu01100,Metabolic pathways
+BSU14910,cytochrome c oxidase subunit 3,,bsu00190,Oxidative phosphorylation
+BSU14910,cytochrome c oxidase subunit 3,,bsu01100,Metabolic pathways
+BSU14920,cytochrome c oxidase subunit 4B,,bsu00190,Oxidative phosphorylation
+BSU14920,cytochrome c oxidase subunit 4B,,bsu01100,Metabolic pathways
+BSU14930,cytochrome c oxidase assembly factor CtaG,,Unclassified,Unclassified
+BSU15580,sulfate permease CysP,,Unclassified,Unclassified
+BSU12840,low-affinity inorganic phosphate transporter,,Unclassified,Unclassified
+BSU13300,magnesium transporter MgtE,,Unclassified,Unclassified
+BSU01630,iron-uptake system-binding protein,,Unclassified,Unclassified
+BSU01620,iron-uptake system permease protein FeuB,,Unclassified,Unclassified
+BSU01610,iron-uptake system permease protein FeuC,,Unclassified,Unclassified
+BSU32940,siderophore transport system ATP-binding protein YusV,,Unclassified,Unclassified
+BSU30770,manganese-binding lipoprotein MntA,,bsu02010,ABC transporters
+BSU30760,manganese transport system ATP-binding protein MntB,,bsu02010,ABC transporters
+BSU30750,manganese transport system membrane protein MntC,,bsu02010,ABC transporters
+BSU30740,manganese transport system membrane protein MntD,,bsu02010,ABC transporters
+BSU02850,zinc transport system zinc-binding lipoprotein AdcA,,bsu02010,ABC transporters
+BSU02870,zinc transport system permease protein AdcB,,bsu02010,ABC transporters
+BSU02860,zinc transport system ATP-binding protein AdcC,,bsu02010,ABC transporters
+BSU07920,cation exchanger YfkE,,Unclassified,Unclassified
+BSU14210,MscS family protein YkuT,,Unclassified,Unclassified
+BSU13900,phosphocarrier protein HPr,,bsu02060,Phosphotransferase system (PTS)
+BSU13910,phosphoenolpyruvate-protein phosphotransferase,,bsu02060,Phosphotransferase system (PTS)
+BSU09290,glycerol kinase,,bsu00561,Glycerolipid metabolism
+BSU09290,glycerol kinase,,bsu01100,Metabolic pathways
+BSU09290,glycerol kinase,,bsu01110,Biosynthesis of secondary metabolites
+BSU31350,glucose-6-phosphate isomerase,,bsu00010,Glycolysis / Gluconeogenesis
+BSU31350,glucose-6-phosphate isomerase,,bsu00030,Pentose phosphate pathway
+BSU31350,glucose-6-phosphate isomerase,,bsu00500,Starch and sucrose metabolism
+BSU31350,glucose-6-phosphate isomerase,,bsu00520,Amino sugar and nucleotide sugar metabolism
+BSU31350,glucose-6-phosphate isomerase,,bsu01100,Metabolic pathways
+BSU31350,glucose-6-phosphate isomerase,,bsu01110,Biosynthesis of secondary metabolites
+BSU31350,glucose-6-phosphate isomerase,,bsu01120,Microbial metabolism in diverse environments
+BSU31350,glucose-6-phosphate isomerase,,bsu01200,Carbon metabolism
+BSU31350,glucose-6-phosphate isomerase,,bsu01250,Biosynthesis of nucleotide sugars
+BSU29190,6-phosphofructokinase,,bsu00010,Glycolysis / Gluconeogenesis
+BSU29190,6-phosphofructokinase,,bsu00030,Pentose phosphate pathway
+BSU29190,6-phosphofructokinase,,bsu00051,Fructose and mannose metabolism
+BSU29190,6-phosphofructokinase,,bsu00052,Galactose metabolism
+BSU29190,6-phosphofructokinase,,bsu00680,Methane metabolism
+BSU29190,6-phosphofructokinase,,bsu01100,Metabolic pathways
+BSU29190,6-phosphofructokinase,,bsu01110,Biosynthesis of secondary metabolites
+BSU29190,6-phosphofructokinase,,bsu01120,Microbial metabolism in diverse environments
+BSU29190,6-phosphofructokinase,,bsu01200,Carbon metabolism
+BSU29190,6-phosphofructokinase,,bsu01230,Biosynthesis of amino acids
+BSU29190,6-phosphofructokinase,,bsu03018,RNA degradation
+BSU37120,fructose-bisphosphate aldolase,,bsu00010,Glycolysis / Gluconeogenesis
+BSU37120,fructose-bisphosphate aldolase,,bsu00030,Pentose phosphate pathway
+BSU37120,fructose-bisphosphate aldolase,,bsu00051,Fructose and mannose metabolism
+BSU37120,fructose-bisphosphate aldolase,,bsu00680,Methane metabolism
+BSU37120,fructose-bisphosphate aldolase,,bsu00710,Carbon fixation by Calvin cycle
+BSU37120,fructose-bisphosphate aldolase,,bsu01100,Metabolic pathways
+BSU37120,fructose-bisphosphate aldolase,,bsu01110,Biosynthesis of secondary metabolites
+BSU37120,fructose-bisphosphate aldolase,,bsu01120,Microbial metabolism in diverse environments
+BSU37120,fructose-bisphosphate aldolase,,bsu01200,Carbon metabolism
+BSU37120,fructose-bisphosphate aldolase,,bsu01230,Biosynthesis of amino acids
+BSU33920,triosephosphate isomerase,,bsu00010,Glycolysis / Gluconeogenesis
+BSU33920,triosephosphate isomerase,,bsu00051,Fructose and mannose metabolism
+BSU33920,triosephosphate isomerase,,bsu00562,Inositol phosphate metabolism
+BSU33920,triosephosphate isomerase,,bsu00710,Carbon fixation by Calvin cycle
+BSU33920,triosephosphate isomerase,,bsu01100,Metabolic pathways
+BSU33920,triosephosphate isomerase,,bsu01110,Biosynthesis of secondary metabolites
+BSU33920,triosephosphate isomerase,,bsu01120,Microbial metabolism in diverse environments
+BSU33920,triosephosphate isomerase,,bsu01200,Carbon metabolism
+BSU33920,triosephosphate isomerase,,bsu01230,Biosynthesis of amino acids
+BSU33940,glyceraldehyde-3-phosphate dehydrogenase 1,,bsu00010,Glycolysis / Gluconeogenesis
+BSU33940,glyceraldehyde-3-phosphate dehydrogenase 1,,bsu00710,Carbon fixation by Calvin cycle
+BSU33940,glyceraldehyde-3-phosphate dehydrogenase 1,,bsu01100,Metabolic pathways
+BSU33940,glyceraldehyde-3-phosphate dehydrogenase 1,,bsu01110,Biosynthesis of secondary metabolites
+BSU33940,glyceraldehyde-3-phosphate dehydrogenase 1,,bsu01120,Microbial metabolism in diverse environments
+BSU33940,glyceraldehyde-3-phosphate dehydrogenase 1,,bsu01200,Carbon metabolism
+BSU33940,glyceraldehyde-3-phosphate dehydrogenase 1,,bsu01230,Biosynthesis of amino acids
+BSU33930,phosphoglycerate kinase,,bsu00010,Glycolysis / Gluconeogenesis
+BSU33930,phosphoglycerate kinase,,bsu00710,Carbon fixation by Calvin cycle
+BSU33930,phosphoglycerate kinase,,bsu01100,Metabolic pathways
+BSU33930,phosphoglycerate kinase,,bsu01110,Biosynthesis of secondary metabolites
+BSU33930,phosphoglycerate kinase,,bsu01120,Microbial metabolism in diverse environments
+BSU33930,phosphoglycerate kinase,,bsu01200,Carbon metabolism
+BSU33930,phosphoglycerate kinase,,bsu01230,Biosynthesis of amino acids
+BSU33910,2,,bsu00010,Glycolysis / Gluconeogenesis
+BSU33910,2,,bsu00260,"Glycine, serine and threonine metabolism"
+BSU33910,2,,bsu00680,Methane metabolism
+BSU33910,2,,bsu01100,Metabolic pathways
+BSU33910,2,,bsu01110,Biosynthesis of secondary metabolites
+BSU33910,2,,bsu01120,Microbial metabolism in diverse environments
+BSU33910,2,,bsu01200,Carbon metabolism
+BSU33910,2,,bsu01230,Biosynthesis of amino acids
+BSU33900,enolase,,bsu00010,Glycolysis / Gluconeogenesis
+BSU33900,enolase,,bsu00680,Methane metabolism
+BSU33900,enolase,,bsu01100,Metabolic pathways
+BSU33900,enolase,,bsu01110,Biosynthesis of secondary metabolites
+BSU33900,enolase,,bsu01120,Microbial metabolism in diverse environments
+BSU33900,enolase,,bsu01200,Carbon metabolism
+BSU33900,enolase,,bsu01230,Biosynthesis of amino acids
+BSU33900,enolase,,bsu03018,RNA degradation
+BSU14580,pyruvate dehydrogenase E1 component subunit alpha,,bsu00010,Glycolysis / Gluconeogenesis
+BSU14580,pyruvate dehydrogenase E1 component subunit alpha,,bsu00020,Citrate cycle (TCA cycle)
+BSU14580,pyruvate dehydrogenase E1 component subunit alpha,,bsu00620,Pyruvate metabolism
+BSU14580,pyruvate dehydrogenase E1 component subunit alpha,,bsu00785,Lipoic acid metabolism
+BSU14580,pyruvate dehydrogenase E1 component subunit alpha,,bsu01100,Metabolic pathways
+BSU14580,pyruvate dehydrogenase E1 component subunit alpha,,bsu01110,Biosynthesis of secondary metabolites
+BSU14580,pyruvate dehydrogenase E1 component subunit alpha,,bsu01120,Microbial metabolism in diverse environments
+BSU14580,pyruvate dehydrogenase E1 component subunit alpha,,bsu01200,Carbon metabolism
+BSU14580,pyruvate dehydrogenase E1 component subunit alpha,,bsu01210,2-Oxocarboxylic acid metabolism
+BSU14590,pyruvate dehydrogenase E1 component subunit beta,,bsu00010,Glycolysis / Gluconeogenesis
+BSU14590,pyruvate dehydrogenase E1 component subunit beta,,bsu00020,Citrate cycle (TCA cycle)
+BSU14590,pyruvate dehydrogenase E1 component subunit beta,,bsu00620,Pyruvate metabolism
+BSU14590,pyruvate dehydrogenase E1 component subunit beta,,bsu00785,Lipoic acid metabolism
+BSU14590,pyruvate dehydrogenase E1 component subunit beta,,bsu01100,Metabolic pathways
+BSU14590,pyruvate dehydrogenase E1 component subunit beta,,bsu01110,Biosynthesis of secondary metabolites
+BSU14590,pyruvate dehydrogenase E1 component subunit beta,,bsu01120,Microbial metabolism in diverse environments
+BSU14590,pyruvate dehydrogenase E1 component subunit beta,,bsu01200,Carbon metabolism
+BSU14590,pyruvate dehydrogenase E1 component subunit beta,,bsu01210,2-Oxocarboxylic acid metabolism
+BSU14600,dihydrolipoyllysine-residue acetyltransferase component of pyruvate dehydrogenase complex,,bsu00010,Glycolysis / Gluconeogenesis
+BSU14600,dihydrolipoyllysine-residue acetyltransferase component of pyruvate dehydrogenase complex,,bsu00020,Citrate cycle (TCA cycle)
+BSU14600,dihydrolipoyllysine-residue acetyltransferase component of pyruvate dehydrogenase complex,,bsu00620,Pyruvate metabolism
+BSU14600,dihydrolipoyllysine-residue acetyltransferase component of pyruvate dehydrogenase complex,,bsu00785,Lipoic acid metabolism
+BSU14600,dihydrolipoyllysine-residue acetyltransferase component of pyruvate dehydrogenase complex,,bsu01100,Metabolic pathways
+BSU14600,dihydrolipoyllysine-residue acetyltransferase component of pyruvate dehydrogenase complex,,bsu01110,Biosynthesis of secondary metabolites
+BSU14600,dihydrolipoyllysine-residue acetyltransferase component of pyruvate dehydrogenase complex,,bsu01120,Microbial metabolism in diverse environments
+BSU14600,dihydrolipoyllysine-residue acetyltransferase component of pyruvate dehydrogenase complex,,bsu01200,Carbon metabolism
+BSU14600,dihydrolipoyllysine-residue acetyltransferase component of pyruvate dehydrogenase complex,,bsu01210,2-Oxocarboxylic acid metabolism
+BSU14610,dihydrolipoyl dehydrogenase,,bsu00010,Glycolysis / Gluconeogenesis
+BSU14610,dihydrolipoyl dehydrogenase,,bsu00020,Citrate cycle (TCA cycle)
+BSU14610,dihydrolipoyl dehydrogenase,,bsu00260,"Glycine, serine and threonine metabolism"
+BSU14610,dihydrolipoyl dehydrogenase,,bsu00280,"Valine, leucine and isoleucine degradation"
+BSU14610,dihydrolipoyl dehydrogenase,,bsu00310,Lysine degradation
+BSU14610,dihydrolipoyl dehydrogenase,,bsu00380,Tryptophan metabolism
+BSU14610,dihydrolipoyl dehydrogenase,,bsu00620,Pyruvate metabolism
+BSU14610,dihydrolipoyl dehydrogenase,,bsu00630,Glyoxylate and dicarboxylate metabolism
+BSU14610,dihydrolipoyl dehydrogenase,,bsu00640,Propanoate metabolism
+BSU14610,dihydrolipoyl dehydrogenase,,bsu00670,One carbon pool by folate
+BSU14610,dihydrolipoyl dehydrogenase,,bsu00785,Lipoic acid metabolism
+BSU14610,dihydrolipoyl dehydrogenase,,bsu01100,Metabolic pathways
+BSU14610,dihydrolipoyl dehydrogenase,,bsu01110,Biosynthesis of secondary metabolites
+BSU14610,dihydrolipoyl dehydrogenase,,bsu01120,Microbial metabolism in diverse environments
+BSU14610,dihydrolipoyl dehydrogenase,,bsu01200,Carbon metabolism
+BSU14610,dihydrolipoyl dehydrogenase,,bsu01210,2-Oxocarboxylic acid metabolism
+BSU14610,dihydrolipoyl dehydrogenase,,bsu01240,Biosynthesis of cofactors
+BSU37660,phosphate acetyltransferase,,bsu00430,Taurine and hypotaurine metabolism
+BSU37660,phosphate acetyltransferase,,bsu00620,Pyruvate metabolism
+BSU37660,phosphate acetyltransferase,,bsu00640,Propanoate metabolism
+BSU37660,phosphate acetyltransferase,,bsu00680,Methane metabolism
+BSU37660,phosphate acetyltransferase,,bsu00720,Other carbon fixation pathways
+BSU37660,phosphate acetyltransferase,,bsu01100,Metabolic pathways
+BSU37660,phosphate acetyltransferase,,bsu01120,Microbial metabolism in diverse environments
+BSU37660,phosphate acetyltransferase,,bsu01200,Carbon metabolism
+BSU29470,acetate kinase,,bsu00430,Taurine and hypotaurine metabolism
+BSU29470,acetate kinase,,bsu00620,Pyruvate metabolism
+BSU29470,acetate kinase,,bsu00640,Propanoate metabolism
+BSU29470,acetate kinase,,bsu00680,Methane metabolism
+BSU29470,acetate kinase,,bsu00720,Other carbon fixation pathways
+BSU29470,acetate kinase,,bsu01100,Metabolic pathways
+BSU29470,acetate kinase,,bsu01120,Microbial metabolism in diverse environments
+BSU29470,acetate kinase,,bsu01200,Carbon metabolism
+BSU23850,glucose-6-phosphate 1-dehydrogenase,,bsu00030,Pentose phosphate pathway
+BSU23850,glucose-6-phosphate 1-dehydrogenase,,bsu00480,Glutathione metabolism
+BSU23850,glucose-6-phosphate 1-dehydrogenase,,bsu01100,Metabolic pathways
+BSU23850,glucose-6-phosphate 1-dehydrogenase,,bsu01110,Biosynthesis of secondary metabolites
+BSU23850,glucose-6-phosphate 1-dehydrogenase,,bsu01120,Microbial metabolism in diverse environments
+BSU23850,glucose-6-phosphate 1-dehydrogenase,,bsu01200,Carbon metabolism
+BSU23860,6-phosphogluconate dehydrogenase,,bsu00030,Pentose phosphate pathway
+BSU23860,6-phosphogluconate dehydrogenase,,bsu00480,Glutathione metabolism
+BSU23860,6-phosphogluconate dehydrogenase,,bsu01100,Metabolic pathways
+BSU23860,6-phosphogluconate dehydrogenase,,bsu01110,Biosynthesis of secondary metabolites
+BSU23860,6-phosphogluconate dehydrogenase,,bsu01120,Microbial metabolism in diverse environments
+BSU23860,6-phosphogluconate dehydrogenase,,bsu01200,Carbon metabolism
+BSU36920,sugar phosphate isomerase YwlF,,bsu00030,Pentose phosphate pathway
+BSU36920,sugar phosphate isomerase YwlF,,bsu00051,Fructose and mannose metabolism
+BSU36920,sugar phosphate isomerase YwlF,,bsu00710,Carbon fixation by Calvin cycle
+BSU36920,sugar phosphate isomerase YwlF,,bsu01100,Metabolic pathways
+BSU36920,sugar phosphate isomerase YwlF,,bsu01110,Biosynthesis of secondary metabolites
+BSU36920,sugar phosphate isomerase YwlF,,bsu01120,Microbial metabolism in diverse environments
+BSU36920,sugar phosphate isomerase YwlF,,bsu01200,Carbon metabolism
+BSU36920,sugar phosphate isomerase YwlF,,bsu01230,Biosynthesis of amino acids
+BSU15790,ribulose-phosphate 3-epimerase,,bsu00030,Pentose phosphate pathway
+BSU15790,ribulose-phosphate 3-epimerase,,bsu00040,Pentose and glucuronate interconversions
+BSU15790,ribulose-phosphate 3-epimerase,,bsu00710,Carbon fixation by Calvin cycle
+BSU15790,ribulose-phosphate 3-epimerase,,bsu01100,Metabolic pathways
+BSU15790,ribulose-phosphate 3-epimerase,,bsu01110,Biosynthesis of secondary metabolites
+BSU15790,ribulose-phosphate 3-epimerase,,bsu01120,Microbial metabolism in diverse environments
+BSU15790,ribulose-phosphate 3-epimerase,,bsu01200,Carbon metabolism
+BSU15790,ribulose-phosphate 3-epimerase,,bsu01230,Biosynthesis of amino acids
+BSU17890,transketolase,,bsu00030,Pentose phosphate pathway
+BSU17890,transketolase,,bsu00710,Carbon fixation by Calvin cycle
+BSU17890,transketolase,,bsu01100,Metabolic pathways
+BSU17890,transketolase,,bsu01110,Biosynthesis of secondary metabolites
+BSU17890,transketolase,,bsu01120,Microbial metabolism in diverse environments
+BSU17890,transketolase,,bsu01200,Carbon metabolism
+BSU17890,transketolase,,bsu01230,Biosynthesis of amino acids
+BSU37110,transaldolase,,bsu00030,Pentose phosphate pathway
+BSU37110,transaldolase,,bsu00710,Carbon fixation by Calvin cycle
+BSU37110,transaldolase,,bsu01100,Metabolic pathways
+BSU37110,transaldolase,,bsu01110,Biosynthesis of secondary metabolites
+BSU37110,transaldolase,,bsu01120,Microbial metabolism in diverse environments
+BSU37110,transaldolase,,bsu01200,Carbon metabolism
+BSU37110,transaldolase,,bsu01230,Biosynthesis of amino acids
+BSU29140,citrate synthase 2,,bsu00020,Citrate cycle (TCA cycle)
+BSU29140,citrate synthase 2,,bsu00630,Glyoxylate and dicarboxylate metabolism
+BSU29140,citrate synthase 2,,bsu00640,Propanoate metabolism
+BSU29140,citrate synthase 2,,bsu01100,Metabolic pathways
+BSU29140,citrate synthase 2,,bsu01110,Biosynthesis of secondary metabolites
+BSU29140,citrate synthase 2,,bsu01120,Microbial metabolism in diverse environments
+BSU29140,citrate synthase 2,,bsu01200,Carbon metabolism
+BSU29140,citrate synthase 2,,bsu01210,2-Oxocarboxylic acid metabolism
+BSU29140,citrate synthase 2,,bsu01230,Biosynthesis of amino acids
+BSU18000,aconitate hydratase,,bsu00020,Citrate cycle (TCA cycle)
+BSU18000,aconitate hydratase,,bsu00630,Glyoxylate and dicarboxylate metabolism
+BSU18000,aconitate hydratase,,bsu00640,Propanoate metabolism
+BSU18000,aconitate hydratase,,bsu00720,Other carbon fixation pathways
+BSU18000,aconitate hydratase,,bsu01100,Metabolic pathways
+BSU18000,aconitate hydratase,,bsu01110,Biosynthesis of secondary metabolites
+BSU18000,aconitate hydratase,,bsu01120,Microbial metabolism in diverse environments
+BSU18000,aconitate hydratase,,bsu01200,Carbon metabolism
+BSU18000,aconitate hydratase,,bsu01210,2-Oxocarboxylic acid metabolism
+BSU18000,aconitate hydratase,,bsu01230,Biosynthesis of amino acids
+BSU29130,isocitrate dehydrogenase,,bsu00020,Citrate cycle (TCA cycle)
+BSU29130,isocitrate dehydrogenase,,bsu00480,Glutathione metabolism
+BSU29130,isocitrate dehydrogenase,,bsu00720,Other carbon fixation pathways
+BSU29130,isocitrate dehydrogenase,,bsu01100,Metabolic pathways
+BSU29130,isocitrate dehydrogenase,,bsu01110,Biosynthesis of secondary metabolites
+BSU29130,isocitrate dehydrogenase,,bsu01120,Microbial metabolism in diverse environments
+BSU29130,isocitrate dehydrogenase,,bsu01200,Carbon metabolism
+BSU29130,isocitrate dehydrogenase,,bsu01210,2-Oxocarboxylic acid metabolism
+BSU29130,isocitrate dehydrogenase,,bsu01230,Biosynthesis of amino acids
+BSU29130,isocitrate dehydrogenase,,bsu04146,Peroxisome
+BSU33040,fumarate hydratase class II,,bsu00020,Citrate cycle (TCA cycle)
+BSU33040,fumarate hydratase class II,,bsu00620,Pyruvate metabolism
+BSU33040,fumarate hydratase class II,,bsu00720,Other carbon fixation pathways
+BSU33040,fumarate hydratase class II,,bsu01100,Metabolic pathways
+BSU33040,fumarate hydratase class II,,bsu01110,Biosynthesis of secondary metabolites
+BSU33040,fumarate hydratase class II,,bsu01120,Microbial metabolism in diverse environments
+BSU33040,fumarate hydratase class II,,bsu01200,Carbon metabolism
+BSU29120,malate dehydrogenase,,bsu00020,Citrate cycle (TCA cycle)
+BSU29120,malate dehydrogenase,,bsu00270,Cysteine and methionine metabolism
+BSU29120,malate dehydrogenase,,bsu00620,Pyruvate metabolism
+BSU29120,malate dehydrogenase,,bsu00630,Glyoxylate and dicarboxylate metabolism
+BSU29120,malate dehydrogenase,,bsu00680,Methane metabolism
+BSU29120,malate dehydrogenase,,bsu00710,Carbon fixation by Calvin cycle
+BSU29120,malate dehydrogenase,,bsu00720,Other carbon fixation pathways
+BSU29120,malate dehydrogenase,,bsu01100,Metabolic pathways
+BSU29120,malate dehydrogenase,,bsu01110,Biosynthesis of secondary metabolites
+BSU29120,malate dehydrogenase,,bsu01120,Microbial metabolism in diverse environments
+BSU29120,malate dehydrogenase,,bsu01200,Carbon metabolism
+BSU23550,NAD-dependent malic enzyme 1,,bsu00620,Pyruvate metabolism
+BSU23550,NAD-dependent malic enzyme 1,,bsu01200,Carbon metabolism
+BSU23550,NAD-dependent malic enzyme 1,,bsu02020,Two-component system
+BSU00510,ribose-phosphate pyrophosphokinase,,bsu00030,Pentose phosphate pathway
+BSU00510,ribose-phosphate pyrophosphokinase,,bsu00230,Purine metabolism
+BSU00510,ribose-phosphate pyrophosphokinase,,bsu01100,Metabolic pathways
+BSU00510,ribose-phosphate pyrophosphokinase,,bsu01110,Biosynthesis of secondary metabolites
+BSU00510,ribose-phosphate pyrophosphokinase,,bsu01120,Microbial metabolism in diverse environments
+BSU00510,ribose-phosphate pyrophosphokinase,,bsu01200,Carbon metabolism
+BSU00510,ribose-phosphate pyrophosphokinase,,bsu01230,Biosynthesis of amino acids
+BSU06490,amidophosphoribosyltransferase,,bsu00230,Purine metabolism
+BSU06490,amidophosphoribosyltransferase,,bsu00250,"Alanine, aspartate and glutamate metabolism"
+BSU06490,amidophosphoribosyltransferase,,bsu01100,Metabolic pathways
+BSU06490,amidophosphoribosyltransferase,,bsu01110,Biosynthesis of secondary metabolites
+BSU06530,phosphoribosylamine--glycine ligase,,bsu00230,Purine metabolism
+BSU06530,phosphoribosylamine--glycine ligase,,bsu01100,Metabolic pathways
+BSU06530,phosphoribosylamine--glycine ligase,,bsu01110,Biosynthesis of secondary metabolites
+BSU06510,phosphoribosylglycinamide formyltransferase,,bsu00230,Purine metabolism
+BSU06510,phosphoribosylglycinamide formyltransferase,,bsu00670,One carbon pool by folate
+BSU06510,phosphoribosylglycinamide formyltransferase,,bsu01100,Metabolic pathways
+BSU06510,phosphoribosylglycinamide formyltransferase,,bsu01110,Biosynthesis of secondary metabolites
+BSU06480,phosphoribosylformylglycinamidine synthase,,bsu00230,Purine metabolism
+BSU06480,phosphoribosylformylglycinamidine synthase,,bsu01100,Metabolic pathways
+BSU06480,phosphoribosylformylglycinamidine synthase,,bsu01110,Biosynthesis of secondary metabolites
+BSU06470,phosphoribosylformylglycinamidine synthase,,bsu00220,Arginine biosynthesis
+BSU06470,phosphoribosylformylglycinamidine synthase,,bsu00230,Purine metabolism
+BSU06470,phosphoribosylformylglycinamidine synthase,,bsu00250,"Alanine, aspartate and glutamate metabolism"
+BSU06470,phosphoribosylformylglycinamidine synthase,,bsu00470,D-Amino acid metabolism
+BSU06470,phosphoribosylformylglycinamidine synthase,,bsu01100,Metabolic pathways
+BSU06470,phosphoribosylformylglycinamidine synthase,,bsu01110,Biosynthesis of secondary metabolites
+BSU06500,phosphoribosylformylglycinamidine cyclo-ligase,,bsu00230,Purine metabolism
+BSU06500,phosphoribosylformylglycinamidine cyclo-ligase,,bsu01100,Metabolic pathways
+BSU06500,phosphoribosylformylglycinamidine cyclo-ligase,,bsu01110,Biosynthesis of secondary metabolites
+BSU06420,5-(carboxyamino)imidazole ribonucleotide mutase,,bsu00230,Purine metabolism
+BSU06420,5-(carboxyamino)imidazole ribonucleotide mutase,,bsu01100,Metabolic pathways
+BSU06420,5-(carboxyamino)imidazole ribonucleotide mutase,,bsu01110,Biosynthesis of secondary metabolites
+BSU06430,5-(carboxyamino)imidazole ribonucleotide synthase,,bsu00230,Purine metabolism
+BSU06430,5-(carboxyamino)imidazole ribonucleotide synthase,,bsu01100,Metabolic pathways
+BSU06430,5-(carboxyamino)imidazole ribonucleotide synthase,,bsu01110,Biosynthesis of secondary metabolites
+BSU06450,phosphoribosylaminoimidazole-succinocarboxamide synthase,,bsu00230,Purine metabolism
+BSU06450,phosphoribosylaminoimidazole-succinocarboxamide synthase,,bsu01100,Metabolic pathways
+BSU06450,phosphoribosylaminoimidazole-succinocarboxamide synthase,,bsu01110,Biosynthesis of secondary metabolites
+BSU06440,adenylosuccinate lyase,,bsu00230,Purine metabolism
+BSU06440,adenylosuccinate lyase,,bsu00250,"Alanine, aspartate and glutamate metabolism"
+BSU06440,adenylosuccinate lyase,,bsu01100,Metabolic pathways
+BSU06440,adenylosuccinate lyase,,bsu01110,Biosynthesis of secondary metabolites
+BSU06440,adenylosuccinate lyase,,bsu01232,Nucleotide metabolism
+BSU06440,adenylosuccinate lyase,,bsu01240,Biosynthesis of cofactors
+BSU06520,bifunctional purine biosynthesis protein PurH,,bsu00230,Purine metabolism
+BSU06520,bifunctional purine biosynthesis protein PurH,,bsu00670,One carbon pool by folate
+BSU06520,bifunctional purine biosynthesis protein PurH,,bsu01100,Metabolic pathways
+BSU06520,bifunctional purine biosynthesis protein PurH,,bsu01110,Biosynthesis of secondary metabolites
+BSU40420,adenylosuccinate synthase,,bsu00230,Purine metabolism
+BSU40420,adenylosuccinate synthase,,bsu00250,"Alanine, aspartate and glutamate metabolism"
+BSU40420,adenylosuccinate synthase,,bsu01100,Metabolic pathways
+BSU40420,adenylosuccinate synthase,,bsu01232,Nucleotide metabolism
+BSU40420,adenylosuccinate synthase,,bsu01240,Biosynthesis of cofactors
+BSU01370,adenylate kinase,,bsu00230,Purine metabolism
+BSU01370,adenylate kinase,,bsu00730,Thiamine metabolism
+BSU01370,adenylate kinase,,bsu01100,Metabolic pathways
+BSU01370,adenylate kinase,,bsu01110,Biosynthesis of secondary metabolites
+BSU01370,adenylate kinase,,bsu01232,Nucleotide metabolism
+BSU01370,adenylate kinase,,bsu01240,Biosynthesis of cofactors
+BSU06360,GMP synthase,,bsu00230,Purine metabolism
+BSU06360,GMP synthase,,bsu01100,Metabolic pathways
+BSU06360,GMP synthase,,bsu01232,Nucleotide metabolism
+BSU00090,inosine-5'-monophosphate dehydrogenase,,bsu00230,Purine metabolism
+BSU00090,inosine-5'-monophosphate dehydrogenase,,bsu01100,Metabolic pathways
+BSU00090,inosine-5'-monophosphate dehydrogenase,,bsu01110,Biosynthesis of secondary metabolites
+BSU00090,inosine-5'-monophosphate dehydrogenase,,bsu01232,Nucleotide metabolism
+BSU15680,guanylate kinase,,bsu00230,Purine metabolism
+BSU15680,guanylate kinase,,bsu01100,Metabolic pathways
+BSU15680,guanylate kinase,,bsu01232,Nucleotide metabolism
+BSU22730,nucleoside diphosphate kinase,,bsu00230,Purine metabolism
+BSU22730,nucleoside diphosphate kinase,,bsu00240,Pyrimidine metabolism
+BSU22730,nucleoside diphosphate kinase,,bsu01100,Metabolic pathways
+BSU22730,nucleoside diphosphate kinase,,bsu01110,Biosynthesis of secondary metabolites
+BSU22730,nucleoside diphosphate kinase,,bsu01232,Nucleotide metabolism
+BSU22730,nucleoside diphosphate kinase,,bsu01240,Biosynthesis of cofactors
+BSU15490,aspartate carbamoyltransferase,,bsu00240,Pyrimidine metabolism
+BSU15490,aspartate carbamoyltransferase,,bsu00250,"Alanine, aspartate and glutamate metabolism"
+BSU15490,aspartate carbamoyltransferase,,bsu01100,Metabolic pathways
+BSU15490,aspartate carbamoyltransferase,,bsu01240,Biosynthesis of cofactors
+BSU15500,dihydroorotase,,bsu00240,Pyrimidine metabolism
+BSU15500,dihydroorotase,,bsu01100,Metabolic pathways
+BSU15500,dihydroorotase,,bsu01240,Biosynthesis of cofactors
+BSU15530,dihydroorotate dehydrogenase B,,bsu00240,Pyrimidine metabolism
+BSU15530,dihydroorotate dehydrogenase B,,bsu01100,Metabolic pathways
+BSU15530,dihydroorotate dehydrogenase B,,bsu01240,Biosynthesis of cofactors
+BSU15540,dihydroorotate dehydrogenase B,,bsu00240,Pyrimidine metabolism
+BSU15540,dihydroorotate dehydrogenase B,,bsu01100,Metabolic pathways
+BSU15540,dihydroorotate dehydrogenase B,,bsu01240,Biosynthesis of cofactors
+BSU15560,orotate phosphoribosyltransferase,,bsu00240,Pyrimidine metabolism
+BSU15560,orotate phosphoribosyltransferase,,bsu01100,Metabolic pathways
+BSU15560,orotate phosphoribosyltransferase,,bsu01240,Biosynthesis of cofactors
+BSU15550,orotidine 5'-phosphate decarboxylase,,bsu00240,Pyrimidine metabolism
+BSU15550,orotidine 5'-phosphate decarboxylase,,bsu01100,Metabolic pathways
+BSU15550,orotidine 5'-phosphate decarboxylase,,bsu01240,Biosynthesis of cofactors
+BSU16510,uridylate kinase,,bsu00240,Pyrimidine metabolism
+BSU16510,uridylate kinase,,bsu01100,Metabolic pathways
+BSU16510,uridylate kinase,,bsu01232,Nucleotide metabolism
+BSU16510,uridylate kinase,,bsu01240,Biosynthesis of cofactors
+BSU22890,cytidylate kinase,,bsu00240,Pyrimidine metabolism
+BSU22890,cytidylate kinase,,bsu01100,Metabolic pathways
+BSU22890,cytidylate kinase,,bsu01232,Nucleotide metabolism
+BSU37150,CTP synthase,,bsu00240,Pyrimidine metabolism
+BSU37150,CTP synthase,,bsu01100,Metabolic pathways
+BSU37150,CTP synthase,,bsu01232,Nucleotide metabolism
+BSU37150,CTP synthase,,bsu01240,Biosynthesis of cofactors
+BSU17380,ribonucleoside-diphosphate reductase subunit alpha,,bsu00230,Purine metabolism
+BSU17380,ribonucleoside-diphosphate reductase subunit alpha,,bsu00240,Pyrimidine metabolism
+BSU17380,ribonucleoside-diphosphate reductase subunit alpha,,bsu01100,Metabolic pathways
+BSU17380,ribonucleoside-diphosphate reductase subunit alpha,,bsu01232,Nucleotide metabolism
+BSU17390,ribonucleoside-diphosphate reductase subunit beta,,bsu00230,Purine metabolism
+BSU17390,ribonucleoside-diphosphate reductase subunit beta,,bsu00240,Pyrimidine metabolism
+BSU17390,ribonucleoside-diphosphate reductase subunit beta,,bsu01100,Metabolic pathways
+BSU17390,ribonucleoside-diphosphate reductase subunit beta,,bsu01232,Nucleotide metabolism
+BSU17370,ribonucleotide reductase stimulatory protein NrdI,,Unclassified,Unclassified
+BSU21820,thymidylate synthase,,bsu00240,Pyrimidine metabolism
+BSU21820,thymidylate synthase,,bsu00670,One carbon pool by folate
+BSU21820,thymidylate synthase,,bsu01100,Metabolic pathways
+BSU21820,thymidylate synthase,,bsu01232,Nucleotide metabolism
+BSU21820,thymidylate synthase,,bsu04981,Folate transport and metabolism
+BSU25580,ComE operon protein 2,,bsu00240,Pyrimidine metabolism
+BSU25580,ComE operon protein 2,,bsu01100,Metabolic pathways
+BSU25580,ComE operon protein 2,,bsu01232,Nucleotide metabolism
+BSU00280,thymidylate kinase,,bsu00240,Pyrimidine metabolism
+BSU00280,thymidylate kinase,,bsu01100,Metabolic pathways
+BSU00280,thymidylate kinase,,bsu01232,Nucleotide metabolism
+BSU03270,ferredoxin--NADP reductase 1,,Unclassified,Unclassified
+BSU12290,NADH dehydrogenase-like protein YjlD,,bsu00190,Oxidative phosphorylation
+BSU12290,NADH dehydrogenase-like protein YjlD,,bsu01100,Metabolic pathways
+BSU22560,menaquinol-cytochrome c reductase iron-sulfur subunit,,bsu00190,Oxidative phosphorylation
+BSU22560,menaquinol-cytochrome c reductase iron-sulfur subunit,,bsu01100,Metabolic pathways
+BSU22550,menaquinol-cytochrome c reductase cytochrome b subunit,,bsu00190,Oxidative phosphorylation
+BSU22550,menaquinol-cytochrome c reductase cytochrome b subunit,,bsu01100,Metabolic pathways
+BSU22540,menaquinol-cytochrome c reductase cytochrome b/c subunit,,bsu00190,Oxidative phosphorylation
+BSU22540,menaquinol-cytochrome c reductase cytochrome b/c subunit,,bsu01100,Metabolic pathways
+BSU36870,ATP synthase subunit a,,bsu00190,Oxidative phosphorylation
+BSU36870,ATP synthase subunit a,,bsu01100,Metabolic pathways
+BSU36860,ATP synthase subunit c,,bsu00190,Oxidative phosphorylation
+BSU36860,ATP synthase subunit c,,bsu01100,Metabolic pathways
+BSU36850,ATP synthase subunit b,,bsu00190,Oxidative phosphorylation
+BSU36850,ATP synthase subunit b,,bsu01100,Metabolic pathways
+BSU36840,ATP synthase subunit delta,,bsu00190,Oxidative phosphorylation
+BSU36840,ATP synthase subunit delta,,bsu01100,Metabolic pathways
+BSU36830,ATP synthase subunit alpha,,bsu00190,Oxidative phosphorylation
+BSU36830,ATP synthase subunit alpha,,bsu01100,Metabolic pathways
+BSU36820,ATP synthase gamma chain,,bsu00190,Oxidative phosphorylation
+BSU36820,ATP synthase gamma chain,,bsu01100,Metabolic pathways
+BSU36810,ATP synthase subunit beta,,bsu00190,Oxidative phosphorylation
+BSU36810,ATP synthase subunit beta,,bsu01100,Metabolic pathways
+BSU36800,ATP synthase epsilon chain,,bsu00190,Oxidative phosphorylation
+BSU36800,ATP synthase epsilon chain,,bsu01100,Metabolic pathways
+BSU40550,manganese-dependent inorganic pyrophosphatase,,bsu00190,Oxidative phosphorylation
+BSU30690,carbonic anhydrase YtiB,,bsu00910,Nitrogen metabolism
+BSU30690,carbonic anhydrase YtiB,,bsu01100,Metabolic pathways
+BSU08820,vegetative catalase,,bsu00380,Tryptophan metabolism
+BSU08820,vegetative catalase,,bsu00630,Glyoxylate and dicarboxylate metabolism
+BSU08820,vegetative catalase,,bsu01100,Metabolic pathways
+BSU08820,vegetative catalase,,bsu01110,Biosynthesis of secondary metabolites
+BSU08820,vegetative catalase,,bsu01200,Carbon metabolism
+BSU08820,vegetative catalase,,bsu04146,Peroxisome
+BSU25020,superoxide dismutase,,bsu04146,Peroxisome
+BSU31400,aminotransferase YugH,,Unclassified,Unclassified
+BSU27410,alanine--tRNA ligase,,bsu00970,Aminoacyl-tRNA biosynthesis
+BSU04640,alanine racemase 1,,bsu00470,D-Amino acid metabolism
+BSU04640,alanine racemase 1,,bsu01100,Metabolic pathways
+BSU04640,alanine racemase 1,,bsu01502,Vancomycin resistance
+BSU04560,D-alanine--D-alanine ligase,,bsu00470,D-Amino acid metabolism
+BSU04560,D-alanine--D-alanine ligase,,bsu00550,Peptidoglycan biosynthesis
+BSU04560,D-alanine--D-alanine ligase,,bsu01100,Metabolic pathways
+BSU04560,D-alanine--D-alanine ligase,,bsu01502,Vancomycin resistance
+BSU11210,acetylglutamate kinase,,bsu00220,Arginine biosynthesis
+BSU11210,acetylglutamate kinase,,bsu01100,Metabolic pathways
+BSU11210,acetylglutamate kinase,,bsu01110,Biosynthesis of secondary metabolites
+BSU11210,acetylglutamate kinase,,bsu01210,2-Oxocarboxylic acid metabolism
+BSU11210,acetylglutamate kinase,,bsu01230,Biosynthesis of amino acids
+BSU11190,N-acetyl-gamma-glutamyl-phosphate reductase,,bsu00220,Arginine biosynthesis
+BSU11190,N-acetyl-gamma-glutamyl-phosphate reductase,,bsu01100,Metabolic pathways
+BSU11190,N-acetyl-gamma-glutamyl-phosphate reductase,,bsu01110,Biosynthesis of secondary metabolites
+BSU11190,N-acetyl-gamma-glutamyl-phosphate reductase,,bsu01210,2-Oxocarboxylic acid metabolism
+BSU11190,N-acetyl-gamma-glutamyl-phosphate reductase,,bsu01230,Biosynthesis of amino acids
+BSU11220,acetylornithine aminotransferase,,bsu00220,Arginine biosynthesis
+BSU11220,acetylornithine aminotransferase,,bsu00300,Lysine biosynthesis
+BSU11220,acetylornithine aminotransferase,,bsu01100,Metabolic pathways
+BSU11220,acetylornithine aminotransferase,,bsu01110,Biosynthesis of secondary metabolites
+BSU11220,acetylornithine aminotransferase,,bsu01120,Microbial metabolism in diverse environments
+BSU11220,acetylornithine aminotransferase,,bsu01210,2-Oxocarboxylic acid metabolism
+BSU11220,acetylornithine aminotransferase,,bsu01230,Biosynthesis of amino acids
+BSU11200,arginine biosynthesis bifunctional protein ArgJ,,bsu00220,Arginine biosynthesis
+BSU11200,arginine biosynthesis bifunctional protein ArgJ,,bsu01100,Metabolic pathways
+BSU11200,arginine biosynthesis bifunctional protein ArgJ,,bsu01110,Biosynthesis of secondary metabolites
+BSU11200,arginine biosynthesis bifunctional protein ArgJ,,bsu01210,2-Oxocarboxylic acid metabolism
+BSU11200,arginine biosynthesis bifunctional protein ArgJ,,bsu01230,Biosynthesis of amino acids
+BSU11230,carbamoyl-phosphate synthase arginine-specific small chain,,bsu00220,Arginine biosynthesis
+BSU11230,carbamoyl-phosphate synthase arginine-specific small chain,,bsu00240,Pyrimidine metabolism
+BSU11230,carbamoyl-phosphate synthase arginine-specific small chain,,bsu00250,"Alanine, aspartate and glutamate metabolism"
+BSU11230,carbamoyl-phosphate synthase arginine-specific small chain,,bsu01100,Metabolic pathways
+BSU11230,carbamoyl-phosphate synthase arginine-specific small chain,,bsu01110,Biosynthesis of secondary metabolites
+BSU11230,carbamoyl-phosphate synthase arginine-specific small chain,,bsu01240,Biosynthesis of cofactors
+BSU11240,carbamoyl-phosphate synthase arginine-specific large chain,,bsu00220,Arginine biosynthesis
+BSU11240,carbamoyl-phosphate synthase arginine-specific large chain,,bsu00240,Pyrimidine metabolism
+BSU11240,carbamoyl-phosphate synthase arginine-specific large chain,,bsu00250,"Alanine, aspartate and glutamate metabolism"
+BSU11240,carbamoyl-phosphate synthase arginine-specific large chain,,bsu01100,Metabolic pathways
+BSU11240,carbamoyl-phosphate synthase arginine-specific large chain,,bsu01110,Biosynthesis of secondary metabolites
+BSU11240,carbamoyl-phosphate synthase arginine-specific large chain,,bsu01240,Biosynthesis of cofactors
+BSU11250,ornithine carbamoyltransferase,,bsu00220,Arginine biosynthesis
+BSU11250,ornithine carbamoyltransferase,,bsu01100,Metabolic pathways
+BSU11250,ornithine carbamoyltransferase,,bsu01110,Biosynthesis of secondary metabolites
+BSU11250,ornithine carbamoyltransferase,,bsu01230,Biosynthesis of amino acids
+BSU29450,argininosuccinate synthase,,bsu00220,Arginine biosynthesis
+BSU29450,argininosuccinate synthase,,bsu00250,"Alanine, aspartate and glutamate metabolism"
+BSU29450,argininosuccinate synthase,,bsu01100,Metabolic pathways
+BSU29450,argininosuccinate synthase,,bsu01110,Biosynthesis of secondary metabolites
+BSU29450,argininosuccinate synthase,,bsu01230,Biosynthesis of amino acids
+BSU29440,argininosuccinate lyase,,bsu00220,Arginine biosynthesis
+BSU29440,argininosuccinate lyase,,bsu00250,"Alanine, aspartate and glutamate metabolism"
+BSU29440,argininosuccinate lyase,,bsu01100,Metabolic pathways
+BSU29440,argininosuccinate lyase,,bsu01110,Biosynthesis of secondary metabolites
+BSU29440,argininosuccinate lyase,,bsu01230,Biosynthesis of amino acids
+BSU37330,arginine--tRNA ligase,,bsu00970,Aminoacyl-tRNA biosynthesis
+BSU22360,asparagine--tRNA ligase,,bsu00970,Aminoacyl-tRNA biosynthesis
+BSU27550,aspartate--tRNA ligase,,bsu00970,Aminoacyl-tRNA biosynthesis
+BSU15590,sulfate adenylyltransferase,,bsu00230,Purine metabolism
+BSU15590,sulfate adenylyltransferase,,bsu00261,Monobactam biosynthesis
+BSU15590,sulfate adenylyltransferase,,bsu00450,Selenocompound metabolism
+BSU15590,sulfate adenylyltransferase,,bsu00920,Sulfur metabolism
+BSU15590,sulfate adenylyltransferase,,bsu01100,Metabolic pathways
+BSU15590,sulfate adenylyltransferase,,bsu01110,Biosynthesis of secondary metabolites
+BSU15590,sulfate adenylyltransferase,,bsu01120,Microbial metabolism in diverse environments
+BSU15590,sulfate adenylyltransferase,,bsu01320,Sulfur cycle
+BSU15600,adenylyl-sulfate kinase,,bsu00230,Purine metabolism
+BSU15600,adenylyl-sulfate kinase,,bsu00920,Sulfur metabolism
+BSU15600,adenylyl-sulfate kinase,,bsu01100,Metabolic pathways
+BSU15600,adenylyl-sulfate kinase,,bsu01120,Microbial metabolism in diverse environments
+BSU15600,adenylyl-sulfate kinase,,bsu01320,Sulfur cycle
+BSU15570,phosphoadenosine phosphosulfate reductase,,bsu00920,Sulfur metabolism
+BSU15570,phosphoadenosine phosphosulfate reductase,,bsu01100,Metabolic pathways
+BSU15570,phosphoadenosine phosphosulfate reductase,,bsu01120,Microbial metabolism in diverse environments
+BSU15570,phosphoadenosine phosphosulfate reductase,,bsu01320,Sulfur cycle
+BSU33440,sulfite reductase [NADPH] flavoprotein alpha-component,,bsu00920,Sulfur metabolism
+BSU33440,sulfite reductase [NADPH] flavoprotein alpha-component,,bsu01100,Metabolic pathways
+BSU33440,sulfite reductase [NADPH] flavoprotein alpha-component,,bsu01120,Microbial metabolism in diverse environments
+BSU33440,sulfite reductase [NADPH] flavoprotein alpha-component,,bsu01320,Sulfur cycle
+BSU33430,sulfite reductase [NADPH] hemoprotein beta-component,,bsu00920,Sulfur metabolism
+BSU33430,sulfite reductase [NADPH] hemoprotein beta-component,,bsu01100,Metabolic pathways
+BSU33430,sulfite reductase [NADPH] hemoprotein beta-component,,bsu01120,Microbial metabolism in diverse environments
+BSU33430,sulfite reductase [NADPH] hemoprotein beta-component,,bsu01320,Sulfur cycle
+BSU00930,serine acetyltransferase,,bsu00270,Cysteine and methionine metabolism
+BSU00930,serine acetyltransferase,,bsu00543,Exopolysaccharide biosynthesis
+BSU00930,serine acetyltransferase,,bsu00920,Sulfur metabolism
+BSU00930,serine acetyltransferase,,bsu01100,Metabolic pathways
+BSU00930,serine acetyltransferase,,bsu01110,Biosynthesis of secondary metabolites
+BSU00930,serine acetyltransferase,,bsu01120,Microbial metabolism in diverse environments
+BSU00930,serine acetyltransferase,,bsu01200,Carbon metabolism
+BSU00930,serine acetyltransferase,,bsu01230,Biosynthesis of amino acids
+BSU00730,cysteine synthase,,bsu00270,Cysteine and methionine metabolism
+BSU00730,cysteine synthase,,bsu00920,Sulfur metabolism
+BSU00730,cysteine synthase,,bsu01100,Metabolic pathways
+BSU00730,cysteine synthase,,bsu01110,Biosynthesis of secondary metabolites
+BSU00730,cysteine synthase,,bsu01120,Microbial metabolism in diverse environments
+BSU00730,cysteine synthase,,bsu01200,Carbon metabolism
+BSU00730,cysteine synthase,,bsu01230,Biosynthesis of amino acids
+BSU00730,cysteine synthase,,bsu01320,Sulfur cycle
+BSU27270,5'-methylthioadenosine/s-adenosylhomocysteine nucleosidase,,bsu00270,Cysteine and methionine metabolism
+BSU27270,5'-methylthioadenosine/s-adenosylhomocysteine nucleosidase,,bsu01100,Metabolic pathways
+BSU27270,5'-methylthioadenosine/s-adenosylhomocysteine nucleosidase,,bsu01230,Biosynthesis of amino acids
+BSU30670,S-ribosylhomocysteine lyase,,bsu00270,Cysteine and methionine metabolism
+BSU30670,S-ribosylhomocysteine lyase,,bsu01100,Metabolic pathways
+BSU30670,S-ribosylhomocysteine lyase,,bsu01230,Biosynthesis of amino acids
+BSU30670,S-ribosylhomocysteine lyase,,bsu02024,Quorum sensing
+BSU27250,cystathionine gamma-lyase,,bsu00260,"Glycine, serine and threonine metabolism"
+BSU27250,cystathionine gamma-lyase,,bsu00270,Cysteine and methionine metabolism
+BSU27250,cystathionine gamma-lyase,,bsu00670,One carbon pool by folate
+BSU27250,cystathionine gamma-lyase,,bsu00920,Sulfur metabolism
+BSU27250,cystathionine gamma-lyase,,bsu01100,Metabolic pathways
+BSU27250,cystathionine gamma-lyase,,bsu01110,Biosynthesis of secondary metabolites
+BSU27250,cystathionine gamma-lyase,,bsu01230,Biosynthesis of amino acids
+BSU00940,cysteine--tRNA ligase,,bsu00970,Aminoacyl-tRNA biosynthesis
+BSU17460,glutamine synthetase,,bsu00220,Arginine biosynthesis
+BSU17460,glutamine synthetase,,bsu00250,"Alanine, aspartate and glutamate metabolism"
+BSU17460,glutamine synthetase,,bsu00630,Glyoxylate and dicarboxylate metabolism
+BSU17460,glutamine synthetase,,bsu00910,Nitrogen metabolism
+BSU17460,glutamine synthetase,,bsu01100,Metabolic pathways
+BSU17460,glutamine synthetase,,bsu01110,Biosynthesis of secondary metabolites
+BSU17460,glutamine synthetase,,bsu01120,Microbial metabolism in diverse environments
+BSU17460,glutamine synthetase,,bsu01230,Biosynthesis of amino acids
+BSU17460,glutamine synthetase,,bsu02020,Two-component system
+BSU06680,glutamyl-tRNA(Gln) amidotransferase subunit A,,bsu00970,Aminoacyl-tRNA biosynthesis
+BSU06680,glutamyl-tRNA(Gln) amidotransferase subunit A,,bsu01100,Metabolic pathways
+BSU06690,aspartyl/glutamyl-tRNA amidotransferase subunit B,,bsu00970,Aminoacyl-tRNA biosynthesis
+BSU06690,aspartyl/glutamyl-tRNA amidotransferase subunit B,,bsu01100,Metabolic pathways
+BSU06670,glutamyl-tRNA(Gln) amidotransferase subunit C,,bsu00970,Aminoacyl-tRNA biosynthesis
+BSU06670,glutamyl-tRNA(Gln) amidotransferase subunit C,,bsu01100,Metabolic pathways
+BSU18450,glutamate synthase [NADPH] large chain,,bsu00250,"Alanine, aspartate and glutamate metabolism"
+BSU18450,glutamate synthase [NADPH] large chain,,bsu00910,Nitrogen metabolism
+BSU18450,glutamate synthase [NADPH] large chain,,bsu01100,Metabolic pathways
+BSU18450,glutamate synthase [NADPH] large chain,,bsu01110,Biosynthesis of secondary metabolites
+BSU18450,glutamate synthase [NADPH] large chain,,bsu01120,Microbial metabolism in diverse environments
+BSU18450,glutamate synthase [NADPH] large chain,,bsu01230,Biosynthesis of amino acids
+BSU18440,glutamate synthase [NADPH] small chain,,bsu00250,"Alanine, aspartate and glutamate metabolism"
+BSU18440,glutamate synthase [NADPH] small chain,,bsu00910,Nitrogen metabolism
+BSU18440,glutamate synthase [NADPH] small chain,,bsu01100,Metabolic pathways
+BSU18440,glutamate synthase [NADPH] small chain,,bsu01110,Biosynthesis of secondary metabolites
+BSU18440,glutamate synthase [NADPH] small chain,,bsu01120,Microbial metabolism in diverse environments
+BSU18440,glutamate synthase [NADPH] small chain,,bsu01230,Biosynthesis of amino acids
+BSU00920,glutamate--tRNA ligase,,bsu00970,Aminoacyl-tRNA biosynthesis
+BSU00920,glutamate--tRNA ligase,,bsu01100,Metabolic pathways
+BSU00920,glutamate--tRNA ligase,,bsu01240,Biosynthesis of cofactors
+BSU28390,glutamate racemase,,bsu00470,D-Amino acid metabolism
+BSU28390,glutamate racemase,,bsu01100,Metabolic pathways
+BSU36900,serine hydroxymethyltransferase,,bsu00260,"Glycine, serine and threonine metabolism"
+BSU36900,serine hydroxymethyltransferase,,bsu00460,Cyanoamino acid metabolism
+BSU36900,serine hydroxymethyltransferase,,bsu00630,Glyoxylate and dicarboxylate metabolism
+BSU36900,serine hydroxymethyltransferase,,bsu00670,One carbon pool by folate
+BSU36900,serine hydroxymethyltransferase,,bsu00680,Methane metabolism
+BSU36900,serine hydroxymethyltransferase,,bsu01100,Metabolic pathways
+BSU36900,serine hydroxymethyltransferase,,bsu01110,Biosynthesis of secondary metabolites
+BSU36900,serine hydroxymethyltransferase,,bsu01120,Microbial metabolism in diverse environments
+BSU36900,serine hydroxymethyltransferase,,bsu01200,Carbon metabolism
+BSU36900,serine hydroxymethyltransferase,,bsu01230,Biosynthesis of amino acids
+BSU36900,serine hydroxymethyltransferase,,bsu01240,Biosynthesis of cofactors
+BSU36900,serine hydroxymethyltransferase,,bsu04981,Folate transport and metabolism
+BSU25270,glycine--tRNA ligase alpha subunit,,bsu00970,Aminoacyl-tRNA biosynthesis
+BSU25260,glycine--tRNA ligase beta subunit,,bsu00970,Aminoacyl-tRNA biosynthesis
+BSU34920,ATP phosphoribosyltransferase,,bsu00340,Histidine metabolism
+BSU34920,ATP phosphoribosyltransferase,,bsu01100,Metabolic pathways
+BSU34920,ATP phosphoribosyltransferase,,bsu01110,Biosynthesis of secondary metabolites
+BSU34920,ATP phosphoribosyltransferase,,bsu01230,Biosynthesis of amino acids
+BSU34860,histidine biosynthesis bifunctional protein HisIE,,bsu00340,Histidine metabolism
+BSU34860,histidine biosynthesis bifunctional protein HisIE,,bsu01100,Metabolic pathways
+BSU34860,histidine biosynthesis bifunctional protein HisIE,,bsu01110,Biosynthesis of secondary metabolites
+BSU34860,histidine biosynthesis bifunctional protein HisIE,,bsu01230,Biosynthesis of amino acids
+BSU34880,1-(5-phosphoribosyl)-5-[(5-phosphoribosylamino)methylideneamino] imidazole-4-carboxamide isomerase,,bsu00340,Histidine metabolism
+BSU34880,1-(5-phosphoribosyl)-5-[(5-phosphoribosylamino)methylideneamino] imidazole-4-carboxamide isomerase,,bsu01100,Metabolic pathways
+BSU34880,1-(5-phosphoribosyl)-5-[(5-phosphoribosylamino)methylideneamino] imidazole-4-carboxamide isomerase,,bsu01110,Biosynthesis of secondary metabolites
+BSU34880,1-(5-phosphoribosyl)-5-[(5-phosphoribosylamino)methylideneamino] imidazole-4-carboxamide isomerase,,bsu01230,Biosynthesis of amino acids
+BSU34890,imidazole glycerol phosphate synthase subunit HisH,,bsu00340,Histidine metabolism
+BSU34890,imidazole glycerol phosphate synthase subunit HisH,,bsu01100,Metabolic pathways
+BSU34890,imidazole glycerol phosphate synthase subunit HisH,,bsu01110,Biosynthesis of secondary metabolites
+BSU34890,imidazole glycerol phosphate synthase subunit HisH,,bsu01230,Biosynthesis of amino acids
+BSU34870,imidazole glycerol phosphate synthase subunit HisF,,bsu00340,Histidine metabolism
+BSU34870,imidazole glycerol phosphate synthase subunit HisF,,bsu01100,Metabolic pathways
+BSU34870,imidazole glycerol phosphate synthase subunit HisF,,bsu01110,Biosynthesis of secondary metabolites
+BSU34870,imidazole glycerol phosphate synthase subunit HisF,,bsu01230,Biosynthesis of amino acids
+BSU34900,imidazoleglycerol-phosphate dehydratase,,bsu00340,Histidine metabolism
+BSU34900,imidazoleglycerol-phosphate dehydratase,,bsu01100,Metabolic pathways
+BSU34900,imidazoleglycerol-phosphate dehydratase,,bsu01110,Biosynthesis of secondary metabolites
+BSU34900,imidazoleglycerol-phosphate dehydratase,,bsu01230,Biosynthesis of amino acids
+BSU22620,histidinol-phosphate aminotransferase,,bsu00340,Histidine metabolism
+BSU22620,histidinol-phosphate aminotransferase,,bsu00350,Tyrosine metabolism
+BSU22620,histidinol-phosphate aminotransferase,,bsu00360,Phenylalanine metabolism
+BSU22620,histidinol-phosphate aminotransferase,,bsu00400,"Phenylalanine, tyrosine and tryptophan biosynthesis"
+BSU22620,histidinol-phosphate aminotransferase,,bsu00401,Novobiocin biosynthesis
+BSU22620,histidinol-phosphate aminotransferase,,bsu01100,Metabolic pathways
+BSU22620,histidinol-phosphate aminotransferase,,bsu01110,Biosynthesis of secondary metabolites
+BSU22620,histidinol-phosphate aminotransferase,,bsu01230,Biosynthesis of amino acids
+BSU29620,histidinol-phosphatase,,bsu00340,Histidine metabolism
+BSU29620,histidinol-phosphatase,,bsu01100,Metabolic pathways
+BSU29620,histidinol-phosphatase,,bsu01110,Biosynthesis of secondary metabolites
+BSU29620,histidinol-phosphatase,,bsu01230,Biosynthesis of amino acids
+BSU34910,histidinol dehydrogenase,,bsu00340,Histidine metabolism
+BSU34910,histidinol dehydrogenase,,bsu01100,Metabolic pathways
+BSU34910,histidinol dehydrogenase,,bsu01110,Biosynthesis of secondary metabolites
+BSU34910,histidinol dehydrogenase,,bsu01230,Biosynthesis of amino acids
+BSU27560,histidine--tRNA ligase,,bsu00970,Aminoacyl-tRNA biosynthesis
+BSU28310,acetolactate synthase large subunit,,bsu00290,"Valine, leucine and isoleucine biosynthesis"
+BSU28310,acetolactate synthase large subunit,,bsu00650,Butanoate metabolism
+BSU28310,acetolactate synthase large subunit,,bsu00660,C5-Branched dibasic acid metabolism
+BSU28310,acetolactate synthase large subunit,,bsu00770,Pantothenate and CoA biosynthesis
+BSU28310,acetolactate synthase large subunit,,bsu01100,Metabolic pathways
+BSU28310,acetolactate synthase large subunit,,bsu01110,Biosynthesis of secondary metabolites
+BSU28310,acetolactate synthase large subunit,,bsu01210,2-Oxocarboxylic acid metabolism
+BSU28310,acetolactate synthase large subunit,,bsu01230,Biosynthesis of amino acids
+BSU28300,acetolactate synthase small subunit,,bsu00290,"Valine, leucine and isoleucine biosynthesis"
+BSU28300,acetolactate synthase small subunit,,bsu00650,Butanoate metabolism
+BSU28300,acetolactate synthase small subunit,,bsu00660,C5-Branched dibasic acid metabolism
+BSU28300,acetolactate synthase small subunit,,bsu00770,Pantothenate and CoA biosynthesis
+BSU28300,acetolactate synthase small subunit,,bsu01100,Metabolic pathways
+BSU28300,acetolactate synthase small subunit,,bsu01110,Biosynthesis of secondary metabolites
+BSU28300,acetolactate synthase small subunit,,bsu01210,2-Oxocarboxylic acid metabolism
+BSU28300,acetolactate synthase small subunit,,bsu01230,Biosynthesis of amino acids
+BSU28290,ketol-acid reductoisomerase,,bsu00290,"Valine, leucine and isoleucine biosynthesis"
+BSU28290,ketol-acid reductoisomerase,,bsu00770,Pantothenate and CoA biosynthesis
+BSU28290,ketol-acid reductoisomerase,,bsu01100,Metabolic pathways
+BSU28290,ketol-acid reductoisomerase,,bsu01110,Biosynthesis of secondary metabolites
+BSU28290,ketol-acid reductoisomerase,,bsu01210,2-Oxocarboxylic acid metabolism
+BSU28290,ketol-acid reductoisomerase,,bsu01230,Biosynthesis of amino acids
+BSU21870,dihydroxy-acid dehydratase,,bsu00290,"Valine, leucine and isoleucine biosynthesis"
+BSU21870,dihydroxy-acid dehydratase,,bsu00770,Pantothenate and CoA biosynthesis
+BSU21870,dihydroxy-acid dehydratase,,bsu01100,Metabolic pathways
+BSU21870,dihydroxy-acid dehydratase,,bsu01110,Biosynthesis of secondary metabolites
+BSU21870,dihydroxy-acid dehydratase,,bsu01210,2-Oxocarboxylic acid metabolism
+BSU21870,dihydroxy-acid dehydratase,,bsu01230,Biosynthesis of amino acids
+BSU02390,branched-chain-amino acid transaminase 1,,bsu00270,Cysteine and methionine metabolism
+BSU02390,branched-chain-amino acid transaminase 1,,bsu00280,"Valine, leucine and isoleucine degradation"
+BSU02390,branched-chain-amino acid transaminase 1,,bsu00290,"Valine, leucine and isoleucine biosynthesis"
+BSU02390,branched-chain-amino acid transaminase 1,,bsu00770,Pantothenate and CoA biosynthesis
+BSU02390,branched-chain-amino acid transaminase 1,,bsu01100,Metabolic pathways
+BSU02390,branched-chain-amino acid transaminase 1,,bsu01110,Biosynthesis of secondary metabolites
+BSU02390,branched-chain-amino acid transaminase 1,,bsu01210,2-Oxocarboxylic acid metabolism
+BSU02390,branched-chain-amino acid transaminase 1,,bsu01230,Biosynthesis of amino acids
+BSU02390,branched-chain-amino acid transaminase 1,,bsu01240,Biosynthesis of cofactors
+BSU15430,isoleucine--tRNA ligase,,bsu00970,Aminoacyl-tRNA biosynthesis
+BSU28280,2-isopropylmalate synthase,,bsu00290,"Valine, leucine and isoleucine biosynthesis"
+BSU28280,2-isopropylmalate synthase,,bsu00620,Pyruvate metabolism
+BSU28280,2-isopropylmalate synthase,,bsu01100,Metabolic pathways
+BSU28280,2-isopropylmalate synthase,,bsu01110,Biosynthesis of secondary metabolites
+BSU28280,2-isopropylmalate synthase,,bsu01210,2-Oxocarboxylic acid metabolism
+BSU28280,2-isopropylmalate synthase,,bsu01230,Biosynthesis of amino acids
+BSU28260,3-isopropylmalate dehydratase large subunit,,bsu00290,"Valine, leucine and isoleucine biosynthesis"
+BSU28260,3-isopropylmalate dehydratase large subunit,,bsu00660,C5-Branched dibasic acid metabolism
+BSU28260,3-isopropylmalate dehydratase large subunit,,bsu01100,Metabolic pathways
+BSU28260,3-isopropylmalate dehydratase large subunit,,bsu01110,Biosynthesis of secondary metabolites
+BSU28260,3-isopropylmalate dehydratase large subunit,,bsu01210,2-Oxocarboxylic acid metabolism
+BSU28260,3-isopropylmalate dehydratase large subunit,,bsu01230,Biosynthesis of amino acids
+BSU28250,3-isopropylmalate dehydratase small subunit,,bsu00290,"Valine, leucine and isoleucine biosynthesis"
+BSU28250,3-isopropylmalate dehydratase small subunit,,bsu00660,C5-Branched dibasic acid metabolism
+BSU28250,3-isopropylmalate dehydratase small subunit,,bsu01100,Metabolic pathways
+BSU28250,3-isopropylmalate dehydratase small subunit,,bsu01110,Biosynthesis of secondary metabolites
+BSU28250,3-isopropylmalate dehydratase small subunit,,bsu01210,2-Oxocarboxylic acid metabolism
+BSU28250,3-isopropylmalate dehydratase small subunit,,bsu01230,Biosynthesis of amino acids
+BSU28270,3-isopropylmalate dehydrogenase,,bsu00290,"Valine, leucine and isoleucine biosynthesis"
+BSU28270,3-isopropylmalate dehydrogenase,,bsu00660,C5-Branched dibasic acid metabolism
+BSU28270,3-isopropylmalate dehydrogenase,,bsu01100,Metabolic pathways
+BSU28270,3-isopropylmalate dehydrogenase,,bsu01110,Biosynthesis of secondary metabolites
+BSU28270,3-isopropylmalate dehydrogenase,,bsu01210,2-Oxocarboxylic acid metabolism
+BSU28270,3-isopropylmalate dehydrogenase,,bsu01230,Biosynthesis of amino acids
+BSU30320,leucine--tRNA ligase,,bsu00970,Aminoacyl-tRNA biosynthesis
+BSU24050,2-oxoisovalerate dehydrogenase subunit alpha,,bsu00280,"Valine, leucine and isoleucine degradation"
+BSU24050,2-oxoisovalerate dehydrogenase subunit alpha,,bsu00640,Propanoate metabolism
+BSU24050,2-oxoisovalerate dehydrogenase subunit alpha,,bsu00785,Lipoic acid metabolism
+BSU24050,2-oxoisovalerate dehydrogenase subunit alpha,,bsu01100,Metabolic pathways
+BSU24050,2-oxoisovalerate dehydrogenase subunit alpha,,bsu01110,Biosynthesis of secondary metabolites
+BSU24050,2-oxoisovalerate dehydrogenase subunit alpha,,bsu01210,2-Oxocarboxylic acid metabolism
+BSU24040,2-oxoisovalerate dehydrogenase subunit beta,,bsu00280,"Valine, leucine and isoleucine degradation"
+BSU24040,2-oxoisovalerate dehydrogenase subunit beta,,bsu00640,Propanoate metabolism
+BSU24040,2-oxoisovalerate dehydrogenase subunit beta,,bsu00785,Lipoic acid metabolism
+BSU24040,2-oxoisovalerate dehydrogenase subunit beta,,bsu01100,Metabolic pathways
+BSU24040,2-oxoisovalerate dehydrogenase subunit beta,,bsu01110,Biosynthesis of secondary metabolites
+BSU24040,2-oxoisovalerate dehydrogenase subunit beta,,bsu01210,2-Oxocarboxylic acid metabolism
+BSU24030,lipoamide acyltransferase component of branched-chain alpha-keto acid dehydrogenase complex,,bsu00280,"Valine, leucine and isoleucine degradation"
+BSU24030,lipoamide acyltransferase component of branched-chain alpha-keto acid dehydrogenase complex,,bsu00640,Propanoate metabolism
+BSU24030,lipoamide acyltransferase component of branched-chain alpha-keto acid dehydrogenase complex,,bsu00785,Lipoic acid metabolism
+BSU24030,lipoamide acyltransferase component of branched-chain alpha-keto acid dehydrogenase complex,,bsu01100,Metabolic pathways
+BSU24030,lipoamide acyltransferase component of branched-chain alpha-keto acid dehydrogenase complex,,bsu01110,Biosynthesis of secondary metabolites
+BSU24030,lipoamide acyltransferase component of branched-chain alpha-keto acid dehydrogenase complex,,bsu01210,2-Oxocarboxylic acid metabolism
+BSU24060,dihydrolipoyl dehydrogenase,,bsu00010,Glycolysis / Gluconeogenesis
+BSU24060,dihydrolipoyl dehydrogenase,,bsu00020,Citrate cycle (TCA cycle)
+BSU24060,dihydrolipoyl dehydrogenase,,bsu00260,"Glycine, serine and threonine metabolism"
+BSU24060,dihydrolipoyl dehydrogenase,,bsu00280,"Valine, leucine and isoleucine degradation"
+BSU24060,dihydrolipoyl dehydrogenase,,bsu00310,Lysine degradation
+BSU24060,dihydrolipoyl dehydrogenase,,bsu00380,Tryptophan metabolism
+BSU24060,dihydrolipoyl dehydrogenase,,bsu00620,Pyruvate metabolism
+BSU24060,dihydrolipoyl dehydrogenase,,bsu00630,Glyoxylate and dicarboxylate metabolism
+BSU24060,dihydrolipoyl dehydrogenase,,bsu00640,Propanoate metabolism
+BSU24060,dihydrolipoyl dehydrogenase,,bsu00670,One carbon pool by folate
+BSU24060,dihydrolipoyl dehydrogenase,,bsu00785,Lipoic acid metabolism
+BSU24060,dihydrolipoyl dehydrogenase,,bsu01100,Metabolic pathways
+BSU24060,dihydrolipoyl dehydrogenase,,bsu01110,Biosynthesis of secondary metabolites
+BSU24060,dihydrolipoyl dehydrogenase,,bsu01120,Microbial metabolism in diverse environments
+BSU24060,dihydrolipoyl dehydrogenase,,bsu01200,Carbon metabolism
+BSU24060,dihydrolipoyl dehydrogenase,,bsu01210,2-Oxocarboxylic acid metabolism
+BSU24060,dihydrolipoyl dehydrogenase,,bsu01240,Biosynthesis of cofactors
+BSU16760,aspartokinase 1,,bsu00260,"Glycine, serine and threonine metabolism"
+BSU16760,aspartokinase 1,,bsu00261,Monobactam biosynthesis
+BSU16760,aspartokinase 1,,bsu00270,Cysteine and methionine metabolism
+BSU16760,aspartokinase 1,,bsu00300,Lysine biosynthesis
+BSU16760,aspartokinase 1,,bsu01100,Metabolic pathways
+BSU16760,aspartokinase 1,,bsu01110,Biosynthesis of secondary metabolites
+BSU16760,aspartokinase 1,,bsu01120,Microbial metabolism in diverse environments
+BSU16760,aspartokinase 1,,bsu01210,2-Oxocarboxylic acid metabolism
+BSU16760,aspartokinase 1,,bsu01230,Biosynthesis of amino acids
+BSU16750,aspartate-semialdehyde dehydrogenase,,bsu00260,"Glycine, serine and threonine metabolism"
+BSU16750,aspartate-semialdehyde dehydrogenase,,bsu00261,Monobactam biosynthesis
+BSU16750,aspartate-semialdehyde dehydrogenase,,bsu00270,Cysteine and methionine metabolism
+BSU16750,aspartate-semialdehyde dehydrogenase,,bsu00300,Lysine biosynthesis
+BSU16750,aspartate-semialdehyde dehydrogenase,,bsu01100,Metabolic pathways
+BSU16750,aspartate-semialdehyde dehydrogenase,,bsu01110,Biosynthesis of secondary metabolites
+BSU16750,aspartate-semialdehyde dehydrogenase,,bsu01120,Microbial metabolism in diverse environments
+BSU16750,aspartate-semialdehyde dehydrogenase,,bsu01210,2-Oxocarboxylic acid metabolism
+BSU16750,aspartate-semialdehyde dehydrogenase,,bsu01230,Biosynthesis of amino acids
+BSU32260,homoserine dehydrogenase,,bsu00260,"Glycine, serine and threonine metabolism"
+BSU32260,homoserine dehydrogenase,,bsu00270,Cysteine and methionine metabolism
+BSU32260,homoserine dehydrogenase,,bsu00300,Lysine biosynthesis
+BSU32260,homoserine dehydrogenase,,bsu01100,Metabolic pathways
+BSU32260,homoserine dehydrogenase,,bsu01110,Biosynthesis of secondary metabolites
+BSU32260,homoserine dehydrogenase,,bsu01120,Microbial metabolism in diverse environments
+BSU32260,homoserine dehydrogenase,,bsu01230,Biosynthesis of amino acids
+BSU16770,4-hydroxy-tetrahydrodipicolinate synthase,,bsu00261,Monobactam biosynthesis
+BSU16770,4-hydroxy-tetrahydrodipicolinate synthase,,bsu00300,Lysine biosynthesis
+BSU16770,4-hydroxy-tetrahydrodipicolinate synthase,,bsu01100,Metabolic pathways
+BSU16770,4-hydroxy-tetrahydrodipicolinate synthase,,bsu01110,Biosynthesis of secondary metabolites
+BSU16770,4-hydroxy-tetrahydrodipicolinate synthase,,bsu01120,Microbial metabolism in diverse environments
+BSU16770,4-hydroxy-tetrahydrodipicolinate synthase,,bsu01230,Biosynthesis of amino acids
+BSU22490,4-hydroxy-tetrahydrodipicolinate reductase,,bsu00261,Monobactam biosynthesis
+BSU22490,4-hydroxy-tetrahydrodipicolinate reductase,,bsu00300,Lysine biosynthesis
+BSU22490,4-hydroxy-tetrahydrodipicolinate reductase,,bsu01100,Metabolic pathways
+BSU22490,4-hydroxy-tetrahydrodipicolinate reductase,,bsu01110,Biosynthesis of secondary metabolites
+BSU22490,4-hydroxy-tetrahydrodipicolinate reductase,,bsu01120,Microbial metabolism in diverse environments
+BSU22490,4-hydroxy-tetrahydrodipicolinate reductase,,bsu01230,Biosynthesis of amino acids
+BSU14180,2,,bsu00300,Lysine biosynthesis
+BSU14180,2,,bsu01100,Metabolic pathways
+BSU14180,2,,bsu01110,Biosynthesis of secondary metabolites
+BSU14180,2,,bsu01230,Biosynthesis of amino acids
+BSU14000,N-acetyl-LL-diaminopimelate aminotransferase,,bsu00300,Lysine biosynthesis
+BSU14000,N-acetyl-LL-diaminopimelate aminotransferase,,bsu01100,Metabolic pathways
+BSU14000,N-acetyl-LL-diaminopimelate aminotransferase,,bsu01110,Biosynthesis of secondary metabolites
+BSU14000,N-acetyl-LL-diaminopimelate aminotransferase,,bsu01230,Biosynthesis of amino acids
+BSU14190,N-acetyldiaminopimelate deacetylase,,bsu00300,Lysine biosynthesis
+BSU14190,N-acetyldiaminopimelate deacetylase,,bsu01100,Metabolic pathways
+BSU14190,N-acetyldiaminopimelate deacetylase,,bsu01110,Biosynthesis of secondary metabolites
+BSU14190,N-acetyldiaminopimelate deacetylase,,bsu01230,Biosynthesis of amino acids
+BSU32170,diaminopimelate epimerase,,bsu00300,Lysine biosynthesis
+BSU32170,diaminopimelate epimerase,,bsu00470,D-Amino acid metabolism
+BSU32170,diaminopimelate epimerase,,bsu01100,Metabolic pathways
+BSU32170,diaminopimelate epimerase,,bsu01110,Biosynthesis of secondary metabolites
+BSU32170,diaminopimelate epimerase,,bsu01120,Microbial metabolism in diverse environments
+BSU32170,diaminopimelate epimerase,,bsu01230,Biosynthesis of amino acids
+BSU23380,diaminopimelate decarboxylase,,bsu00300,Lysine biosynthesis
+BSU23380,diaminopimelate decarboxylase,,bsu00470,D-Amino acid metabolism
+BSU23380,diaminopimelate decarboxylase,,bsu01100,Metabolic pathways
+BSU23380,diaminopimelate decarboxylase,,bsu01110,Biosynthesis of secondary metabolites
+BSU23380,diaminopimelate decarboxylase,,bsu01120,Microbial metabolism in diverse environments
+BSU23380,diaminopimelate decarboxylase,,bsu01230,Biosynthesis of amino acids
+BSU00820,lysine--tRNA ligase,,bsu00970,Aminoacyl-tRNA biosynthesis
+BSU21910,homoserine O-succinyltransferase,,bsu00270,Cysteine and methionine metabolism
+BSU21910,homoserine O-succinyltransferase,,bsu00920,Sulfur metabolism
+BSU21910,homoserine O-succinyltransferase,,bsu01100,Metabolic pathways
+BSU21910,homoserine O-succinyltransferase,,bsu01110,Biosynthesis of secondary metabolites
+BSU21910,homoserine O-succinyltransferase,,bsu01120,Microbial metabolism in diverse environments
+BSU21910,homoserine O-succinyltransferase,,bsu01230,Biosynthesis of amino acids
+BSU11870,cystathionine gamma-synthase/O-acetylhomoserine,,bsu00270,Cysteine and methionine metabolism
+BSU11870,cystathionine gamma-synthase/O-acetylhomoserine,,bsu00450,Selenocompound metabolism
+BSU11870,cystathionine gamma-synthase/O-acetylhomoserine,,bsu00920,Sulfur metabolism
+BSU11870,cystathionine gamma-synthase/O-acetylhomoserine,,bsu01100,Metabolic pathways
+BSU11870,cystathionine gamma-synthase/O-acetylhomoserine,,bsu01110,Biosynthesis of secondary metabolites
+BSU11870,cystathionine gamma-synthase/O-acetylhomoserine,,bsu01120,Microbial metabolism in diverse environments
+BSU11870,cystathionine gamma-synthase/O-acetylhomoserine,,bsu01230,Biosynthesis of amino acids
+BSU11880,cystathionine beta-lyase MetC,,bsu00270,Cysteine and methionine metabolism
+BSU11880,cystathionine beta-lyase MetC,,bsu00450,Selenocompound metabolism
+BSU11880,cystathionine beta-lyase MetC,,bsu01100,Metabolic pathways
+BSU11880,cystathionine beta-lyase MetC,,bsu01110,Biosynthesis of secondary metabolites
+BSU11880,cystathionine beta-lyase MetC,,bsu01230,Biosynthesis of amino acids
+BSU13180,5-methyltetrahydropteroyltriglutamate--homocysteine methyltransferase,,bsu00270,Cysteine and methionine metabolism
+BSU13180,5-methyltetrahydropteroyltriglutamate--homocysteine methyltransferase,,bsu00450,Selenocompound metabolism
+BSU13180,5-methyltetrahydropteroyltriglutamate--homocysteine methyltransferase,,bsu01100,Metabolic pathways
+BSU13180,5-methyltetrahydropteroyltriglutamate--homocysteine methyltransferase,,bsu01110,Biosynthesis of secondary metabolites
+BSU13180,5-methyltetrahydropteroyltriglutamate--homocysteine methyltransferase,,bsu01230,Biosynthesis of amino acids
+BSU30550,S-adenosylmethionine synthase,,bsu00270,Cysteine and methionine metabolism
+BSU30550,S-adenosylmethionine synthase,,bsu00670,One carbon pool by folate
+BSU30550,S-adenosylmethionine synthase,,bsu00999,Biosynthesis of various plant secondary metabolites
+BSU30550,S-adenosylmethionine synthase,,bsu01100,Metabolic pathways
+BSU30550,S-adenosylmethionine synthase,,bsu01110,Biosynthesis of secondary metabolites
+BSU30550,S-adenosylmethionine synthase,,bsu01230,Biosynthesis of amino acids
+BSU30550,S-adenosylmethionine synthase,,bsu01240,Biosynthesis of cofactors
+BSU00380,methionine--tRNA ligase,,bsu00450,Selenocompound metabolism
+BSU00380,methionine--tRNA ligase,,bsu00970,Aminoacyl-tRNA biosynthesis
+BSU00380,methionine--tRNA ligase,,bsu01100,Metabolic pathways
+BSU15730,methionyl-tRNA formyltransferase,,bsu00970,Aminoacyl-tRNA biosynthesis
+BSU15730,methionyl-tRNA formyltransferase,,bsu01100,Metabolic pathways
+BSU15720,peptide deformylase,,Unclassified,Unclassified
+BSU29010,S-adenosylmethionine decarboxylase proenzyme,,bsu00270,Cysteine and methionine metabolism
+BSU29010,S-adenosylmethionine decarboxylase proenzyme,,bsu00330,Arginine and proline metabolism
+BSU29010,S-adenosylmethionine decarboxylase proenzyme,,bsu01100,Metabolic pathways
+BSU29010,S-adenosylmethionine decarboxylase proenzyme,,bsu01110,Biosynthesis of secondary metabolites
+BSU37500,spermidine synthase,,bsu00270,Cysteine and methionine metabolism
+BSU37500,spermidine synthase,,bsu00330,Arginine and proline metabolism
+BSU37500,spermidine synthase,,bsu00480,Glutathione metabolism
+BSU37500,spermidine synthase,,bsu01100,Metabolic pathways
+BSU37500,spermidine synthase,,bsu01110,Biosynthesis of secondary metabolites
+BSU13560,methylthioribose kinase,,bsu00270,Cysteine and methionine metabolism
+BSU13560,methylthioribose kinase,,bsu01100,Metabolic pathways
+BSU13550,methylthioribose-1-phosphate isomerase,,bsu00270,Cysteine and methionine metabolism
+BSU13550,methylthioribose-1-phosphate isomerase,,bsu01100,Metabolic pathways
+BSU13610,methylthioribulose-1-phosphate dehydratase,,bsu00270,Cysteine and methionine metabolism
+BSU13610,methylthioribulose-1-phosphate dehydratase,,bsu01100,Metabolic pathways
+BSU13590,2,,bsu00270,Cysteine and methionine metabolism
+BSU13590,2,,bsu01100,Metabolic pathways
+BSU13600,2-hydroxy-3-keto-5-methylthiopentenyl-1-phosphate phosphatase,,bsu00270,Cysteine and methionine metabolism
+BSU13600,2-hydroxy-3-keto-5-methylthiopentenyl-1-phosphate phosphatase,,bsu01100,Metabolic pathways
+BSU13620,acireductone dioxygenase,,bsu00270,Cysteine and methionine metabolism
+BSU13620,acireductone dioxygenase,,bsu01100,Metabolic pathways
+BSU13580,transaminase MtnE,,bsu00270,Cysteine and methionine metabolism
+BSU13580,transaminase MtnE,,bsu01100,Metabolic pathways
+BSU14630,arginine decarboxylase,,bsu00330,Arginine and proline metabolism
+BSU14630,arginine decarboxylase,,bsu01100,Metabolic pathways
+BSU14630,arginine decarboxylase,,bsu01110,Biosynthesis of secondary metabolites
+BSU37490,agmatinase,,bsu00330,Arginine and proline metabolism
+BSU37490,agmatinase,,bsu01100,Metabolic pathways
+BSU37490,agmatinase,,bsu01110,Biosynthesis of secondary metabolites
+BSU29750,5-enolpyruvylshikimate-3-phosphate synthetase AroA,,bsu00400,"Phenylalanine, tyrosine and tryptophan biosynthesis"
+BSU29750,5-enolpyruvylshikimate-3-phosphate synthetase AroA,,bsu01100,Metabolic pathways
+BSU29750,5-enolpyruvylshikimate-3-phosphate synthetase AroA,,bsu01110,Biosynthesis of secondary metabolites
+BSU29750,5-enolpyruvylshikimate-3-phosphate synthetase AroA,,bsu01230,Biosynthesis of amino acids
+BSU22700,3-dehydroquinate synthase,,bsu00400,"Phenylalanine, tyrosine and tryptophan biosynthesis"
+BSU22700,3-dehydroquinate synthase,,bsu01100,Metabolic pathways
+BSU22700,3-dehydroquinate synthase,,bsu01110,Biosynthesis of secondary metabolites
+BSU22700,3-dehydroquinate synthase,,bsu01230,Biosynthesis of amino acids
+BSU23080,3-dehydroquinase,,bsu00400,"Phenylalanine, tyrosine and tryptophan biosynthesis"
+BSU23080,3-dehydroquinase,,bsu01100,Metabolic pathways
+BSU23080,3-dehydroquinase,,bsu01110,Biosynthesis of secondary metabolites
+BSU23080,3-dehydroquinase,,bsu01230,Biosynthesis of amino acids
+BSU25660,shikimate dehydrogenase,,bsu00400,"Phenylalanine, tyrosine and tryptophan biosynthesis"
+BSU25660,shikimate dehydrogenase,,bsu00999,Biosynthesis of various plant secondary metabolites
+BSU25660,shikimate dehydrogenase,,bsu01100,Metabolic pathways
+BSU25660,shikimate dehydrogenase,,bsu01110,Biosynthesis of secondary metabolites
+BSU25660,shikimate dehydrogenase,,bsu01230,Biosynthesis of amino acids
+BSU03150,shikimate kinase,,bsu00400,"Phenylalanine, tyrosine and tryptophan biosynthesis"
+BSU03150,shikimate kinase,,bsu01100,Metabolic pathways
+BSU03150,shikimate kinase,,bsu01110,Biosynthesis of secondary metabolites
+BSU03150,shikimate kinase,,bsu01230,Biosynthesis of amino acids
+BSU22600,3-phosphoshikimate 1-carboxyvinyltransferase,,bsu00400,"Phenylalanine, tyrosine and tryptophan biosynthesis"
+BSU22600,3-phosphoshikimate 1-carboxyvinyltransferase,,bsu01100,Metabolic pathways
+BSU22600,3-phosphoshikimate 1-carboxyvinyltransferase,,bsu01110,Biosynthesis of secondary metabolites
+BSU22600,3-phosphoshikimate 1-carboxyvinyltransferase,,bsu01230,Biosynthesis of amino acids
+BSU22710,chorismate synthase,,bsu00400,"Phenylalanine, tyrosine and tryptophan biosynthesis"
+BSU22710,chorismate synthase,,bsu01100,Metabolic pathways
+BSU22710,chorismate synthase,,bsu01110,Biosynthesis of secondary metabolites
+BSU22710,chorismate synthase,,bsu01230,Biosynthesis of amino acids
+BSU22690,chorismate mutase AroH,,bsu00400,"Phenylalanine, tyrosine and tryptophan biosynthesis"
+BSU22690,chorismate mutase AroH,,bsu01100,Metabolic pathways
+BSU22690,chorismate mutase AroH,,bsu01110,Biosynthesis of secondary metabolites
+BSU22690,chorismate mutase AroH,,bsu01230,Biosynthesis of amino acids
+BSU27900,prephenate dehydratase,,bsu00400,"Phenylalanine, tyrosine and tryptophan biosynthesis"
+BSU27900,prephenate dehydratase,,bsu01100,Metabolic pathways
+BSU27900,prephenate dehydratase,,bsu01110,Biosynthesis of secondary metabolites
+BSU27900,prephenate dehydratase,,bsu01230,Biosynthesis of amino acids
+BSU28640,phenylalanine--tRNA ligase alpha subunit,,bsu00970,Aminoacyl-tRNA biosynthesis
+BSU28630,phenylalanine--tRNA ligase beta subunit,,bsu00970,Aminoacyl-tRNA biosynthesis
+BSU13120,glutamate 5-kinase 1,,bsu00330,Arginine and proline metabolism
+BSU13120,glutamate 5-kinase 1,,bsu00332,Carbapenem biosynthesis
+BSU13120,glutamate 5-kinase 1,,bsu01100,Metabolic pathways
+BSU13120,glutamate 5-kinase 1,,bsu01110,Biosynthesis of secondary metabolites
+BSU13120,glutamate 5-kinase 1,,bsu01230,Biosynthesis of amino acids
+BSU13130,gamma-glutamyl phosphate reductase,,bsu00330,Arginine and proline metabolism
+BSU13130,gamma-glutamyl phosphate reductase,,bsu00332,Carbapenem biosynthesis
+BSU13130,gamma-glutamyl phosphate reductase,,bsu01100,Metabolic pathways
+BSU13130,gamma-glutamyl phosphate reductase,,bsu01110,Biosynthesis of secondary metabolites
+BSU13130,gamma-glutamyl phosphate reductase,,bsu01230,Biosynthesis of amino acids
+BSU23800,pyrroline-5-carboxylate reductase 2,,bsu00330,Arginine and proline metabolism
+BSU23800,pyrroline-5-carboxylate reductase 2,,bsu01100,Metabolic pathways
+BSU23800,pyrroline-5-carboxylate reductase 2,,bsu01110,Biosynthesis of secondary metabolites
+BSU23800,pyrroline-5-carboxylate reductase 2,,bsu01230,Biosynthesis of amino acids
+BSU16570,proline--tRNA ligase,,bsu00970,Aminoacyl-tRNA biosynthesis
+BSU23070,D-3-phosphoglycerate dehydrogenase,,bsu00260,"Glycine, serine and threonine metabolism"
+BSU23070,D-3-phosphoglycerate dehydrogenase,,bsu00270,Cysteine and methionine metabolism
+BSU23070,D-3-phosphoglycerate dehydrogenase,,bsu00680,Methane metabolism
+BSU23070,D-3-phosphoglycerate dehydrogenase,,bsu01100,Metabolic pathways
+BSU23070,D-3-phosphoglycerate dehydrogenase,,bsu01110,Biosynthesis of secondary metabolites
+BSU23070,D-3-phosphoglycerate dehydrogenase,,bsu01120,Microbial metabolism in diverse environments
+BSU23070,D-3-phosphoglycerate dehydrogenase,,bsu01200,Carbon metabolism
+BSU23070,D-3-phosphoglycerate dehydrogenase,,bsu01230,Biosynthesis of amino acids
+BSU10020,3-phosphoserine/phosphohydroxythreonine aminotransferase,,bsu00260,"Glycine, serine and threonine metabolism"
+BSU10020,3-phosphoserine/phosphohydroxythreonine aminotransferase,,bsu00270,Cysteine and methionine metabolism
+BSU10020,3-phosphoserine/phosphohydroxythreonine aminotransferase,,bsu00680,Methane metabolism
+BSU10020,3-phosphoserine/phosphohydroxythreonine aminotransferase,,bsu00750,Vitamin B6 metabolism
+BSU10020,3-phosphoserine/phosphohydroxythreonine aminotransferase,,bsu01100,Metabolic pathways
+BSU10020,3-phosphoserine/phosphohydroxythreonine aminotransferase,,bsu01110,Biosynthesis of secondary metabolites
+BSU10020,3-phosphoserine/phosphohydroxythreonine aminotransferase,,bsu01120,Microbial metabolism in diverse environments
+BSU10020,3-phosphoserine/phosphohydroxythreonine aminotransferase,,bsu01200,Carbon metabolism
+BSU10020,3-phosphoserine/phosphohydroxythreonine aminotransferase,,bsu01230,Biosynthesis of amino acids
+BSU10020,3-phosphoserine/phosphohydroxythreonine aminotransferase,,bsu01240,Biosynthesis of cofactors
+BSU00130,serine--tRNA ligase,,bsu00970,Aminoacyl-tRNA biosynthesis
+BSU32240,homoserine kinase,,bsu00260,"Glycine, serine and threonine metabolism"
+BSU32240,homoserine kinase,,bsu00270,Cysteine and methionine metabolism
+BSU32240,homoserine kinase,,bsu01100,Metabolic pathways
+BSU32240,homoserine kinase,,bsu01110,Biosynthesis of secondary metabolites
+BSU32240,homoserine kinase,,bsu01120,Microbial metabolism in diverse environments
+BSU32240,homoserine kinase,,bsu01230,Biosynthesis of amino acids
+BSU32250,threonine synthase,,bsu00260,"Glycine, serine and threonine metabolism"
+BSU32250,threonine synthase,,bsu00750,Vitamin B6 metabolism
+BSU32250,threonine synthase,,bsu01100,Metabolic pathways
+BSU32250,threonine synthase,,bsu01110,Biosynthesis of secondary metabolites
+BSU32250,threonine synthase,,bsu01120,Microbial metabolism in diverse environments
+BSU32250,threonine synthase,,bsu01230,Biosynthesis of amino acids
+BSU28950,threonine--tRNA ligase 1,,bsu00970,Aminoacyl-tRNA biosynthesis
+BSU22680,anthranilate synthase component 1,,bsu00400,"Phenylalanine, tyrosine and tryptophan biosynthesis"
+BSU22680,anthranilate synthase component 1,,bsu01100,Metabolic pathways
+BSU22680,anthranilate synthase component 1,,bsu01110,Biosynthesis of secondary metabolites
+BSU22680,anthranilate synthase component 1,,bsu01230,Biosynthesis of amino acids
+BSU22680,anthranilate synthase component 1,,bsu02024,Quorum sensing
+BSU00750,para-aminobenzoate/anthranilate synthase glutamine amidotransferase component II,,bsu00790,Folate biosynthesis
+BSU22670,anthranilate phosphoribosyltransferase,,bsu00400,"Phenylalanine, tyrosine and tryptophan biosynthesis"
+BSU22670,anthranilate phosphoribosyltransferase,,bsu01100,Metabolic pathways
+BSU22670,anthranilate phosphoribosyltransferase,,bsu01110,Biosynthesis of secondary metabolites
+BSU22670,anthranilate phosphoribosyltransferase,,bsu01230,Biosynthesis of amino acids
+BSU22650,N-(5'-phosphoribosyl)anthranilate isomerase,,bsu00400,"Phenylalanine, tyrosine and tryptophan biosynthesis"
+BSU22650,N-(5'-phosphoribosyl)anthranilate isomerase,,bsu01100,Metabolic pathways
+BSU22650,N-(5'-phosphoribosyl)anthranilate isomerase,,bsu01110,Biosynthesis of secondary metabolites
+BSU22650,N-(5'-phosphoribosyl)anthranilate isomerase,,bsu01230,Biosynthesis of amino acids
+BSU22660,indole-3-glycerol phosphate synthase,,bsu00400,"Phenylalanine, tyrosine and tryptophan biosynthesis"
+BSU22660,indole-3-glycerol phosphate synthase,,bsu01100,Metabolic pathways
+BSU22660,indole-3-glycerol phosphate synthase,,bsu01110,Biosynthesis of secondary metabolites
+BSU22660,indole-3-glycerol phosphate synthase,,bsu01230,Biosynthesis of amino acids
+BSU22630,tryptophan synthase alpha chain,,bsu00260,"Glycine, serine and threonine metabolism"
+BSU22630,tryptophan synthase alpha chain,,bsu00400,"Phenylalanine, tyrosine and tryptophan biosynthesis"
+BSU22630,tryptophan synthase alpha chain,,bsu01100,Metabolic pathways
+BSU22630,tryptophan synthase alpha chain,,bsu01110,Biosynthesis of secondary metabolites
+BSU22630,tryptophan synthase alpha chain,,bsu01230,Biosynthesis of amino acids
+BSU22640,tryptophan synthase beta chain,,bsu00260,"Glycine, serine and threonine metabolism"
+BSU22640,tryptophan synthase beta chain,,bsu00400,"Phenylalanine, tyrosine and tryptophan biosynthesis"
+BSU22640,tryptophan synthase beta chain,,bsu01100,Metabolic pathways
+BSU22640,tryptophan synthase beta chain,,bsu01110,Biosynthesis of secondary metabolites
+BSU22640,tryptophan synthase beta chain,,bsu01230,Biosynthesis of amino acids
+BSU11420,tryptophan--tRNA ligase,,bsu00970,Aminoacyl-tRNA biosynthesis
+BSU22610,prephenate dehydrogenase,,bsu00400,"Phenylalanine, tyrosine and tryptophan biosynthesis"
+BSU22610,prephenate dehydrogenase,,bsu00401,Novobiocin biosynthesis
+BSU22610,prephenate dehydrogenase,,bsu01100,Metabolic pathways
+BSU22610,prephenate dehydrogenase,,bsu01110,Biosynthesis of secondary metabolites
+BSU22610,prephenate dehydrogenase,,bsu01230,Biosynthesis of amino acids
+BSU29670,tyrosine--tRNA ligase 1,,bsu00970,Aminoacyl-tRNA biosynthesis
+BSU28090,valine--tRNA ligase,,bsu00970,Aminoacyl-tRNA biosynthesis
+BSU36660,urease subunit gamma,,bsu00220,Arginine biosynthesis
+BSU36660,urease subunit gamma,,bsu00230,Purine metabolism
+BSU36660,urease subunit gamma,,bsu01100,Metabolic pathways
+BSU36660,urease subunit gamma,,bsu01120,Microbial metabolism in diverse environments
+BSU36650,urease subunit beta,,bsu00220,Arginine biosynthesis
+BSU36650,urease subunit beta,,bsu00230,Purine metabolism
+BSU36650,urease subunit beta,,bsu01100,Metabolic pathways
+BSU36650,urease subunit beta,,bsu01120,Microbial metabolism in diverse environments
+BSU36640,urease subunit alpha,,bsu00220,Arginine biosynthesis
+BSU36640,urease subunit alpha,,bsu00230,Purine metabolism
+BSU36640,urease subunit alpha,,bsu01100,Metabolic pathways
+BSU36640,urease subunit alpha,,bsu01120,Microbial metabolism in diverse environments
+BSU23580,L-asparaginase 1,,bsu00250,"Alanine, aspartate and glutamate metabolism"
+BSU23580,L-asparaginase 1,,bsu00460,Cyanoamino acid metabolism
+BSU23580,L-asparaginase 1,,bsu01100,Metabolic pathways
+BSU23580,L-asparaginase 1,,bsu01110,Biosynthesis of secondary metabolites
+BSU23570,aspartate ammonia-lyase,,bsu00250,"Alanine, aspartate and glutamate metabolism"
+BSU23570,aspartate ammonia-lyase,,bsu01100,Metabolic pathways
+BSU24570,aminomethyltransferase,,bsu00260,"Glycine, serine and threonine metabolism"
+BSU24570,aminomethyltransferase,,bsu00630,Glyoxylate and dicarboxylate metabolism
+BSU24570,aminomethyltransferase,,bsu00670,One carbon pool by folate
+BSU24570,aminomethyltransferase,,bsu00785,Lipoic acid metabolism
+BSU24570,aminomethyltransferase,,bsu01100,Metabolic pathways
+BSU24570,aminomethyltransferase,,bsu01110,Biosynthesis of secondary metabolites
+BSU24570,aminomethyltransferase,,bsu01200,Carbon metabolism
+BSU27610,adenine phosphoribosyltransferase,,bsu00230,Purine metabolism
+BSU27610,adenine phosphoribosyltransferase,,bsu01100,Metabolic pathways
+BSU27610,adenine phosphoribosyltransferase,,bsu01232,Nucleotide metabolism
+BSU22780,GTP cyclohydrolase 1,,bsu00790,Folate biosynthesis
+BSU22780,GTP cyclohydrolase 1,,bsu01100,Metabolic pathways
+BSU22780,GTP cyclohydrolase 1,,bsu01240,Biosynthesis of cofactors
+BSU09410,alkaline phosphatase,,bsu00730,Thiamine metabolism
+BSU09410,alkaline phosphatase,,bsu00790,Folate biosynthesis
+BSU09410,alkaline phosphatase,,bsu01100,Metabolic pathways
+BSU09410,alkaline phosphatase,,bsu01240,Biosynthesis of cofactors
+BSU09410,alkaline phosphatase,,bsu02020,Two-component system
+BSU00780,dihydroneopterin aldolase,,bsu00790,Folate biosynthesis
+BSU00780,dihydroneopterin aldolase,,bsu01100,Metabolic pathways
+BSU00780,dihydroneopterin aldolase,,bsu01240,Biosynthesis of cofactors
+BSU00740,para-aminobenzoate synthase component 1,,bsu00790,Folate biosynthesis
+BSU00760,4-amino-4-deoxychorismate lyase,,bsu00790,Folate biosynthesis
+BSU00760,4-amino-4-deoxychorismate lyase,,bsu01240,Biosynthesis of cofactors
+BSU00770,dihydropteroate synthase,,bsu00790,Folate biosynthesis
+BSU00770,dihydropteroate synthase,,bsu01100,Metabolic pathways
+BSU00770,dihydropteroate synthase,,bsu01240,Biosynthesis of cofactors
+BSU28080,folylpolyglutamate synthase,,bsu00790,Folate biosynthesis
+BSU28080,folylpolyglutamate synthase,,bsu01100,Metabolic pathways
+BSU28080,folylpolyglutamate synthase,,bsu01240,Biosynthesis of cofactors
+BSU21810,dihydrofolate reductase,,bsu00670,One carbon pool by folate
+BSU21810,dihydrofolate reductase,,bsu00790,Folate biosynthesis
+BSU21810,dihydrofolate reductase,,bsu01100,Metabolic pathways
+BSU21810,dihydrofolate reductase,,bsu01240,Biosynthesis of cofactors
+BSU21810,dihydrofolate reductase,,bsu04981,Folate transport and metabolism
+BSU24310,bifunctional protein FolD,,bsu00670,One carbon pool by folate
+BSU24310,bifunctional protein FolD,,bsu00720,Other carbon fixation pathways
+BSU24310,bifunctional protein FolD,,bsu01100,Metabolic pathways
+BSU24310,bifunctional protein FolD,,bsu01120,Microbial metabolism in diverse environments
+BSU24310,bifunctional protein FolD,,bsu01200,Carbon metabolism
+BSU24310,bifunctional protein FolD,,bsu01240,Biosynthesis of cofactors
+BSU11010,bifunctional homocysteine S-methyltransferase/5,,bsu00270,Cysteine and methionine metabolism
+BSU11010,bifunctional homocysteine S-methyltransferase/5,,bsu00450,Selenocompound metabolism
+BSU11010,bifunctional homocysteine S-methyltransferase/5,,bsu00670,One carbon pool by folate
+BSU11010,bifunctional homocysteine S-methyltransferase/5,,bsu01100,Metabolic pathways
+BSU11010,bifunctional homocysteine S-methyltransferase/5,,bsu01110,Biosynthesis of secondary metabolites
+BSU11010,bifunctional homocysteine S-methyltransferase/5,,bsu01120,Microbial metabolism in diverse environments
+BSU11010,bifunctional homocysteine S-methyltransferase/5,,bsu01230,Biosynthesis of amino acids
+BSU30820,2-succinyl-5-enolpyruvyl-6-hydroxy-3-cyclohexene-1-carboxylate synthase,,bsu00130,Ubiquinone and other terpenoid-quinone biosynthesis
+BSU30820,2-succinyl-5-enolpyruvyl-6-hydroxy-3-cyclohexene-1-carboxylate synthase,,bsu01100,Metabolic pathways
+BSU30820,2-succinyl-5-enolpyruvyl-6-hydroxy-3-cyclohexene-1-carboxylate synthase,,bsu01110,Biosynthesis of secondary metabolites
+BSU30820,2-succinyl-5-enolpyruvyl-6-hydroxy-3-cyclohexene-1-carboxylate synthase,,bsu01240,Biosynthesis of cofactors
+BSU30780,o-succinylbenzoate synthase,,bsu00130,Ubiquinone and other terpenoid-quinone biosynthesis
+BSU30780,o-succinylbenzoate synthase,,bsu01100,Metabolic pathways
+BSU30780,o-succinylbenzoate synthase,,bsu01110,Biosynthesis of secondary metabolites
+BSU30780,o-succinylbenzoate synthase,,bsu01240,Biosynthesis of cofactors
+BSU30790,2-succinylbenzoate-CoA ligase,,bsu00130,Ubiquinone and other terpenoid-quinone biosynthesis
+BSU30790,2-succinylbenzoate-CoA ligase,,bsu01100,Metabolic pathways
+BSU30790,2-succinylbenzoate-CoA ligase,,bsu01110,Biosynthesis of secondary metabolites
+BSU30790,2-succinylbenzoate-CoA ligase,,bsu01240,Biosynthesis of cofactors
+BSU30800,1,,bsu00130,Ubiquinone and other terpenoid-quinone biosynthesis
+BSU30800,1,,bsu01100,Metabolic pathways
+BSU30800,1,,bsu01110,Biosynthesis of secondary metabolites
+BSU30800,1,,bsu01240,Biosynthesis of cofactors
+BSU30810,esterase,,bsu00130,Ubiquinone and other terpenoid-quinone biosynthesis
+BSU30810,esterase,,bsu01100,Metabolic pathways
+BSU30810,esterase,,bsu01110,Biosynthesis of secondary metabolites
+BSU30810,esterase,,bsu01240,Biosynthesis of cofactors
+BSU38490,1,,bsu00130,Ubiquinone and other terpenoid-quinone biosynthesis
+BSU38490,1,,bsu01100,Metabolic pathways
+BSU38490,1,,bsu01110,Biosynthesis of secondary metabolites
+BSU38490,1,,bsu01240,Biosynthesis of cofactors
+BSU22750,demethylmenaquinone methyltransferase,,bsu00130,Ubiquinone and other terpenoid-quinone biosynthesis
+BSU22750,demethylmenaquinone methyltransferase,,bsu01100,Metabolic pathways
+BSU22750,demethylmenaquinone methyltransferase,,bsu01110,Biosynthesis of secondary metabolites
+BSU22750,demethylmenaquinone methyltransferase,,bsu01240,Biosynthesis of cofactors
+BSU24270,1-deoxy-D-xylulose-5-phosphate synthase,,bsu00730,Thiamine metabolism
+BSU24270,1-deoxy-D-xylulose-5-phosphate synthase,,bsu00900,Terpenoid backbone biosynthesis
+BSU24270,1-deoxy-D-xylulose-5-phosphate synthase,,bsu01100,Metabolic pathways
+BSU24270,1-deoxy-D-xylulose-5-phosphate synthase,,bsu01110,Biosynthesis of secondary metabolites
+BSU16550,1-deoxy-D-xylulose 5-phosphate reductoisomerase,,bsu00900,Terpenoid backbone biosynthesis
+BSU16550,1-deoxy-D-xylulose 5-phosphate reductoisomerase,,bsu01100,Metabolic pathways
+BSU16550,1-deoxy-D-xylulose 5-phosphate reductoisomerase,,bsu01110,Biosynthesis of secondary metabolites
+BSU00900,2-D-methyl-D-erythritol 4-phosphate cytidylyltransferase,,bsu00900,Terpenoid backbone biosynthesis
+BSU00900,2-D-methyl-D-erythritol 4-phosphate cytidylyltransferase,,bsu01100,Metabolic pathways
+BSU00900,2-D-methyl-D-erythritol 4-phosphate cytidylyltransferase,,bsu01110,Biosynthesis of secondary metabolites
+BSU00460,4-diphosphocytidyl-2C-methyl-D-erythritol kinase,,bsu00900,Terpenoid backbone biosynthesis
+BSU00460,4-diphosphocytidyl-2C-methyl-D-erythritol kinase,,bsu01100,Metabolic pathways
+BSU00460,4-diphosphocytidyl-2C-methyl-D-erythritol kinase,,bsu01110,Biosynthesis of secondary metabolites
+BSU00910,2-D-methyl-D-erythritol 2,,bsu00900,Terpenoid backbone biosynthesis
+BSU00910,2-D-methyl-D-erythritol 2,,bsu01100,Metabolic pathways
+BSU00910,2-D-methyl-D-erythritol 2,,bsu01110,Biosynthesis of secondary metabolites
+BSU25070,4-hydroxy-3-methylbut-2-en-1-yl diphosphate synthase (flavodoxin),,bsu00900,Terpenoid backbone biosynthesis
+BSU25070,4-hydroxy-3-methylbut-2-en-1-yl diphosphate synthase (flavodoxin),,bsu01100,Metabolic pathways
+BSU25070,4-hydroxy-3-methylbut-2-en-1-yl diphosphate synthase (flavodoxin),,bsu01110,Biosynthesis of secondary metabolites
+BSU25160,4-hydroxy-3-methylbut-2-enyl diphosphate reductase,,bsu00900,Terpenoid backbone biosynthesis
+BSU25160,4-hydroxy-3-methylbut-2-enyl diphosphate reductase,,bsu01100,Metabolic pathways
+BSU25160,4-hydroxy-3-methylbut-2-enyl diphosphate reductase,,bsu01110,Biosynthesis of secondary metabolites
+BSU22870,isopentenyl-diphosphate delta-isomerase,,bsu00900,Terpenoid backbone biosynthesis
+BSU22870,isopentenyl-diphosphate delta-isomerase,,bsu01100,Metabolic pathways
+BSU22870,isopentenyl-diphosphate delta-isomerase,,bsu01110,Biosynthesis of secondary metabolites
+BSU24280,farnesyl diphosphate synthase,,bsu00900,Terpenoid backbone biosynthesis
+BSU24280,farnesyl diphosphate synthase,,bsu01100,Metabolic pathways
+BSU24280,farnesyl diphosphate synthase,,bsu01110,Biosynthesis of secondary metabolites
+BSU22740,heptaprenyl diphosphate synthase component 2,,bsu00900,Terpenoid backbone biosynthesis
+BSU22740,heptaprenyl diphosphate synthase component 2,,bsu01110,Biosynthesis of secondary metabolites
+BSU22760,heptaprenyl diphosphate synthase component 1,,bsu00900,Terpenoid backbone biosynthesis
+BSU22760,heptaprenyl diphosphate synthase component 1,,bsu01110,Biosynthesis of secondary metabolites
+BSU22430,3-methyl-2-oxobutanoate hydroxymethyltransferase,,bsu00770,Pantothenate and CoA biosynthesis
+BSU22430,3-methyl-2-oxobutanoate hydroxymethyltransferase,,bsu01100,Metabolic pathways
+BSU22430,3-methyl-2-oxobutanoate hydroxymethyltransferase,,bsu01110,Biosynthesis of secondary metabolites
+BSU22430,3-methyl-2-oxobutanoate hydroxymethyltransferase,,bsu01240,Biosynthesis of cofactors
+BSU14440,oxidoreductase,,bsu00770,Pantothenate and CoA biosynthesis
+BSU14440,oxidoreductase,,bsu01100,Metabolic pathways
+BSU14440,oxidoreductase,,bsu01110,Biosynthesis of secondary metabolites
+BSU14440,oxidoreductase,,bsu01240,Biosynthesis of cofactors
+BSU22410,aspartate 1-decarboxylase,,bsu00410,beta-Alanine metabolism
+BSU22410,aspartate 1-decarboxylase,,bsu00770,Pantothenate and CoA biosynthesis
+BSU22410,aspartate 1-decarboxylase,,bsu01100,Metabolic pathways
+BSU22410,aspartate 1-decarboxylase,,bsu01110,Biosynthesis of secondary metabolites
+BSU22410,aspartate 1-decarboxylase,,bsu01240,Biosynthesis of cofactors
+BSU22420,pantothenate synthetase,,bsu00410,beta-Alanine metabolism
+BSU22420,pantothenate synthetase,,bsu00770,Pantothenate and CoA biosynthesis
+BSU22420,pantothenate synthetase,,bsu01100,Metabolic pathways
+BSU22420,pantothenate synthetase,,bsu01110,Biosynthesis of secondary metabolites
+BSU22420,pantothenate synthetase,,bsu01240,Biosynthesis of cofactors
+BSU00700,type III pantothenate kinase,,bsu00770,Pantothenate and CoA biosynthesis
+BSU00700,type III pantothenate kinase,,bsu01100,Metabolic pathways
+BSU00700,type III pantothenate kinase,,bsu01240,Biosynthesis of cofactors
+BSU15700,coenzyme A biosynthesis bifunctional protein CoaBC,,bsu00770,Pantothenate and CoA biosynthesis
+BSU15700,coenzyme A biosynthesis bifunctional protein CoaBC,,bsu01100,Metabolic pathways
+BSU15700,coenzyme A biosynthesis bifunctional protein CoaBC,,bsu01240,Biosynthesis of cofactors
+BSU15020,phosphopantetheine adenylyltransferase,,bsu00770,Pantothenate and CoA biosynthesis
+BSU15020,phosphopantetheine adenylyltransferase,,bsu01100,Metabolic pathways
+BSU15020,phosphopantetheine adenylyltransferase,,bsu01240,Biosynthesis of cofactors
+BSU29060,dephospho-CoA kinase,,bsu00770,Pantothenate and CoA biosynthesis
+BSU29060,dephospho-CoA kinase,,bsu01100,Metabolic pathways
+BSU29060,dephospho-CoA kinase,,bsu01240,Biosynthesis of cofactors
+BSU27870,L-aspartate oxidase,,bsu00250,"Alanine, aspartate and glutamate metabolism"
+BSU27870,L-aspartate oxidase,,bsu00760,Nicotinate and nicotinamide metabolism
+BSU27870,L-aspartate oxidase,,bsu01100,Metabolic pathways
+BSU27870,L-aspartate oxidase,,bsu01240,Biosynthesis of cofactors
+BSU27850,quinolinate synthase A,,bsu00760,Nicotinate and nicotinamide metabolism
+BSU27850,quinolinate synthase A,,bsu01100,Metabolic pathways
+BSU27850,quinolinate synthase A,,bsu01240,Biosynthesis of cofactors
+BSU27860,nicotinate-nucleotide pyrophosphorylase,,bsu00760,Nicotinate and nicotinamide metabolism
+BSU27860,nicotinate-nucleotide pyrophosphorylase,,bsu01100,Metabolic pathways
+BSU27860,nicotinate-nucleotide pyrophosphorylase,,bsu01240,Biosynthesis of cofactors
+BSU25640,nicotinate-nucleotide adenylyltransferase,,bsu00760,Nicotinate and nicotinamide metabolism
+BSU25640,nicotinate-nucleotide adenylyltransferase,,bsu01100,Metabolic pathways
+BSU25640,nicotinate-nucleotide adenylyltransferase,,bsu01240,Biosynthesis of cofactors
+BSU03130,NH(3)-dependent NAD(+) synthetase,,bsu00760,Nicotinate and nicotinamide metabolism
+BSU03130,NH(3)-dependent NAD(+) synthetase,,bsu01100,Metabolic pathways
+BSU03130,NH(3)-dependent NAD(+) synthetase,,bsu01240,Biosynthesis of cofactors
+BSU11610,inorganic polyphosphate/ATP-NAD kinase 1,,bsu00760,Nicotinate and nicotinamide metabolism
+BSU11610,inorganic polyphosphate/ATP-NAD kinase 1,,bsu01100,Metabolic pathways
+BSU11610,inorganic polyphosphate/ATP-NAD kinase 1,,bsu01240,Biosynthesis of cofactors
+BSU00110,pyridoxal biosynthesis lyase PdxS,,bsu00750,Vitamin B6 metabolism
+BSU00110,pyridoxal biosynthesis lyase PdxS,,bsu01100,Metabolic pathways
+BSU00110,pyridoxal biosynthesis lyase PdxS,,bsu01240,Biosynthesis of cofactors
+BSU00120,glutamine amidotransferase subunit PdxT,,bsu00750,Vitamin B6 metabolism
+BSU00120,glutamine amidotransferase subunit PdxT,,bsu01100,Metabolic pathways
+BSU00120,glutamine amidotransferase subunit PdxT,,bsu01240,Biosynthesis of cofactors
+BSU23260,riboflavin biosynthesis protein RibBA,,bsu00740,Riboflavin metabolism
+BSU23260,riboflavin biosynthesis protein RibBA,,bsu00790,Folate biosynthesis
+BSU23260,riboflavin biosynthesis protein RibBA,,bsu01100,Metabolic pathways
+BSU23260,riboflavin biosynthesis protein RibBA,,bsu01110,Biosynthesis of secondary metabolites
+BSU23260,riboflavin biosynthesis protein RibBA,,bsu01240,Biosynthesis of cofactors
+BSU23280,riboflavin biosynthesis protein RibD,,bsu00740,Riboflavin metabolism
+BSU23280,riboflavin biosynthesis protein RibD,,bsu01100,Metabolic pathways
+BSU23280,riboflavin biosynthesis protein RibD,,bsu01110,Biosynthesis of secondary metabolites
+BSU23280,riboflavin biosynthesis protein RibD,,bsu01240,Biosynthesis of cofactors
+BSU23280,riboflavin biosynthesis protein RibD,,bsu02024,Quorum sensing
+BSU23250,6,,bsu00740,Riboflavin metabolism
+BSU23250,6,,bsu01100,Metabolic pathways
+BSU23250,6,,bsu01110,Biosynthesis of secondary metabolites
+BSU23250,6,,bsu01240,Biosynthesis of cofactors
+BSU23270,riboflavin synthase,,bsu00740,Riboflavin metabolism
+BSU23270,riboflavin synthase,,bsu01100,Metabolic pathways
+BSU23270,riboflavin synthase,,bsu01110,Biosynthesis of secondary metabolites
+BSU23270,riboflavin synthase,,bsu01240,Biosynthesis of cofactors
+BSU16670,riboflavin biosynthesis protein RibC,,bsu00740,Riboflavin metabolism
+BSU16670,riboflavin biosynthesis protein RibC,,bsu01100,Metabolic pathways
+BSU16670,riboflavin biosynthesis protein RibC,,bsu01110,Biosynthesis of secondary metabolites
+BSU16670,riboflavin biosynthesis protein RibC,,bsu01240,Biosynthesis of cofactors
+BSU28170,glutamyl-tRNA reductase,,bsu00860,Porphyrin metabolism
+BSU28170,glutamyl-tRNA reductase,,bsu01100,Metabolic pathways
+BSU28170,glutamyl-tRNA reductase,,bsu01110,Biosynthesis of secondary metabolites
+BSU28170,glutamyl-tRNA reductase,,bsu01120,Microbial metabolism in diverse environments
+BSU28170,glutamyl-tRNA reductase,,bsu01240,Biosynthesis of cofactors
+BSU28120,glutamate-1-semialdehyde 2,,bsu00860,Porphyrin metabolism
+BSU28120,glutamate-1-semialdehyde 2,,bsu01100,Metabolic pathways
+BSU28120,glutamate-1-semialdehyde 2,,bsu01110,Biosynthesis of secondary metabolites
+BSU28120,glutamate-1-semialdehyde 2,,bsu01120,Microbial metabolism in diverse environments
+BSU28120,glutamate-1-semialdehyde 2,,bsu01240,Biosynthesis of cofactors
+BSU28130,delta-aminolevulinic acid dehydratase,,bsu00860,Porphyrin metabolism
+BSU28130,delta-aminolevulinic acid dehydratase,,bsu01100,Metabolic pathways
+BSU28130,delta-aminolevulinic acid dehydratase,,bsu01110,Biosynthesis of secondary metabolites
+BSU28130,delta-aminolevulinic acid dehydratase,,bsu01120,Microbial metabolism in diverse environments
+BSU28130,delta-aminolevulinic acid dehydratase,,bsu01240,Biosynthesis of cofactors
+BSU28150,porphobilinogen deaminase,,bsu00860,Porphyrin metabolism
+BSU28150,porphobilinogen deaminase,,bsu01100,Metabolic pathways
+BSU28150,porphobilinogen deaminase,,bsu01110,Biosynthesis of secondary metabolites
+BSU28150,porphobilinogen deaminase,,bsu01120,Microbial metabolism in diverse environments
+BSU28150,porphobilinogen deaminase,,bsu01240,Biosynthesis of cofactors
+BSU28140,uroporphyrinogen-iii synthase,,bsu00860,Porphyrin metabolism
+BSU28140,uroporphyrinogen-iii synthase,,bsu01100,Metabolic pathways
+BSU28140,uroporphyrinogen-iii synthase,,bsu01110,Biosynthesis of secondary metabolites
+BSU28140,uroporphyrinogen-iii synthase,,bsu01120,Microbial metabolism in diverse environments
+BSU28140,uroporphyrinogen-iii synthase,,bsu01240,Biosynthesis of cofactors
+BSU07520,Fe(3+)-citrate-binding protein YfmC,,bsu02010,ABC transporters
+BSU07510,Fe(3+)-citrate import system permease protein YfmD,,bsu02010,ABC transporters
+BSU07500,Fe(3+)-citrate import system permease protein YfmE,,bsu02010,ABC transporters
+BSU07490,Fe(3+)-citrate import ATP-binding protein YfmF,,bsu02010,ABC transporters
+BSU09840,oxygen-independent coproporphyrinogen-III oxidase,,bsu00860,Porphyrin metabolism
+BSU09840,oxygen-independent coproporphyrinogen-III oxidase,,bsu01100,Metabolic pathways
+BSU09840,oxygen-independent coproporphyrinogen-III oxidase,,bsu01110,Biosynthesis of secondary metabolites
+BSU09840,oxygen-independent coproporphyrinogen-III oxidase,,bsu01240,Biosynthesis of cofactors
+BSU10140,protoporphyrinogen oxidase,,bsu00860,Porphyrin metabolism
+BSU10140,protoporphyrinogen oxidase,,bsu01100,Metabolic pathways
+BSU10140,protoporphyrinogen oxidase,,bsu01110,Biosynthesis of secondary metabolites
+BSU10140,protoporphyrinogen oxidase,,bsu01240,Biosynthesis of cofactors
+BSU10130,ferrochelatase,,bsu00860,Porphyrin metabolism
+BSU10130,ferrochelatase,,bsu01100,Metabolic pathways
+BSU10130,ferrochelatase,,bsu01110,Biosynthesis of secondary metabolites
+BSU10130,ferrochelatase,,bsu01240,Biosynthesis of cofactors
+BSU14880,protoheme IX farnesyltransferase 2,,bsu00190,Oxidative phosphorylation
+BSU14880,protoheme IX farnesyltransferase 2,,bsu00860,Porphyrin metabolism
+BSU14880,protoheme IX farnesyltransferase 2,,bsu01100,Metabolic pathways
+BSU14880,protoheme IX farnesyltransferase 2,,bsu01110,Biosynthesis of secondary metabolites
+BSU14880,protoheme IX farnesyltransferase 2,,bsu01240,Biosynthesis of cofactors
+BSU14870,heme A synthase,,bsu00190,Oxidative phosphorylation
+BSU14870,heme A synthase,,bsu00860,Porphyrin metabolism
+BSU14870,heme A synthase,,bsu01100,Metabolic pathways
+BSU14870,heme A synthase,,bsu01110,Biosynthesis of secondary metabolites
+BSU14870,heme A synthase,,bsu01240,Biosynthesis of cofactors
+BSU14870,heme A synthase,,bsu02020,Two-component system
+BSU15610,uroporphyrinogen-iii C-methyltransferase,,bsu00860,Porphyrin metabolism
+BSU15610,uroporphyrinogen-iii C-methyltransferase,,bsu01100,Metabolic pathways
+BSU15610,uroporphyrinogen-iii C-methyltransferase,,bsu01110,Biosynthesis of secondary metabolites
+BSU15610,uroporphyrinogen-iii C-methyltransferase,,bsu01120,Microbial metabolism in diverse environments
+BSU15610,uroporphyrinogen-iii C-methyltransferase,,bsu01240,Biosynthesis of cofactors
+BSU15620,sirohydrochlorin ferrochelatase,,bsu00860,Porphyrin metabolism
+BSU15620,sirohydrochlorin ferrochelatase,,bsu01100,Metabolic pathways
+BSU15620,sirohydrochlorin ferrochelatase,,bsu01110,Biosynthesis of secondary metabolites
+BSU15620,sirohydrochlorin ferrochelatase,,bsu01240,Biosynthesis of cofactors
+BSU15630,precorrin-2 dehydrogenase,,bsu00860,Porphyrin metabolism
+BSU15630,precorrin-2 dehydrogenase,,bsu01100,Metabolic pathways
+BSU15630,precorrin-2 dehydrogenase,,bsu01110,Biosynthesis of secondary metabolites
+BSU15630,precorrin-2 dehydrogenase,,bsu01240,Biosynthesis of cofactors
+BSU11700,sulfur carrier protein ThiS adenylyltransferase,,bsu00730,Thiamine metabolism
+BSU11700,sulfur carrier protein ThiS adenylyltransferase,,bsu01100,Metabolic pathways
+BSU11700,sulfur carrier protein ThiS adenylyltransferase,,bsu01240,Biosynthesis of cofactors
+BSU11700,sulfur carrier protein ThiS adenylyltransferase,,bsu04122,Sulfur relay system
+BSU32690,cysteine desulfurase,,bsu00450,Selenocompound metabolism
+BSU32690,cysteine desulfurase,,bsu01100,Metabolic pathways
+BSU11690,thiazole synthase,,bsu00730,Thiamine metabolism
+BSU11690,thiazole synthase,,bsu01100,Metabolic pathways
+BSU11690,thiazole synthase,,bsu01240,Biosynthesis of cofactors
+BSU11670,glycine oxidase,,bsu00730,Thiamine metabolism
+BSU11670,glycine oxidase,,bsu01100,Metabolic pathways
+BSU11670,glycine oxidase,,bsu01240,Biosynthesis of cofactors
+BSU08790,phosphomethylpyrimidine synthase,,bsu00730,Thiamine metabolism
+BSU08790,phosphomethylpyrimidine synthase,,bsu01100,Metabolic pathways
+BSU08790,phosphomethylpyrimidine synthase,,bsu01240,Biosynthesis of cofactors
+BSU11710,hydroxymethylpyrimidine/phosphomethylpyrimidine kinase,,bsu00730,Thiamine metabolism
+BSU11710,hydroxymethylpyrimidine/phosphomethylpyrimidine kinase,,bsu01100,Metabolic pathways
+BSU11710,hydroxymethylpyrimidine/phosphomethylpyrimidine kinase,,bsu01240,Biosynthesis of cofactors
+BSU38290,thiamine-phosphate synthase,,bsu00730,Thiamine metabolism
+BSU38290,thiamine-phosphate synthase,,bsu01100,Metabolic pathways
+BSU38290,thiamine-phosphate synthase,,bsu01240,Biosynthesis of cofactors
+BSU05900,thiamine-monophosphate kinase,,bsu00730,Thiamine metabolism
+BSU05900,thiamine-monophosphate kinase,,bsu01100,Metabolic pathways
+BSU05900,thiamine-monophosphate kinase,,bsu01240,Biosynthesis of cofactors
+BSU31990,isochorismate synthase DhbC,,bsu00130,Ubiquinone and other terpenoid-quinone biosynthesis
+BSU31990,isochorismate synthase DhbC,,bsu01053,Biosynthesis of siderophore group nonribosomal peptides
+BSU31990,isochorismate synthase DhbC,,bsu01100,Metabolic pathways
+BSU31990,isochorismate synthase DhbC,,bsu01110,Biosynthesis of secondary metabolites
+BSU31980,2,,bsu01053,Biosynthesis of siderophore group nonribosomal peptides
+BSU31980,2,,bsu01110,Biosynthesis of secondary metabolites
+BSU31970,isochorismatase,,bsu01053,Biosynthesis of siderophore group nonribosomal peptides
+BSU31970,isochorismatase,,bsu01110,Biosynthesis of secondary metabolites
+BSU31960,dimodular nonribosomal peptide synthase,,bsu01053,Biosynthesis of siderophore group nonribosomal peptides
+BSU32010,ferri-bacillibactin esterase BesA,,Unclassified,Unclassified
+BSU38270,iron uptake system component EfeM,,Unclassified,Unclassified
+BSU09310,phosphoglucomutase,,bsu00010,Glycolysis / Gluconeogenesis
+BSU09310,phosphoglucomutase,,bsu00030,Pentose phosphate pathway
+BSU09310,phosphoglucomutase,,bsu00052,Galactose metabolism
+BSU09310,phosphoglucomutase,,bsu00230,Purine metabolism
+BSU09310,phosphoglucomutase,,bsu00500,Starch and sucrose metabolism
+BSU09310,phosphoglucomutase,,bsu00520,Amino sugar and nucleotide sugar metabolism
+BSU09310,phosphoglucomutase,,bsu00521,Streptomycin biosynthesis
+BSU09310,phosphoglucomutase,,bsu01100,Metabolic pathways
+BSU09310,phosphoglucomutase,,bsu01110,Biosynthesis of secondary metabolites
+BSU09310,phosphoglucomutase,,bsu01120,Microbial metabolism in diverse environments
+BSU09310,phosphoglucomutase,,bsu01250,Biosynthesis of nucleotide sugars
+BSU35670,UTP--glucose-1-phosphate uridylyltransferase,,bsu00040,Pentose and glucuronate interconversions
+BSU35670,UTP--glucose-1-phosphate uridylyltransferase,,bsu00052,Galactose metabolism
+BSU35670,UTP--glucose-1-phosphate uridylyltransferase,,bsu00500,Starch and sucrose metabolism
+BSU35670,UTP--glucose-1-phosphate uridylyltransferase,,bsu00520,Amino sugar and nucleotide sugar metabolism
+BSU35670,UTP--glucose-1-phosphate uridylyltransferase,,bsu00541,Biosynthesis of various nucleotide sugars
+BSU35670,UTP--glucose-1-phosphate uridylyltransferase,,bsu01100,Metabolic pathways
+BSU35670,UTP--glucose-1-phosphate uridylyltransferase,,bsu01110,Biosynthesis of secondary metabolites
+BSU35670,UTP--glucose-1-phosphate uridylyltransferase,,bsu01120,Microbial metabolism in diverse environments
+BSU35670,UTP--glucose-1-phosphate uridylyltransferase,,bsu01240,Biosynthesis of cofactors
+BSU35670,UTP--glucose-1-phosphate uridylyltransferase,,bsu01250,Biosynthesis of nucleotide sugars
+BSU01780,glutamine--fructose-6-phosphate aminotransferase,,bsu00250,"Alanine, aspartate and glutamate metabolism"
+BSU01780,glutamine--fructose-6-phosphate aminotransferase,,bsu00520,Amino sugar and nucleotide sugar metabolism
+BSU01780,glutamine--fructose-6-phosphate aminotransferase,,bsu01100,Metabolic pathways
+BSU01780,glutamine--fructose-6-phosphate aminotransferase,,bsu01250,Biosynthesis of nucleotide sugars
+BSU01770,phosphoglucosamine mutase,,bsu00520,Amino sugar and nucleotide sugar metabolism
+BSU01770,phosphoglucosamine mutase,,bsu01100,Metabolic pathways
+BSU01770,phosphoglucosamine mutase,,bsu01250,Biosynthesis of nucleotide sugars
+BSU00500,bifunctional N-acetylglucosamine-1-phosphate uridyltransferase/glucosamine-1-phosphate acetyltransferase,,bsu00520,Amino sugar and nucleotide sugar metabolism
+BSU00500,bifunctional N-acetylglucosamine-1-phosphate uridyltransferase/glucosamine-1-phosphate acetyltransferase,,bsu00541,Biosynthesis of various nucleotide sugars
+BSU00500,bifunctional N-acetylglucosamine-1-phosphate uridyltransferase/glucosamine-1-phosphate acetyltransferase,,bsu01100,Metabolic pathways
+BSU00500,bifunctional N-acetylglucosamine-1-phosphate uridyltransferase/glucosamine-1-phosphate acetyltransferase,,bsu01250,Biosynthesis of nucleotide sugars
+BSU36760,UDP-N-acetylglucosamine 1-carboxyvinyltransferase 1,,bsu00520,Amino sugar and nucleotide sugar metabolism
+BSU36760,UDP-N-acetylglucosamine 1-carboxyvinyltransferase 1,,bsu00550,Peptidoglycan biosynthesis
+BSU36760,UDP-N-acetylglucosamine 1-carboxyvinyltransferase 1,,bsu01100,Metabolic pathways
+BSU36760,UDP-N-acetylglucosamine 1-carboxyvinyltransferase 1,,bsu01250,Biosynthesis of nucleotide sugars
+BSU15230,UDP-N-acetylenolpyruvoylglucosamine reductase,,bsu00520,Amino sugar and nucleotide sugar metabolism
+BSU15230,UDP-N-acetylenolpyruvoylglucosamine reductase,,bsu00550,Peptidoglycan biosynthesis
+BSU15230,UDP-N-acetylenolpyruvoylglucosamine reductase,,bsu01100,Metabolic pathways
+BSU15230,UDP-N-acetylenolpyruvoylglucosamine reductase,,bsu01250,Biosynthesis of nucleotide sugars
+BSU29790,UDP-N-acetylmuramate--L-alanine ligase,,bsu00550,Peptidoglycan biosynthesis
+BSU29790,UDP-N-acetylmuramate--L-alanine ligase,,bsu01100,Metabolic pathways
+BSU15200,UDP-N-acetylmuramoylalanine--D-glutamate ligase,,bsu00470,D-Amino acid metabolism
+BSU15200,UDP-N-acetylmuramoylalanine--D-glutamate ligase,,bsu00550,Peptidoglycan biosynthesis
+BSU15200,UDP-N-acetylmuramoylalanine--D-glutamate ligase,,bsu01100,Metabolic pathways
+BSU15180,UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2,,bsu00300,Lysine biosynthesis
+BSU15180,UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2,,bsu00550,Peptidoglycan biosynthesis
+BSU15180,UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2,,bsu01100,Metabolic pathways
+BSU04570,UDP-N-acetylmuramoyl-tripeptide--D-alanyl-D-alanine ligase,,bsu00300,Lysine biosynthesis
+BSU04570,UDP-N-acetylmuramoyl-tripeptide--D-alanyl-D-alanine ligase,,bsu00550,Peptidoglycan biosynthesis
+BSU04570,UDP-N-acetylmuramoyl-tripeptide--D-alanyl-D-alanine ligase,,bsu01100,Metabolic pathways
+BSU04570,UDP-N-acetylmuramoyl-tripeptide--D-alanyl-D-alanine ligase,,bsu01502,Vancomycin resistance
+BSU15190,phospho-n-acetylmuramoyl-pentapeptide-transferase,,bsu00550,Peptidoglycan biosynthesis
+BSU15190,phospho-n-acetylmuramoyl-pentapeptide-transferase,,bsu01100,Metabolic pathways
+BSU15190,phospho-n-acetylmuramoyl-pentapeptide-transferase,,bsu01502,Vancomycin resistance
+BSU15220,UDP-N-acetylglucosamine--N-acetylmuramyl-(pentapeptide) pyrophosphoryl-undecaprenol N-acetylglucosamine transferase,,bsu00550,Peptidoglycan biosynthesis
+BSU15220,UDP-N-acetylglucosamine--N-acetylmuramyl-(pentapeptide) pyrophosphoryl-undecaprenol N-acetylglucosamine transferase,,bsu01100,Metabolic pathways
+BSU15220,UDP-N-acetylglucosamine--N-acetylmuramyl-(pentapeptide) pyrophosphoryl-undecaprenol N-acetylglucosamine transferase,,bsu01502,Vancomycin resistance
+BSU22830,glycerol-3-phosphate dehydrogenase,,bsu00564,Glycerophospholipid metabolism
+BSU22830,glycerol-3-phosphate dehydrogenase,,bsu01100,Metabolic pathways
+BSU22830,glycerol-3-phosphate dehydrogenase,,bsu01110,Biosynthesis of secondary metabolites
+BSU35740,glycerol-3-phosphate cytidylyltransferase,,bsu00564,Glycerophospholipid metabolism
+BSU35660,UDP-N-acetylglucosamine 2-epimerase,,bsu00520,Amino sugar and nucleotide sugar metabolism
+BSU35660,UDP-N-acetylglucosamine 2-epimerase,,bsu00541,Biosynthesis of various nucleotide sugars
+BSU35660,UDP-N-acetylglucosamine 2-epimerase,,bsu01100,Metabolic pathways
+BSU35660,UDP-N-acetylglucosamine 2-epimerase,,bsu01250,Biosynthesis of nucleotide sugars
+BSU35660,UDP-N-acetylglucosamine 2-epimerase,,bsu02020,Two-component system
+BSU35530,undecaprenyl-phosphate N-acetylglucosaminyl 1-phosphate transferase,,bsu00542,O-Antigen repeat unit biosynthesis
+BSU35530,undecaprenyl-phosphate N-acetylglucosaminyl 1-phosphate transferase,,bsu00543,Exopolysaccharide biosynthesis
+BSU35530,undecaprenyl-phosphate N-acetylglucosaminyl 1-phosphate transferase,,bsu00552,Teichoic acid biosynthesis
+BSU35530,undecaprenyl-phosphate N-acetylglucosaminyl 1-phosphate transferase,,bsu01100,Metabolic pathways
+BSU35750,N-acetylmannosaminyltransferase,,bsu00552,Teichoic acid biosynthesis
+BSU35760,CDP-glycerol:glycerophosphate glycerophosphotransferase,,bsu00552,Teichoic acid biosynthesis
+BSU35720,CDP-glycerol:poly,,bsu00552,Teichoic acid biosynthesis
+BSU35730,poly(glycerol-phosphate) alpha-glucosyltransferase,,bsu00552,Teichoic acid biosynthesis
+BSU38500,D-alanine--poly(phosphoribitol) ligase subunit 1,,bsu00470,D-Amino acid metabolism
+BSU38500,D-alanine--poly(phosphoribitol) ligase subunit 1,,bsu00552,Teichoic acid biosynthesis
+BSU38500,D-alanine--poly(phosphoribitol) ligase subunit 1,,bsu01100,Metabolic pathways
+BSU38500,D-alanine--poly(phosphoribitol) ligase subunit 1,,bsu01503,Cationic antimicrobial peptide (CAMP) resistance
+BSU38500,D-alanine--poly(phosphoribitol) ligase subunit 1,,bsu02020,Two-component system
+BSU38510,protein DltB,,bsu00552,Teichoic acid biosynthesis
+BSU38510,protein DltB,,bsu01503,Cationic antimicrobial peptide (CAMP) resistance
+BSU38510,protein DltB,,bsu02020,Two-component system
+BSU38520,D-alanine--poly(phosphoribitol) ligase subunit 2,,bsu00470,D-Amino acid metabolism
+BSU38520,D-alanine--poly(phosphoribitol) ligase subunit 2,,bsu00552,Teichoic acid biosynthesis
+BSU38520,D-alanine--poly(phosphoribitol) ligase subunit 2,,bsu01100,Metabolic pathways
+BSU38520,D-alanine--poly(phosphoribitol) ligase subunit 2,,bsu01503,Cationic antimicrobial peptide (CAMP) resistance
+BSU38520,D-alanine--poly(phosphoribitol) ligase subunit 2,,bsu02020,Two-component system
+BSU38530,poly D-alanine transfer protein DltD,,bsu00552,Teichoic acid biosynthesis
+BSU38530,poly D-alanine transfer protein DltD,,bsu01503,Cationic antimicrobial peptide (CAMP) resistance
+BSU38530,poly D-alanine transfer protein DltD,,bsu02020,Two-component system
+BSU38540,oxidoreductase,,Unclassified,Unclassified
+BSU35710,teichoic acid translocation permease protein TagG,,bsu02010,ABC transporters
+BSU35700,teichoic acids export ATP-binding protein TagH,,bsu02010,ABC transporters
+BSU29200,acetyl-CoA carboxylase carboxyltransferase subunit alpha,,bsu00061,Fatty acid biosynthesis
+BSU29200,acetyl-CoA carboxylase carboxyltransferase subunit alpha,,bsu00620,Pyruvate metabolism
+BSU29200,acetyl-CoA carboxylase carboxyltransferase subunit alpha,,bsu00640,Propanoate metabolism
+BSU29200,acetyl-CoA carboxylase carboxyltransferase subunit alpha,,bsu00720,Other carbon fixation pathways
+BSU29200,acetyl-CoA carboxylase carboxyltransferase subunit alpha,,bsu01100,Metabolic pathways
+BSU29200,acetyl-CoA carboxylase carboxyltransferase subunit alpha,,bsu01110,Biosynthesis of secondary metabolites
+BSU29200,acetyl-CoA carboxylase carboxyltransferase subunit alpha,,bsu01120,Microbial metabolism in diverse environments
+BSU29200,acetyl-CoA carboxylase carboxyltransferase subunit alpha,,bsu01200,Carbon metabolism
+BSU29200,acetyl-CoA carboxylase carboxyltransferase subunit alpha,,bsu01212,Fatty acid metabolism
+BSU24350,acetyl-CoA carboxylase biotin carboxyl carrier protein subunit,,bsu00061,Fatty acid biosynthesis
+BSU24350,acetyl-CoA carboxylase biotin carboxyl carrier protein subunit,,bsu00620,Pyruvate metabolism
+BSU24350,acetyl-CoA carboxylase biotin carboxyl carrier protein subunit,,bsu00640,Propanoate metabolism
+BSU24350,acetyl-CoA carboxylase biotin carboxyl carrier protein subunit,,bsu00720,Other carbon fixation pathways
+BSU24350,acetyl-CoA carboxylase biotin carboxyl carrier protein subunit,,bsu01100,Metabolic pathways
+BSU24350,acetyl-CoA carboxylase biotin carboxyl carrier protein subunit,,bsu01110,Biosynthesis of secondary metabolites
+BSU24350,acetyl-CoA carboxylase biotin carboxyl carrier protein subunit,,bsu01120,Microbial metabolism in diverse environments
+BSU24350,acetyl-CoA carboxylase biotin carboxyl carrier protein subunit,,bsu01200,Carbon metabolism
+BSU24350,acetyl-CoA carboxylase biotin carboxyl carrier protein subunit,,bsu01212,Fatty acid metabolism
+BSU24340,acetyl-CoA carboxylase biotin carboxylase subunit,,bsu00061,Fatty acid biosynthesis
+BSU24340,acetyl-CoA carboxylase biotin carboxylase subunit,,bsu00620,Pyruvate metabolism
+BSU24340,acetyl-CoA carboxylase biotin carboxylase subunit,,bsu00640,Propanoate metabolism
+BSU24340,acetyl-CoA carboxylase biotin carboxylase subunit,,bsu00720,Other carbon fixation pathways
+BSU24340,acetyl-CoA carboxylase biotin carboxylase subunit,,bsu01100,Metabolic pathways
+BSU24340,acetyl-CoA carboxylase biotin carboxylase subunit,,bsu01110,Biosynthesis of secondary metabolites
+BSU24340,acetyl-CoA carboxylase biotin carboxylase subunit,,bsu01120,Microbial metabolism in diverse environments
+BSU24340,acetyl-CoA carboxylase biotin carboxylase subunit,,bsu01200,Carbon metabolism
+BSU24340,acetyl-CoA carboxylase biotin carboxylase subunit,,bsu01212,Fatty acid metabolism
+BSU29210,acetyl-CoA carboxylase carboxyltransferase subunit beta,,bsu00061,Fatty acid biosynthesis
+BSU29210,acetyl-CoA carboxylase carboxyltransferase subunit beta,,bsu00620,Pyruvate metabolism
+BSU29210,acetyl-CoA carboxylase carboxyltransferase subunit beta,,bsu00640,Propanoate metabolism
+BSU29210,acetyl-CoA carboxylase carboxyltransferase subunit beta,,bsu00720,Other carbon fixation pathways
+BSU29210,acetyl-CoA carboxylase carboxyltransferase subunit beta,,bsu01100,Metabolic pathways
+BSU29210,acetyl-CoA carboxylase carboxyltransferase subunit beta,,bsu01110,Biosynthesis of secondary metabolites
+BSU29210,acetyl-CoA carboxylase carboxyltransferase subunit beta,,bsu01120,Microbial metabolism in diverse environments
+BSU29210,acetyl-CoA carboxylase carboxyltransferase subunit beta,,bsu01200,Carbon metabolism
+BSU29210,acetyl-CoA carboxylase carboxyltransferase subunit beta,,bsu01212,Fatty acid metabolism
+BSU15900,malonyl CoA-acyl carrier protein transacylase,,bsu00061,Fatty acid biosynthesis
+BSU15900,malonyl CoA-acyl carrier protein transacylase,,bsu00074,Mycolic acid biosynthesis
+BSU15900,malonyl CoA-acyl carrier protein transacylase,,bsu01100,Metabolic pathways
+BSU15900,malonyl CoA-acyl carrier protein transacylase,,bsu01110,Biosynthesis of secondary metabolites
+BSU15900,malonyl CoA-acyl carrier protein transacylase,,bsu01212,Fatty acid metabolism
+BSU11340,3-oxoacyl-[acyl-carrier-protein] synthase 2,,bsu00061,Fatty acid biosynthesis
+BSU11340,3-oxoacyl-[acyl-carrier-protein] synthase 2,,bsu00780,Biotin metabolism
+BSU11340,3-oxoacyl-[acyl-carrier-protein] synthase 2,,bsu01100,Metabolic pathways
+BSU11340,3-oxoacyl-[acyl-carrier-protein] synthase 2,,bsu01212,Fatty acid metabolism
+BSU11340,3-oxoacyl-[acyl-carrier-protein] synthase 2,,bsu01240,Biosynthesis of cofactors
+BSU15910,3-oxoacyl-[acyl-carrier-protein] reductase FabG,,bsu00061,Fatty acid biosynthesis
+BSU15910,3-oxoacyl-[acyl-carrier-protein] reductase FabG,,bsu00780,Biotin metabolism
+BSU15910,3-oxoacyl-[acyl-carrier-protein] reductase FabG,,bsu01100,Metabolic pathways
+BSU15910,3-oxoacyl-[acyl-carrier-protein] reductase FabG,,bsu01110,Biosynthesis of secondary metabolites
+BSU15910,3-oxoacyl-[acyl-carrier-protein] reductase FabG,,bsu01212,Fatty acid metabolism
+BSU15910,3-oxoacyl-[acyl-carrier-protein] reductase FabG,,bsu01240,Biosynthesis of cofactors
+BSU36370,3-hydroxyacyl-[acyl-carrier-protein] dehydratase FabZ,,bsu00061,Fatty acid biosynthesis
+BSU36370,3-hydroxyacyl-[acyl-carrier-protein] dehydratase FabZ,,bsu00780,Biotin metabolism
+BSU36370,3-hydroxyacyl-[acyl-carrier-protein] dehydratase FabZ,,bsu01100,Metabolic pathways
+BSU36370,3-hydroxyacyl-[acyl-carrier-protein] dehydratase FabZ,,bsu01212,Fatty acid metabolism
+BSU36370,3-hydroxyacyl-[acyl-carrier-protein] dehydratase FabZ,,bsu01240,Biosynthesis of cofactors
+BSU08650,enoyl-[acyl-carrier-protein] reductase [NADPH] FabL,,bsu00061,Fatty acid biosynthesis
+BSU08650,enoyl-[acyl-carrier-protein] reductase [NADPH] FabL,,bsu01100,Metabolic pathways
+BSU08650,enoyl-[acyl-carrier-protein] reductase [NADPH] FabL,,bsu01212,Fatty acid metabolism
+BSU10170,3-oxoacyl-ACP synthase III,,bsu00061,Fatty acid biosynthesis
+BSU10170,3-oxoacyl-ACP synthase III,,bsu01100,Metabolic pathways
+BSU10170,3-oxoacyl-ACP synthase III,,bsu01212,Fatty acid metabolism
+BSU11330,3-oxoacyl-ACP synthase III,,bsu00061,Fatty acid biosynthesis
+BSU11330,3-oxoacyl-ACP synthase III,,bsu01100,Metabolic pathways
+BSU11330,3-oxoacyl-ACP synthase III,,bsu01212,Fatty acid metabolism
+BSU15890,phosphate acyltransferase,,bsu00561,Glycerolipid metabolism
+BSU15890,phosphate acyltransferase,,bsu01100,Metabolic pathways
+BSU15890,phosphate acyltransferase,,bsu01110,Biosynthesis of secondary metabolites
+BSU18070,glycerol-3-phosphate acyltransferase,,bsu00561,Glycerolipid metabolism
+BSU18070,glycerol-3-phosphate acyltransferase,,bsu00564,Glycerophospholipid metabolism
+BSU18070,glycerol-3-phosphate acyltransferase,,bsu01100,Metabolic pathways
+BSU18070,glycerol-3-phosphate acyltransferase,,bsu01110,Biosynthesis of secondary metabolites
+BSU09540,1-acyl-sn-glycerol-3-phosphate acyltransferase,,bsu00561,Glycerolipid metabolism
+BSU09540,1-acyl-sn-glycerol-3-phosphate acyltransferase,,bsu00564,Glycerophospholipid metabolism
+BSU09540,1-acyl-sn-glycerol-3-phosphate acyltransferase,,bsu01100,Metabolic pathways
+BSU09540,1-acyl-sn-glycerol-3-phosphate acyltransferase,,bsu01110,Biosynthesis of secondary metabolites
+BSU16540,phosphatidate cytidylyltransferase,,bsu00564,Glycerophospholipid metabolism
+BSU16540,phosphatidate cytidylyltransferase,,bsu01100,Metabolic pathways
+BSU16540,phosphatidate cytidylyltransferase,,bsu01110,Biosynthesis of secondary metabolites
+BSU02270,CDP-diacylglycerol--serine O-phosphatidyltransferase,,bsu00260,"Glycine, serine and threonine metabolism"
+BSU02270,CDP-diacylglycerol--serine O-phosphatidyltransferase,,bsu00564,Glycerophospholipid metabolism
+BSU02270,CDP-diacylglycerol--serine O-phosphatidyltransferase,,bsu01100,Metabolic pathways
+BSU02270,CDP-diacylglycerol--serine O-phosphatidyltransferase,,bsu01110,Biosynthesis of secondary metabolites
+BSU02290,phosphatidylserine decarboxylase proenzyme,,bsu00564,Glycerophospholipid metabolism
+BSU02290,phosphatidylserine decarboxylase proenzyme,,bsu01100,Metabolic pathways
+BSU02290,phosphatidylserine decarboxylase proenzyme,,bsu01110,Biosynthesis of secondary metabolites
+BSU35880,PGA biosynthesis protein CapA,,Unclassified,Unclassified
+BSU36590,cardiolipin synthase,,bsu00564,Glycerophospholipid metabolism
+BSU36590,cardiolipin synthase,,bsu01100,Metabolic pathways
+BSU21920,processive diacylglycerol glucosyltransferase,,bsu00552,Teichoic acid biosynthesis
+BSU21920,processive diacylglycerol glucosyltransferase,,bsu00561,Glycerolipid metabolism
+BSU21920,processive diacylglycerol glucosyltransferase,,bsu01100,Metabolic pathways
+BSU15980,signal recognition particle protein,,bsu02024,Quorum sensing
+BSU15980,signal recognition particle protein,,bsu03060,Protein export
+BSU15980,signal recognition particle protein,,bsu03070,Bacterial secretion system
+BSU23890,membrane protein insertase MisCB,,bsu02024,Quorum sensing
+BSU23890,membrane protein insertase MisCB,,bsu03060,Protein export
+BSU23890,membrane protein insertase MisCB,,bsu03070,Bacterial secretion system
+BSU27700,preprotein translocase subunit YajC,,bsu02024,Quorum sensing
+BSU27700,preprotein translocase subunit YajC,,bsu03060,Protein export
+BSU27700,preprotein translocase subunit YajC,,bsu03070,Bacterial secretion system
+BSU15950,signal recognition particle receptor FtsY,,bsu02024,Quorum sensing
+BSU15950,signal recognition particle receptor FtsY,,bsu03060,Protein export
+BSU15950,signal recognition particle receptor FtsY,,bsu03070,Bacterial secretion system
+BSU35300,protein translocase subunit SecA,,bsu02024,Quorum sensing
+BSU35300,protein translocase subunit SecA,,bsu03060,Protein export
+BSU35300,protein translocase subunit SecA,,bsu03070,Bacterial secretion system
+BSU01360,protein translocase subunit SecY,,bsu02024,Quorum sensing
+BSU01360,protein translocase subunit SecY,,bsu03060,Protein export
+BSU01360,protein translocase subunit SecY,,bsu03070,Bacterial secretion system
+BSU01000,preprotein translocase subunit SecE,,bsu02024,Quorum sensing
+BSU01000,preprotein translocase subunit SecE,,bsu03060,Protein export
+BSU01000,preprotein translocase subunit SecE,,bsu03070,Bacterial secretion system
+BSU33630,protein-export membrane protein SecG,,bsu02024,Quorum sensing
+BSU33630,protein-export membrane protein SecG,,bsu03060,Protein export
+BSU33630,protein-export membrane protein SecG,,bsu03070,Bacterial secretion system
+BSU27650,protein translocase subunit SecDF,,bsu02024,Quorum sensing
+BSU27650,protein translocase subunit SecDF,,bsu03060,Protein export
+BSU27650,protein translocase subunit SecDF,,bsu03070,Bacterial secretion system
+BSU23310,signal peptidase I S,,bsu03060,Protein export
+BSU14410,signal peptidase I T,,bsu03060,Protein export
+BSU29180,pyruvate kinase,,bsu00010,Glycolysis / Gluconeogenesis
+BSU29180,pyruvate kinase,,bsu00620,Pyruvate metabolism
+BSU29180,pyruvate kinase,,bsu01100,Metabolic pathways
+BSU29180,pyruvate kinase,,bsu01110,Biosynthesis of secondary metabolites
+BSU29180,pyruvate kinase,,bsu01120,Microbial metabolism in diverse environments
+BSU29180,pyruvate kinase,,bsu01200,Carbon metabolism
+BSU29180,pyruvate kinase,,bsu01230,Biosynthesis of amino acids

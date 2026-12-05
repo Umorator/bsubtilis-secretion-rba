@@ -1,0 +1,12 @@
+claim,description,short_description,n_supported,n_evaluated,support_fraction,failing_variants
+C1,T1: Asn best supplement for all 4 natural proteins,Asn best supplement for all 4 natural proteins,6,9,0.6666666666666666,cap0.5x_atp0.5x; cap0.5x_atp1.5x; cap0.5x_atp1x
+C2,"T1: top-5 supplements within {asn,asp,gln,glu,met}","top-5 supplements within {asn,asp,gln,glu,met}",6,9,0.6666666666666666,cap0.5x_atp0.5x; cap0.5x_atp1.5x; cap0.5x_atp1x
+C3,"T2: top-5 benefit set = {N,D,Q,E,M}","top-5 benefit set = {N,D,Q,E,M}",9,9,1.0,
+C4,T3: R2(cost vs phosphate) < 0.30,R2(cost vs phosphate) < 0.30,9,9,1.0,
+C5,T3: Met most expensive; Trp < Met,Met most expensive; Trp < Met,9,9,1.0,
+C6,T3: cognate supplement best in majority (>10/20),cognate supplement best in majority (>10/20),9,9,1.0,
+C7,"T3: exceptions P/S->gln, D->asn, A/E->{asn,gln}","exceptions P/S->gln, D->asn, A/E->{asn,gln}",6,9,0.6666666666666666,cap0.5x_atp0.5x; cap0.5x_atp1.5x; cap0.5x_atp1x
+C8,T4: E3 (BSU14610) largest |Delta| among 'Both',E3 (BSU14610) largest |Delta| among 'Both',6,9,0.6666666666666666,cap0.5x_atp0.5x; cap0.5x_atp1.5x; cap0.5x_atp1x
+C9,T4: PDH+Pta+Ack all pass dual threshold,PDH+Pta+Ack all pass dual threshold,5,9,0.5555555555555556,cap0.5x_atp0.5x; cap0.5x_atp1.5x; cap0.5x_atp1x; cap1.5x_atp0.5x
+C10,T4: condition-specific sets match nominal; Pyk LOW-only,condition-specific sets match nominal; Pyk LOW-only,2,9,0.2222222222222222,cap0.5x_atp0.5x; cap0.5x_atp1.5x; cap0.5x_atp1x; cap1.5x_atp0.5x; cap1.5x_atp1.5x; cap1.5x_atp1x; cap1x_atp1.5x
+C11,T4: Epdh/Epta/EackA fluxes increase HIGH vs LOW,Epdh/Epta/EackA fluxes increase HIGH vs LOW,9,9,1.0,

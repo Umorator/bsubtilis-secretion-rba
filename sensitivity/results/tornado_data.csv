@@ -1,0 +1,46 @@
+variant,scalar,value
+cap0.5x_atp0.5x,WT growth (T2 NONE),0.594482421875
+cap0.5x_atp0.5x,Asn benefit (T2),0.12012320328542095
+cap0.5x_atp0.5x,Met relative cost (T3),1.742721979621543
+cap0.5x_atp0.5x,Subtilisin growth HIGH (T4),0.320587158203125
+cap0.5x_atp0.5x,E3 Delta proteome pp (T4),2.5395015013496267
+cap0.5x_atp1.5x,WT growth (T2 NONE),0.594482421875
+cap0.5x_atp1.5x,Asn benefit (T2),0.12012320328542095
+cap0.5x_atp1.5x,Met relative cost (T3),1.6293422025129343
+cap0.5x_atp1.5x,Subtilisin growth HIGH (T4),0.289764404296875
+cap0.5x_atp1.5x,E3 Delta proteome pp (T4),2.5322740220538473
+cap0.5x_atp1x,WT growth (T2 NONE),0.594482421875
+cap0.5x_atp1x,Asn benefit (T2),0.12012320328542095
+cap0.5x_atp1x,Met relative cost (T3),1.7127659574468086
+cap0.5x_atp1x,Subtilisin growth HIGH (T4),0.3076934814453125
+cap0.5x_atp1x,E3 Delta proteome pp (T4),2.439122460873649
+cap1.5x_atp0.5x,WT growth (T2 NONE),0.594482421875
+cap1.5x_atp0.5x,Asn benefit (T2),0.12012320328542095
+cap1.5x_atp0.5x,Met relative cost (T3),1.7737752161383284
+cap1.5x_atp0.5x,Subtilisin growth HIGH (T4),0.3409576416015625
+cap1.5x_atp0.5x,E3 Delta proteome pp (T4),3.05836921378973
+cap1.5x_atp1.5x,WT growth (T2 NONE),0.594482421875
+cap1.5x_atp1.5x,Asn benefit (T2),0.12012320328542095
+cap1.5x_atp1.5x,Met relative cost (T3),1.7204537138675449
+cap1.5x_atp1.5x,Subtilisin growth HIGH (T4),0.324554443359375
+cap1.5x_atp1.5x,E3 Delta proteome pp (T4),5.538762099419774
+cap1.5x_atp1x,WT growth (T2 NONE),0.594482421875
+cap1.5x_atp1x,Asn benefit (T2),0.12012320328542095
+cap1.5x_atp1x,Met relative cost (T3),1.7465504720406682
+cap1.5x_atp1x,Subtilisin growth HIGH (T4),0.332489013671875
+cap1.5x_atp1x,E3 Delta proteome pp (T4),4.772842207316027
+cap1x_atp0.5x,WT growth (T2 NONE),0.594482421875
+cap1x_atp0.5x,Asn benefit (T2),0.12012320328542095
+cap1x_atp0.5x,Met relative cost (T3),1.7659804983748646
+cap1x_atp0.5x,Subtilisin growth HIGH (T4),0.3374481201171875
+cap1x_atp0.5x,E3 Delta proteome pp (T4),4.090927502139875
+cap1x_atp1.5x,WT growth (T2 NONE),0.594482421875
+cap1x_atp1.5x,Asn benefit (T2),0.12012320328542095
+cap1x_atp1.5x,Met relative cost (T3),1.7134996331621424
+cap1x_atp1.5x,Subtilisin growth HIGH (T4),0.3205108642578125
+cap1x_atp1.5x,E3 Delta proteome pp (T4),5.699327306318543
+cap1x_atp1x,WT growth (T2 NONE),0.594482421875
+cap1x_atp1x,Asn benefit (T2),0.12012320328542095
+cap1x_atp1x,Met relative cost (T3),1.7393520203858754
+cap1x_atp1x,Subtilisin growth HIGH (T4),0.3290557861328125
+cap1x_atp1x,E3 Delta proteome pp (T4),5.328405147960962

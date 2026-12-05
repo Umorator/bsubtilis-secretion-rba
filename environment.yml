@@ -1,0 +1,19 @@
+name: rba_gurobi
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - scipy
+  - matplotlib
+  - seaborn
+  - networkx
+  - scikit-learn
+  - plotly
+  - pip
+  - pip:
+      - rba==3.0
+      - gurobipy
+      - bioservices
+      - adjustText

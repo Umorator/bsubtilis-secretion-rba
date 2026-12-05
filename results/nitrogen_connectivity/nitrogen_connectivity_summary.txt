@@ -1,0 +1,98 @@
+================================================================================
+NITROGEN-SPECIFIC CONNECTIVITY ANALYSIS
+================================================================================
+
+BENEFICIAL AMINO ACIDS (Asn, Asp, Gln, Glu, Met):
+--------------------------------------------------
+
+GLU:
+  Total degree: 49
+  Nitrogen out-degree: 9
+  Downstream reach: 10 amino acids
+  Unique nitrogen products: 10
+  Nitrogen score: 1.000
+
+ASP:
+  Total degree: 26
+  Nitrogen out-degree: 2
+  Downstream reach: 10 amino acids
+  Unique nitrogen products: 3
+  Nitrogen score: 0.461
+
+GLN:
+  Total degree: 26
+  Nitrogen out-degree: 2
+  Downstream reach: 10 amino acids
+  Unique nitrogen products: 3
+  Nitrogen score: 0.442
+
+ASN:
+  Total degree: 12
+  Nitrogen out-degree: 1
+  Downstream reach: 10 amino acids
+  Unique nitrogen products: 2
+  Nitrogen score: 0.383
+
+MET:
+  Total degree: 19
+  Nitrogen out-degree: 0
+  Downstream reach: 0 amino acids
+  Unique nitrogen products: 0
+  Nitrogen score: 0.018
+
+
+HIGH-DEGREE BUT NON-BENEFICIAL (Ala, Gly, Ser):
+--------------------------------------------------
+
+SER:
+  Total degree: 18
+  Nitrogen out-degree: 2
+  Downstream reach: 2 amino acids
+  Unique nitrogen products: 3
+  Nitrogen score: 0.224
+
+ALA:
+  Total degree: 21
+  Nitrogen out-degree: 0
+  Downstream reach: 0 amino acids
+  Unique nitrogen products: 1
+  Nitrogen score: 0.056
+
+GLY:
+  Total degree: 23
+  Nitrogen out-degree: 0
+  Downstream reach: 0 amino acids
+  Unique nitrogen products: 1
+  Nitrogen score: 0.038
+
+
+CORRELATION ANALYSIS:
+--------------------------------------------------
+Correlation between nitrogen score and total degree: 0.860
+Mean nitrogen score (beneficial): 0.461
+Mean nitrogen score (non-beneficial): 0.038
+Fold difference: 12.13x
+
+
+RANKING BY NITROGEN SCORE:
+--------------------------------------------------
+ 1. GLU  - Score: 1.000 ***
+ 2. ASP  - Score: 0.461 ***
+ 3. GLN  - Score: 0.442 ***
+ 4. ASN  - Score: 0.383 ***
+ 5. SER  - Score: 0.224
+ 6. CYS  - Score: 0.102
+ 7. ALA  - Score: 0.056
+ 8. GLY  - Score: 0.038
+ 9. THR  - Score: 0.020
+10. HIS  - Score: 0.020
+11. TYR  - Score: 0.018
+12. ILE  - Score: 0.018
+13. VAL  - Score: 0.018
+14. LEU  - Score: 0.018
+15. PHE  - Score: 0.018
+16. MET  - Score: 0.018 ***
+17. TRP  - Score: 0.018
+18. ARG  - Score: 0.000
+19. LYS  - Score: 0.000
+20. PRO  - Score: 0.000

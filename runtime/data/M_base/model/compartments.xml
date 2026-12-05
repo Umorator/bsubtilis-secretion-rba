@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!-- Created by RBApy version N/A with RBAML version 2-->
+<!--Model: None, Organism/Tissue: None, Taxon-ID: None-->
+<!--Authored by: None-->
+<!--Copyright of: None-->
+<!--License: None-->
+<?rbaml version="2"?>
+<RBACompartments>
+  <listOfCompartments>
+    <compartment id="Secreted" isExternal="true"/>
+    <compartment id="Cell_membrane" upperBound="Cell_membrane_density" isExternal="false"/>
+    <compartment id="Cytoplasm" upperBound="Cytoplasm_density" isExternal="false"/>
+  </listOfCompartments>
+</RBACompartments>

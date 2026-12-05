@@ -1,0 +1,1123 @@
+
+##########################################################################################
+# COMPREHENSIVE SUMMARY: PROTEOME + FLUX CHANGES (LOW 0.001 vs HIGH 0.01)
+##########################################################################################
+
+✅ Saved: C:\Users\rafae\OneDrive\Documents\PhD_2026\Thesis\Chapter_3_MetabolicEng\synthetic_proteins\outputs\pathway_changefold_analysis\summary_pathways.csv
+✅ Saved: C:\Users\rafae\OneDrive\Documents\PhD_2026\Thesis\Chapter_3_MetabolicEng\synthetic_proteins\outputs\pathway_changefold_analysis\summary_proteins_with_flux.csv
+✅ Saved: C:\Users\rafae\OneDrive\Documents\PhD_2026\Thesis\Chapter_3_MetabolicEng\synthetic_proteins\outputs\pathway_changefold_analysis\summary_unique_low.csv (1 proteins)
+✅ Saved: C:\Users\rafae\OneDrive\Documents\PhD_2026\Thesis\Chapter_3_MetabolicEng\synthetic_proteins\outputs\pathway_changefold_analysis\summary_unique_high.csv (8 proteins)
+✅ Saved: C:\Users\rafae\OneDrive\Documents\PhD_2026\Thesis\Chapter_3_MetabolicEng\synthetic_proteins\outputs\pathway_changefold_analysis\summary_flux_movers.csv
+
+==========================================================================================
+1. OVERALL COUNTS
+==========================================================================================
+Total proteins measured:           377
+Proteins with any flux data:       365
+Proteins with flux in BOTH cond.:  357
+Proteins unique to LOW (0.001):    1
+Proteins unique to HIGH (0.01):    8
+
+Flux-based classification counts (only among flux_in_both):
+  Both                          9
+  Flux Fold Change Only         86
+  Δ Proteome Only               7
+  Below threshold               255
+
+==========================================================================================
+1b. NOT-SIGNIFICANT PROTEINS (neither threshold met)
+==========================================================================================
+n                     : 255
+flux_FC min           : 0.410
+flux_FC max           : 0.806
+flux_FC median        : 0.537
+|Δ proteome| min      : 0.0000%
+|Δ proteome| max      : 0.4408%
+
+Downregulated (Δ < 0): n = 255
+Upregulated   (Δ > 0): n = 0
+
+Downregulated not-significant proteins (sorted by Δ%):
+bsu        label                                                Δ%   flux_FC
+BSU33900   enolase                                        -0.4408     0.653
+BSU06440   adenylosuccinate lyase                         -0.4011     0.646
+BSU33930   phosphoglycerate kinase                        -0.3630     0.679
+BSU09310   phosphoglucomutase                             -0.3045     0.537
+BSU31350   glucose-6-phosphate isomerase                  -0.2507     0.434
+BSU28270   3-isopropylmalate dehydrogenase                -0.2412     0.761
+BSU17460   glutamine synthetase                           -0.2390     0.767
+BSU29450   argininosuccinate synthase                     -0.2116     0.641
+BSU06470   phosphoribosylformylglycinamidine synthase     -0.2085     0.592
+BSU06520   bifunctional purine biosynthesis protein PurH  -0.2066     0.669
+BSU29140   citrate synthase 2                             -0.1790     0.724
+BSU00090   inosine-5'-monophosphate dehydrogenase         -0.1735     0.599
+BSU33920   triosephosphate isomerase                      -0.1590     0.665
+BSU11220   acetylornithine aminotransferase               -0.1237     0.641
+BSU33910   2                                              -0.1229     0.653
+BSU30550   S-adenosylmethionine synthase                  -0.1180     0.537
+BSU22830   glycerol-3-phosphate dehydrogenase             -0.1063     0.537
+BSU06360   GMP synthase                                   -0.1059     0.599
+BSU06530   phosphoribosylamine--glycine ligase            -0.1057     0.592
+BSU06480   phosphoribosylformylglycinamidine synthase     -0.1043     0.592
+BSU29440   argininosuccinate lyase                        -0.0999     0.641
+BSU14180   2                                              -0.0947     0.784
+BSU24310   bifunctional protein FolD                      -0.0944     0.641
+BSU15230   UDP-N-acetylenolpyruvoylglucosamine reductase  -0.0939     0.537
+BSU18000   aconitate hydratase                            -0.0916     0.724
+BSU00510   ribose-phosphate pyrophosphokinase             -0.0858     0.658
+BSU04560   D-alanine--D-alanine ligase                    -0.0810     0.537
+BSU37500   spermidine synthase                            -0.0806     0.537
+BSU15590   sulfate adenylyltransferase                    -0.0713     0.780
+BSU11250   ornithine carbamoyltransferase                 -0.0703     0.641
+BSU00730   cysteine synthase                              -0.0675     0.780
+BSU29010   S-adenosylmethionine decarboxylase proenzyme   -0.0645     0.537
+BSU01770   phosphoglucosamine mutase                      -0.0626     0.537
+BSU23580   L-asparaginase 1                               -0.0621     0.656
+BSU06490   amidophosphoribosyltransferase                 -0.0584     0.592
+BSU28280   2-isopropylmalate synthase                     -0.0568     0.761
+BSU11200   arginine biosynthesis bifunctional protein Ar  -0.0540     0.641
+BSU03270   ferredoxin--NADP reductase 1                   -0.0523     0.706
+BSU40420   adenylosuccinate synthase                      -0.0520     0.705
+BSU27610   adenine phosphoribosyltransferase              -0.0506     0.537
+BSU15550   orotidine 5'-phosphate decarboxylase           -0.0500     0.590
+BSU00500   bifunctional N-acetylglucosamine-1-phosphate   -0.0490     0.537
+BSU06450   phosphoribosylaminoimidazole-succinocarboxami  -0.0488     0.592
+BSU27270   5'-methylthioadenosine/s-adenosylhomocysteine  -0.0484     0.537
+BSU15500   dihydroorotase                                 -0.0484     0.590
+BSU29190   6-phosphofructokinase                          -0.0444     0.651
+BSU06430   5-(carboxyamino)imidazole ribonucleotide synt  -0.0432     0.592
+BSU06420   5-(carboxyamino)imidazole ribonucleotide muta  -0.0432     0.592
+BSU00920   glutamate--tRNA ligase                         -0.0427     0.744
+BSU13910   phosphoenolpyruvate-protein phosphotransferas  -0.0416     0.681
+BSU04640   alanine racemase 1                             -0.0401     0.537
+BSU38520   D-alanine--poly(phosphoribitol) ligase subuni  -0.0393     0.537
+BSU38500   D-alanine--poly(phosphoribitol) ligase subuni  -0.0393     0.537
+BSU14630   arginine decarboxylase                         -0.0383     0.537
+BSU28260   3-isopropylmalate dehydratase large subunit    -0.0363     0.761
+BSU28250   3-isopropylmalate dehydratase small subunit    -0.0363     0.761
+BSU23570   aspartate ammonia-lyase                        -0.0359     0.648
+BSU11190   N-acetyl-gamma-glutamyl-phosphate reductase    -0.0340     0.641
+BSU04570   UDP-N-acetylmuramoyl-tripeptide--D-alanyl-D-a  -0.0337     0.537
+BSU24060   dihydrolipoyl dehydrogenase                    -0.0332     0.537
+BSU13590   2                                              -0.0323     0.537
+BSU13580   transaminase MtnE                              -0.0323     0.537
+BSU13560   methylthioribose kinase                        -0.0323     0.537
+BSU13550   methylthioribose-1-phosphate isomerase         -0.0323     0.537
+BSU13620   acireductone dioxygenase                       -0.0323     0.537
+BSU13610   methylthioribulose-1-phosphate dehydratase     -0.0323     0.537
+BSU13600   2-hydroxy-3-keto-5-methylthiopentenyl-1-phosp  -0.0323     0.537
+BSU18450   glutamate synthase [NADPH] large chain         -0.0290     0.801
+BSU18440   glutamate synthase [NADPH] small chain         -0.0290     0.801
+BSU37490   agmatinase                                     -0.0288     0.537
+BSU23550   NAD-dependent malic enzyme 1                   -0.0287     0.645
+BSU29790   UDP-N-acetylmuramate--L-alanine ligase         -0.0261     0.537
+BSU33440   sulfite reductase [NADPH] flavoprotein alpha-  -0.0260     0.780
+BSU33430   sulfite reductase [NADPH] hemoprotein beta-co  -0.0260     0.780
+BSU16770   4-hydroxy-tetrahydrodipicolinate synthase      -0.0237     0.784
+BSU06500   phosphoribosylformylglycinamidine cyclo-ligas  -0.0236     0.592
+BSU38510   protein DltB                                   -0.0236     0.537
+BSU38530   poly D-alanine transfer protein DltD           -0.0236     0.537
+BSU36660   urease subunit gamma                           -0.0235     0.537
+BSU36650   urease subunit beta                            -0.0235     0.537
+BSU36640   urease subunit alpha                           -0.0235     0.537
+BSU36760   UDP-N-acetylglucosamine 1-carboxyvinyltransfe  -0.0230     0.537
+BSU37330   arginine--tRNA ligase                          -0.0225     0.659
+BSU01780   glutamine--fructose-6-phosphate aminotransfer  -0.0210     0.537
+BSU40550   manganese-dependent inorganic pyrophosphatase  -0.0205     0.779
+BSU13890   PTS system-glucose-specific transporter subun  -0.0203     0.681
+BSU17390   ribonucleoside-diphosphate reductase subunit   -0.0180     0.537
+BSU17380   ribonucleoside-diphosphate reductase subunit   -0.0180     0.537
+BSU37150   CTP synthase                                   -0.0179     0.582
+BSU15190   phospho-n-acetylmuramoyl-pentapeptide-transfe  -0.0179     0.537
+BSU30320   leucine--tRNA ligase                           -0.0165     0.761
+BSU15600   adenylyl-sulfate kinase                        -0.0155     0.780
+BSU11230   carbamoyl-phosphate synthase arginine-specifi  -0.0142     0.618
+BSU11240   carbamoyl-phosphate synthase arginine-specifi  -0.0142     0.618
+BSU15180   UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2   -0.0138     0.537
+BSU15560   orotate phosphoribosyltransferase              -0.0136     0.590
+BSU22490   4-hydroxy-tetrahydrodipicolinate reductase     -0.0135     0.784
+BSU27900   prephenate dehydratase                         -0.0122     0.725
+BSU24040   2-oxoisovalerate dehydrogenase subunit beta    -0.0117     0.537
+BSU24050   2-oxoisovalerate dehydrogenase subunit alpha   -0.0117     0.537
+BSU24030   lipoamide acyltransferase component of branch  -0.0117     0.537
+BSU11210   acetylglutamate kinase                         -0.0116     0.641
+BSU28630   phenylalanine--tRNA ligase beta subunit        -0.0113     0.725
+BSU28640   phenylalanine--tRNA ligase alpha subunit       -0.0113     0.725
+BSU15200   UDP-N-acetylmuramoylalanine--D-glutamate liga  -0.0109     0.537
+BSU36920   sugar phosphate isomerase YwlF                 -0.0103     0.792
+BSU35740   glycerol-3-phosphate cytidylyltransferase      -0.0098     0.537
+BSU15530   dihydroorotate dehydrogenase B                 -0.0095     0.590
+BSU15540   dihydroorotate dehydrogenase B                 -0.0095     0.590
+BSU16510   uridylate kinase                               -0.0083     0.649
+BSU27550   aspartate--tRNA ligase                         -0.0083     0.763
+BSU14190   N-acetyldiaminopimelate deacetylase            -0.0081     0.784
+BSU38540   oxidoreductase                                 -0.0079     0.537
+BSU06510   phosphoribosylglycinamide formyltransferase    -0.0078     0.592
+BSU15680   guanylate kinase                               -0.0062     0.712
+BSU24350   acetyl-CoA carboxylase biotin carboxyl carrie  -0.0062     0.537
+BSU24340   acetyl-CoA carboxylase biotin carboxylase sub  -0.0062     0.537
+BSU29210   acetyl-CoA carboxylase carboxyltransferase su  -0.0062     0.537
+BSU29200   acetyl-CoA carboxylase carboxyltransferase su  -0.0062     0.537
+BSU14000   N-acetyl-LL-diaminopimelate aminotransferase   -0.0061     0.784
+BSU15570   phosphoadenosine phosphosulfate reductase      -0.0060     0.780
+BSU15730   methionyl-tRNA formyltransferase               -0.0052     0.806
+BSU13900   phosphocarrier protein HPr                     -0.0052     0.681
+BSU32170   diaminopimelate epimerase                      -0.0052     0.784
+BSU35660   UDP-N-acetylglucosamine 2-epimerase            -0.0047     0.537
+BSU17370   ribonucleotide reductase stimulatory protein   -0.0045     0.537
+BSU15910   3-oxoacyl-[acyl-carrier-protein] reductase Fa  -0.0044     0.537
+BSU15490   aspartate carbamoyltransferase                 -0.0042     0.590
+BSU27870   L-aspartate oxidase                            -0.0041     0.537
+BSU15220   UDP-N-acetylglucosamine--N-acetylmuramyl-(pen  -0.0038     0.537
+BSU15900   malonyl CoA-acyl carrier protein transacylase  -0.0036     0.537
+BSU11340   3-oxoacyl-[acyl-carrier-protein] synthase 2    -0.0036     0.537
+BSU36370   3-hydroxyacyl-[acyl-carrier-protein] dehydrat  -0.0036     0.537
+BSU28390   glutamate racemase                             -0.0033     0.537
+BSU27860   nicotinate-nucleotide pyrophosphorylase        -0.0031     0.537
+BSU25640   nicotinate-nucleotide adenylyltransferase      -0.0031     0.537
+BSU03130   NH(3)-dependent NAD(+) synthetase              -0.0031     0.537
+BSU27850   quinolinate synthase A                         -0.0031     0.537
+BSU14210   MscS family protein YkuT                       -0.0030     0.537
+BSU35720   CDP-glycerol:poly                              -0.0027     0.537
+BSU35530   undecaprenyl-phosphate N-acetylglucosaminyl 1  -0.0027     0.537
+BSU08650   enoyl-[acyl-carrier-protein] reductase [NADPH  -0.0022     0.537
+BSU12840   low-affinity inorganic phosphate transporter   -0.0019     0.578
+BSU35750   N-acetylmannosaminyltransferase                -0.0011     0.537
+BSU10170   3-oxoacyl-ACP synthase III                     -0.0011     0.537
+BSU21810   dihydrofolate reductase                        -0.0011     0.537
+BSU35730   poly(glycerol-phosphate) alpha-glucosyltransf  -0.0010     0.537
+BSU35700   teichoic acids export ATP-binding protein Tag  -0.0010     0.537
+BSU35710   teichoic acid translocation permease protein   -0.0010     0.537
+BSU11330   3-oxoacyl-ACP synthase III                     -0.0009     0.537
+BSU00940   cysteine--tRNA ligase                          -0.0009     0.540
+BSU25580   ComE operon protein 2                          -0.0009     0.537
+BSU21820   thymidylate synthase                           -0.0007     0.537
+BSU35760   CDP-glycerol:glycerophosphate glycerophosphot  -0.0007     0.537
+BSU31400   aminotransferase YugH                          -0.0006     0.804
+BSU13300   magnesium transporter MgtE                     -0.0005     0.410
+BSU24270   1-deoxy-D-xylulose-5-phosphate synthase        -0.0005     0.557
+BSU00930   serine acetyltransferase                       -0.0004     0.780
+BSU25160   4-hydroxy-3-methylbut-2-enyl diphosphate redu  -0.0004     0.536
+BSU25070   4-hydroxy-3-methylbut-2-en-1-yl diphosphate s  -0.0004     0.536
+BSU16550   1-deoxy-D-xylulose 5-phosphate reductoisomera  -0.0004     0.536
+BSU00460   4-diphosphocytidyl-2C-methyl-D-erythritol kin  -0.0004     0.536
+BSU00900   2-D-methyl-D-erythritol 4-phosphate cytidylyl  -0.0004     0.536
+BSU00910   2-D-methyl-D-erythritol 2                      -0.0004     0.536
+BSU00280   thymidylate kinase                             -0.0003     0.537
+BSU09540   1-acyl-sn-glycerol-3-phosphate acyltransferas  -0.0002     0.537
+BSU18070   glycerol-3-phosphate acyltransferase           -0.0002     0.537
+BSU11610   inorganic polyphosphate/ATP-NAD kinase 1       -0.0002     0.537
+BSU28120   glutamate-1-semialdehyde 2                     -0.0002     0.478
+BSU28170   glutamyl-tRNA reductase                        -0.0002     0.478
+BSU15890   phosphate acyltransferase                      -0.0002     0.537
+BSU23260   riboflavin biosynthesis protein RibBA          -0.0002     0.588
+BSU22740   heptaprenyl diphosphate synthase component 2   -0.0001     0.537
+BSU22760   heptaprenyl diphosphate synthase component 1   -0.0001     0.537
+BSU16540   phosphatidate cytidylyltransferase             -0.0001     0.537
+BSU02270   CDP-diacylglycerol--serine O-phosphatidyltran  -0.0001     0.537
+BSU15720   peptide deformylase                            -0.0001     0.806
+BSU02860   zinc transport system ATP-binding protein Adc  -0.0001     0.516
+BSU02850   zinc transport system zinc-binding lipoprotei  -0.0001     0.516
+BSU02870   zinc transport system permease protein AdcB    -0.0001     0.516
+BSU30690   carbonic anhydrase YtiB                        -0.0001     0.537
+BSU09410   alkaline phosphatase                           -0.0001     0.537
+BSU24280   farnesyl diphosphate synthase                  -0.0001     0.535
+BSU23280   riboflavin biosynthesis protein RibD           -0.0001     0.588
+BSU15700   coenzyme A biosynthesis bifunctional protein   -0.0001     0.537
+BSU02290   phosphatidylserine decarboxylase proenzyme     -0.0001     0.537
+BSU28130   delta-aminolevulinic acid dehydratase          -0.0001     0.478
+BSU21920   processive diacylglycerol glucosyltransferase  -0.0001     0.537
+BSU22410   aspartate 1-decarboxylase                      -0.0001     0.537
+BSU22420   pantothenate synthetase                        -0.0001     0.537
+BSU23250   6                                              -0.0001     0.588
+BSU30670   S-ribosylhomocysteine lyase                    -0.0001     0.530
+BSU16670   riboflavin biosynthesis protein RibC           -0.0001     0.607
+BSU22780   GTP cyclohydrolase 1                           -0.0001     0.537
+BSU28080   folylpolyglutamate synthase                    -0.0001     0.537
+BSU00770   dihydropteroate synthase                       -0.0001     0.537
+BSU00780   dihydroneopterin aldolase                      -0.0001     0.537
+BSU30810   esterase                                       -0.0001     0.537
+BSU30820   2-succinyl-5-enolpyruvyl-6-hydroxy-3-cyclohex  -0.0001     0.537
+BSU30800   1                                              -0.0001     0.537
+BSU38490   1                                              -0.0001     0.537
+BSU30780   o-succinylbenzoate synthase                    -0.0001     0.537
+BSU31990   isochorismate synthase DhbC                    -0.0001     0.537
+BSU30790   2-succinylbenzoate-CoA ligase                  -0.0001     0.537
+BSU22750   demethylmenaquinone methyltransferase          -0.0001     0.537
+BSU14440   oxidoreductase                                 -0.0001     0.537
+BSU22430   3-methyl-2-oxobutanoate hydroxymethyltransfer  -0.0001     0.537
+BSU22870   isopentenyl-diphosphate delta-isomerase        -0.0001     0.535
+BSU00700   type III pantothenate kinase                   -0.0001     0.537
+BSU29060   dephospho-CoA kinase                           -0.0001     0.537
+BSU15020   phosphopantetheine adenylyltransferase         -0.0001     0.537
+BSU00110   pyridoxal biosynthesis lyase PdxS              -0.0000     0.420
+BSU00120   glutamine amidotransferase subunit PdxT        -0.0000     0.420
+BSU00760   4-amino-4-deoxychorismate lyase                -0.0000     0.537
+BSU23270   riboflavin synthase                            -0.0000     0.588
+BSU11710   hydroxymethylpyrimidine/phosphomethylpyrimidi  -0.0000     0.749
+BSU15580   sulfate permease CysP                          -0.0000     0.780
+BSU11700   sulfur carrier protein ThiS adenylyltransfera  -0.0000     0.749
+BSU28140   uroporphyrinogen-iii synthase                  -0.0000     0.478
+BSU28150   porphobilinogen deaminase                      -0.0000     0.478
+BSU00740   para-aminobenzoate synthase component 1        -0.0000     0.537
+BSU08790   phosphomethylpyrimidine synthase               -0.0000     0.749
+BSU11670   glycine oxidase                                -0.0000     0.749
+BSU11690   thiazole synthase                              -0.0000     0.749
+BSU05900   thiamine-monophosphate kinase                  -0.0000     0.749
+BSU38290   thiamine-phosphate synthase                    -0.0000     0.749
+BSU09840   oxygen-independent coproporphyrinogen-III oxi  -0.0000     0.487
+BSU10140   protoporphyrinogen oxidase                     -0.0000     0.487
+BSU10130   ferrochelatase                                 -0.0000     0.487
+BSU32690   cysteine desulfurase                           -0.0000     0.749
+BSU35880   PGA biosynthesis protein CapA                  -0.0000     0.537
+BSU38270   iron uptake system component EfeM              -0.0000     0.429
+BSU31970   isochorismatase                                -0.0000     0.429
+BSU31980   2                                              -0.0000     0.429
+BSU14870   heme A synthase                                -0.0000     0.482
+BSU14880   protoheme IX farnesyltransferase 2             -0.0000     0.482
+BSU32010   ferri-bacillibactin esterase BesA              -0.0000     0.429
+BSU31960   dimodular nonribosomal peptide synthase        -0.0000     0.429
+BSU07510   Fe(3+)-citrate import system permease protein  -0.0000     0.487
+BSU07520   Fe(3+)-citrate-binding protein YfmC            -0.0000     0.487
+BSU07500   Fe(3+)-citrate import system permease protein  -0.0000     0.487
+BSU07490   Fe(3+)-citrate import ATP-binding protein Yfm  -0.0000     0.487
+BSU15610   uroporphyrinogen-iii C-methyltransferase       -0.0000     0.419
+BSU15620   sirohydrochlorin ferrochelatase                -0.0000     0.419
+BSU15630   precorrin-2 dehydrogenase                      -0.0000     0.419
+BSU30740   manganese transport system membrane protein M  -0.0000     0.453
+BSU30750   manganese transport system membrane protein M  -0.0000     0.453
+BSU30760   manganese transport system ATP-binding protei  -0.0000     0.453
+BSU30770   manganese-binding lipoprotein MntA             -0.0000     0.453
+BSU09290   glycerol kinase                                -0.0000     0.537
+BSU36590   cardiolipin synthase                           -0.0000     0.537
+BSU01610   iron-uptake system permease protein FeuC       -0.0000     0.429
+BSU01630   iron-uptake system-binding protein             -0.0000     0.429
+BSU01620   iron-uptake system permease protein FeuB       -0.0000     0.429
+BSU32940   siderophore transport system ATP-binding prot  -0.0000     0.429
+
+KEGG pathways represented among downregulated not-significant proteins:
+  202  Metabolic pathways
+  116  Biosynthesis of secondary metabolites
+   74  Biosynthesis of cofactors
+   40  Microbial metabolism in diverse environments
+   35  Biosynthesis of amino acids
+   25  Purine metabolism
+   19  Carbon metabolism
+   16  Unclassified
+   16  Alanine, aspartate and glutamate metabolism
+   15  Pyrimidine metabolism
+   14  Cysteine and methionine metabolism
+   14  2-Oxocarboxylic acid metabolism
+   14  Arginine biosynthesis
+   13  Porphyrin metabolism
+   13  ABC transporters
+   13  Nucleotide metabolism
+   11  Terpenoid backbone biosynthesis
+   11  Fatty acid metabolism
+   11  Fatty acid biosynthesis
+   10  Teichoic acid biosynthesis
+   10  Propanoate metabolism
+    9  Lysine biosynthesis
+    9  Amino sugar and nucleotide sugar metabolism
+    9  Glycolysis / Gluconeogenesis
+    9  Peptidoglycan biosynthesis
+    9  Folate biosynthesis
+    9  Two-component system
+    9  Thiamine metabolism
+    8  Aminoacyl-tRNA biosynthesis
+    8  Biosynthesis of nucleotide sugars
+    8  Pantothenate and CoA biosynthesis
+    8  Ubiquinone and other terpenoid-quinone biosynthesis
+    8  D-Amino acid metabolism
+    8  Glycerophospholipid metabolism
+    7  Sulfur metabolism
+    7  One carbon pool by folate
+    7  Pyruvate metabolism
+    6  Nicotinate and nicotinamide metabolism
+    6  Sulfur cycle
+    6  Other carbon fixation pathways
+    5  Pentose phosphate pathway
+    5  Glycerolipid metabolism
+    5  Riboflavin metabolism
+    5  Vancomycin resistance
+    4  Glyoxylate and dicarboxylate metabolism
+    4  Nitrogen metabolism
+    4  Arginine and proline metabolism
+    4  Valine, leucine and isoleucine biosynthesis
+    4  Biosynthesis of siderophore group nonribosomal peptides
+    4  Lipoic acid metabolism
+    4  Valine, leucine and isoleucine degradation
+    4  Cationic antimicrobial peptide (CAMP) resistance
+    3  Oxidative phosphorylation
+    3  Monobactam biosynthesis
+    3  Phosphotransferase system (PTS)
+    3  Methane metabolism
+    3  Fructose and mannose metabolism
+    3  Carbon fixation by Calvin cycle
+    3  Biotin metabolism
+    3  C5-Branched dibasic acid metabolism
+    3  Citrate cycle (TCA cycle)
+    3  Glycine, serine and threonine metabolism
+    2  Quorum sensing
+    2  Exopolysaccharide biosynthesis
+    2  Galactose metabolism
+    2  RNA degradation
+    2  Selenocompound metabolism
+    2  Folate transport and metabolism
+    2  Starch and sucrose metabolism
+    2  Biosynthesis of various nucleotide sugars
+    2  beta-Alanine metabolism
+    2  Vitamin B6 metabolism
+    1  Mycolic acid biosynthesis
+    1  Cyanoamino acid metabolism
+    1  Inositol phosphate metabolism
+    1  Glutathione metabolism
+    1  Streptomycin biosynthesis
+    1  Lysine degradation
+    1  Tryptophan metabolism
+    1  O-Antigen repeat unit biosynthesis
+    1  Biosynthesis of various plant secondary metabolites
+    1  Sulfur relay system
+    1  Phenylalanine, tyrosine and tryptophan biosynthesis
+
+==========================================================================================
+2. PATHWAY-LEVEL CHANGES (proteome)
+==========================================================================================
+
+Top 15 pathways by increased proteome fraction (HIGH > LOW):
+pathway                                                  Δ%      FC                class
+Pyruvate metabolism                                +1.2628    1.54                 Both
+Lipoic acid metabolism                             +1.1179    1.85                 Both
+Citrate cycle (TCA cycle)                          +0.9167    1.36      Δ Proteome Only
+2-Oxocarboxylic acid metabolism                    +0.9094    1.26      Δ Proteome Only
+Glycolysis / Gluconeogenesis                       +0.8723    1.36      Δ Proteome Only
+Propanoate metabolism                              +0.5641    1.90                 Both
+Bacterial secretion system                         +0.3664    5.86              FC Only
+Quorum sensing                                     +0.3664    5.69              FC Only
+Lysine degradation                                 +0.3115    2.06              FC Only
+Tryptophan metabolism                              +0.3068    1.60              FC Only
+Valine, leucine and isoleucine degradation         +0.3049    1.98              FC Only
+Taurine and hypotaurine metabolism                 +0.2903    2.63              FC Only
+
+Top 15 pathways by decreased proteome fraction (HIGH < LOW):
+Teichoic acid biosynthesis                         -0.0377    0.59              FC Only
+Glycerophospholipid metabolism                     -0.0455    0.59              FC Only
+Vancomycin resistance                              -0.0493    0.59              FC Only
+Arginine and proline metabolism                    -0.0559    0.64              FC Only
+Pentose and glucuronate interconversions           -0.0602    0.59              FC Only
+Biosynthesis of various nucleotide sugars          -0.0732    0.59              FC Only
+Peptidoglycan biosynthesis                         -0.0864    0.59              FC Only
+Galactose metabolism                               -0.0918    0.59              FC Only
+D-Amino acid metabolism                            -0.0929    0.66              FC Only
+Starch and sucrose metabolism                      -0.1156    0.56              FC Only
+Biosynthesis of nucleotide sugars                  -0.1841    0.57              FC Only
+Amino sugar and nucleotide sugar metabolism        -0.1892    0.58              FC Only
+Pyrimidine metabolism                              -0.2325    0.66              FC Only
+Purine metabolism                                  -0.6539    0.68      Δ Proteome Only
+Biosynthesis of amino acids                        -1.1167    0.85      Δ Proteome Only
+
+==========================================================================================
+3. PROTEINS WITH 'Both' FLUX CLASSIFICATION (strongest signal)
+==========================================================================================
+bsu        label                                               Δ%  prot_FC   flux_FC
+BSU14610   dihydrolipoyl dehydrogenase                   +5.3284     2.09     1.91x
+BSU14580   pyruvate dehydrogenase E1 component subunit a +2.8209     2.09     1.91x
+BSU14590   pyruvate dehydrogenase E1 component subunit b +2.8209     2.09     1.91x
+BSU14600   dihydrolipoyllysine-residue acetyltransferase +2.8209     2.09     1.91x
+BSU37660   phosphate acetyltransferase                   +1.4784     2.63     2.41x
+BSU29470   acetate kinase                                +0.8440     2.63     2.41x
+BSU28290   ketol-acid reductoisomerase                   -0.5746     0.90     0.82x
+BSU24570   aminomethyltransferase                        -0.8963     0.12     0.11x
+BSU22730   nucleoside diphosphate kinase                 -1.0061     0.65     0.83x
+
+==========================================================================================
+3b. GROWTH-NORMALISATION CHECK (flux FC divided by mu_HIGH/mu_LOW)
+==========================================================================================
+mu_LOW = 0.612 h^-1   mu_HIGH = 0.329 h^-1   ratio = 0.5376
+Bulk ('Below threshold') raw flux FC median        : 0.537
+Bulk ('Below threshold') normalised flux FC median : 0.999  (should be ~1.0)
+
+==========================================================================================
+4. TOP FLUX MOVERS
+==========================================================================================
+
+Top 15 by flux increase (HIGH/LOW):
+bsu        label                                      flux_LOW  flux_HIGH   flux_FC
+BSU29470   acetate kinase                               4.6673    11.2465     2.41x
+BSU37660   phosphate acetyltransferase                  4.6673    11.2465     2.41x
+BSU14590   pyruvate dehydrogenase E1 component subu     6.6501    12.7222     1.91x
+BSU14610   dihydrolipoyl dehydrogenase                  6.6501    12.7222     1.91x
+BSU14580   pyruvate dehydrogenase E1 component subu     6.6501    12.7222     1.91x
+BSU14600   dihydrolipoyllysine-residue acetyltransf     6.6501    12.7222     1.91x
+BSU22890   cytidylate kinase                            0.0222     0.0281     1.26x
+BSU00130   serine--tRNA ligase                          0.2169     0.2667     1.23x
+BSU27410   alanine--tRNA ligase                         0.3029     0.3114     1.03x
+BSU29670   tyrosine--tRNA ligase 1                      0.1117     0.1083     0.97x
+BSU22610   prephenate dehydrogenase                     0.1117     0.1083     0.97x
+BSU25260   glycine--tRNA ligase beta subunit            0.2688     0.2571     0.96x
+BSU25270   glycine--tRNA ligase alpha subunit           0.2688     0.2571     0.96x
+BSU22650   N-(5'-phosphoribosyl)anthranilate isomer     0.0306     0.0284     0.93x
+BSU22630   tryptophan synthase alpha chain              0.0306     0.0284     0.93x
+
+Top 15 by flux decrease (HIGH/LOW):
+BSU01610   iron-uptake system permease protein FeuC     0.0000     0.0000     0.43x
+BSU01620   iron-uptake system permease protein FeuB     0.0000     0.0000     0.43x
+BSU32010   ferri-bacillibactin esterase BesA            0.0000     0.0000     0.43x
+BSU31970   isochorismatase                              0.0000     0.0000     0.43x
+BSU31960   dimodular nonribosomal peptide synthase      0.0000     0.0000     0.43x
+BSU31980   2                                            0.0000     0.0000     0.43x
+BSU32940   siderophore transport system ATP-binding     0.0000     0.0000     0.43x
+BSU00110   pyridoxal biosynthesis lyase PdxS            0.0001     0.0001     0.42x
+BSU00120   glutamine amidotransferase subunit PdxT      0.0001     0.0001     0.42x
+BSU15620   sirohydrochlorin ferrochelatase              0.0000     0.0000     0.42x
+BSU15630   precorrin-2 dehydrogenase                    0.0000     0.0000     0.42x
+BSU15610   uroporphyrinogen-iii C-methyltransferase     0.0000     0.0000     0.42x
+BSU13300   magnesium transporter MgtE                   0.0007     0.0003     0.41x
+BSU07920   cation exchanger YfkE                        0.0000     0.0000     0.29x
+BSU24570   aminomethyltransferase                       0.0551     0.0059     0.11x
+
+==========================================================================================
+5. PROTEINS UNIQUE TO LOW CONDITION
+==========================================================================================
+bsu        label                                               fraction_LOW %
+BSU29180   pyruvate kinase                                            0.1319
+
+==========================================================================================
+6. PROTEINS UNIQUE TO HIGH CONDITION
+==========================================================================================
+bsu        label                                              fraction_HIGH %
+BSU14890   cytochrome c oxidase subunit 2                             0.0020
+BSU14900   cytochrome c oxidase subunit 1                             0.0020
+BSU14910   cytochrome c oxidase subunit 3                             0.0020
+BSU14920   cytochrome c oxidase subunit 4B                            0.0020
+BSU14930   cytochrome c oxidase assembly factor CtaG                  0.0010
+BSU22540   menaquinol-cytochrome c reductase cytochrome b/c s         0.0002
+BSU22550   menaquinol-cytochrome c reductase cytochrome b sub         0.0002
+BSU22560   menaquinol-cytochrome c reductase iron-sulfur subu         0.0002
+
+==========================================================================================
+7. PATHWAYS WITH FLUX-CLASSIFIED PROTEINS (from KEGG annotation)
+==========================================================================================
+✅ Saved: C:\Users\rafae\OneDrive\Documents\PhD_2026\Thesis\Chapter_3_MetabolicEng\synthetic_proteins\outputs\pathway_changefold_analysis\summary_pathway_proteins.csv (494 rows)
+
+--- Metabolic pathways (86 proteins: 9 Both, 70 Flux FC only, 7 Δ Proteome only) ---
+  BSU14610   dihydrolipoyl dehydrogenase                   Δ%=+5.3284  prot_FC=  2.09  flux_FC=   1.91x  [Both]
+  BSU14580   pyruvate dehydrogenase E1 component subunit a Δ%=+2.8209  prot_FC=  2.09  flux_FC=   1.91x  [Both]
+  BSU14600   dihydrolipoyllysine-residue acetyltransferase Δ%=+2.8209  prot_FC=  2.09  flux_FC=   1.91x  [Both]
+  BSU14590   pyruvate dehydrogenase E1 component subunit b Δ%=+2.8209  prot_FC=  2.09  flux_FC=   1.91x  [Both]
+  BSU37660   phosphate acetyltransferase                   Δ%=+1.4784  prot_FC=  2.63  flux_FC=   2.41x  [Both]
+  BSU29470   acetate kinase                                Δ%=+0.8440  prot_FC=  2.63  flux_FC=   2.41x  [Both]
+  BSU22890   cytidylate kinase                             Δ%=+0.0022  prot_FC=  1.03  flux_FC=   1.26x  [Flux Fold Change Only]
+  BSU22610   prephenate dehydrogenase                      Δ%=+0.0014  prot_FC=  1.06  flux_FC=   0.97x  [Flux Fold Change Only]
+  BSU22650   N-(5'-phosphoribosyl)anthranilate isomerase   Δ%=+0.0002  prot_FC=  1.01  flux_FC=   0.93x  [Flux Fold Change Only]
+  BSU22680   anthranilate synthase component 1             Δ%=+0.0002  prot_FC=  1.01  flux_FC=   0.93x  [Flux Fold Change Only]
+  BSU22640   tryptophan synthase beta chain                Δ%=+0.0001  prot_FC=  1.01  flux_FC=   0.93x  [Flux Fold Change Only]
+  BSU22630   tryptophan synthase alpha chain               Δ%=+0.0000  prot_FC=  1.01  flux_FC=   0.93x  [Flux Fold Change Only]
+  BSU22670   anthranilate phosphoribosyltransferase        Δ%=+0.0000  prot_FC=  1.01  flux_FC=   0.93x  [Flux Fold Change Only]
+  BSU22660   indole-3-glycerol phosphate synthase          Δ%=+0.0000  prot_FC=  1.01  flux_FC=   0.93x  [Flux Fold Change Only]
+  BSU32240   homoserine kinase                             Δ%=-0.0001  prot_FC=  1.00  flux_FC=   0.91x  [Flux Fold Change Only]
+  BSU23800   pyrroline-5-carboxylate reductase 2           Δ%=-0.0001  prot_FC=  0.94  flux_FC=   0.86x  [Flux Fold Change Only]
+  BSU13120   glutamate 5-kinase 1                          Δ%=-0.0008  prot_FC=  0.94  flux_FC=   0.86x  [Flux Fold Change Only]
+  BSU34920   ATP phosphoribosyltransferase                 Δ%=-0.0009  prot_FC=  0.94  flux_FC=   0.86x  [Flux Fold Change Only]
+  BSU34890   imidazole glycerol phosphate synthase subunit Δ%=-0.0011  prot_FC=  0.94  flux_FC=   0.86x  [Flux Fold Change Only]
+  BSU34870   imidazole glycerol phosphate synthase subunit Δ%=-0.0011  prot_FC=  0.94  flux_FC=   0.86x  [Flux Fold Change Only]
+  BSU34880   1-(5-phosphoribosyl)-5-[(5-phosphoribosylamin Δ%=-0.0013  prot_FC=  0.94  flux_FC=   0.86x  [Flux Fold Change Only]
+  BSU34860   histidine biosynthesis bifunctional protein H Δ%=-0.0016  prot_FC=  0.94  flux_FC=   0.86x  [Flux Fold Change Only]
+  BSU15790   ribulose-phosphate 3-epimerase                Δ%=-0.0017  prot_FC=  0.93  flux_FC=   0.85x  [Flux Fold Change Only]
+  BSU34910   histidinol dehydrogenase                      Δ%=-0.0018  prot_FC=  0.94  flux_FC=   0.86x  [Flux Fold Change Only]
+  BSU03150   shikimate kinase                              Δ%=-0.0018  prot_FC=  0.92  flux_FC=   0.85x  [Flux Fold Change Only]
+  BSU23080   3-dehydroquinase                              Δ%=-0.0018  prot_FC=  0.92  flux_FC=   0.85x  [Flux Fold Change Only]
+  BSU34900   imidazoleglycerol-phosphate dehydratase       Δ%=-0.0018  prot_FC=  0.94  flux_FC=   0.86x  [Flux Fold Change Only]
+  BSU29620   histidinol-phosphatase                        Δ%=-0.0018  prot_FC=  0.94  flux_FC=   0.86x  [Flux Fold Change Only]
+  BSU12290   NADH dehydrogenase-like protein YjlD          Δ%=-0.0023  prot_FC=  0.98  flux_FC=   0.90x  [Flux Fold Change Only]
+  BSU32250   threonine synthase                            Δ%=-0.0024  prot_FC=  1.00  flux_FC=   0.91x  [Flux Fold Change Only]
+  BSU38170   quinol oxidase subunit 2                      Δ%=-0.0026  prot_FC=  0.98  flux_FC=   0.90x  [Flux Fold Change Only]
+  BSU38140   quinol oxidase subunit 4                      Δ%=-0.0026  prot_FC=  0.98  flux_FC=   0.90x  [Flux Fold Change Only]
+  BSU38160   quinol oxidase subunit 1                      Δ%=-0.0026  prot_FC=  0.98  flux_FC=   0.90x  [Flux Fold Change Only]
+  BSU38150   quinol oxidase subunit 3                      Δ%=-0.0026  prot_FC=  0.98  flux_FC=   0.90x  [Flux Fold Change Only]
+  BSU25660   shikimate dehydrogenase                       Δ%=-0.0031  prot_FC=  0.92  flux_FC=   0.85x  [Flux Fold Change Only]
+  BSU36870   ATP synthase subunit a                        Δ%=-0.0038  prot_FC=  0.96  flux_FC=   0.88x  [Flux Fold Change Only]
+  BSU36820   ATP synthase gamma chain                      Δ%=-0.0038  prot_FC=  0.96  flux_FC=   0.88x  [Flux Fold Change Only]
+  BSU36840   ATP synthase subunit delta                    Δ%=-0.0038  prot_FC=  0.96  flux_FC=   0.88x  [Flux Fold Change Only]
+  BSU36800   ATP synthase epsilon chain                    Δ%=-0.0038  prot_FC=  0.96  flux_FC=   0.88x  [Flux Fold Change Only]
+  BSU27250   cystathionine gamma-lyase                     Δ%=-0.0041  prot_FC=  0.88  flux_FC=   0.81x  [Flux Fold Change Only]
+  BSU06680   glutamyl-tRNA(Gln) amidotransferase subunit A Δ%=-0.0048  prot_FC=  0.96  flux_FC=   0.88x  [Flux Fold Change Only]
+  BSU06670   glutamyl-tRNA(Gln) amidotransferase subunit C Δ%=-0.0048  prot_FC=  0.96  flux_FC=   0.88x  [Flux Fold Change Only]
+  BSU06690   aspartyl/glutamyl-tRNA amidotransferase subun Δ%=-0.0048  prot_FC=  0.96  flux_FC=   0.88x  [Flux Fold Change Only]
+  BSU13130   gamma-glutamyl phosphate reductase            Δ%=-0.0053  prot_FC=  0.94  flux_FC=   0.86x  [Flux Fold Change Only]
+  BSU02390   branched-chain-amino acid transaminase 1      Δ%=-0.0060  prot_FC=  0.88  flux_FC=   0.82x  [Flux Fold Change Only]
+  BSU21910   homoserine O-succinyltransferase              Δ%=-0.0066  prot_FC=  0.89  flux_FC=   0.82x  [Flux Fold Change Only]
+  BSU36850   ATP synthase subunit b                        Δ%=-0.0075  prot_FC=  0.96  flux_FC=   0.88x  [Flux Fold Change Only]
+  BSU11880   cystathionine beta-lyase MetC                 Δ%=-0.0091  prot_FC=  0.91  flux_FC=   0.84x  [Flux Fold Change Only]
+  BSU22690   chorismate mutase AroH                        Δ%=-0.0097  prot_FC=  0.91  flux_FC=   0.84x  [Flux Fold Change Only]
+  BSU10020   3-phosphoserine/phosphohydroxythreonine amino Δ%=-0.0101  prot_FC=  0.95  flux_FC=   0.87x  [Flux Fold Change Only]
+  BSU36830   ATP synthase subunit alpha                    Δ%=-0.0113  prot_FC=  0.96  flux_FC=   0.88x  [Flux Fold Change Only]
+  BSU36810   ATP synthase subunit beta                     Δ%=-0.0113  prot_FC=  0.96  flux_FC=   0.88x  [Flux Fold Change Only]
+  BSU16760   aspartokinase 1                               Δ%=-0.0121  prot_FC=  0.90  flux_FC=   0.83x  [Flux Fold Change Only]
+  BSU00380   methionine--tRNA ligase                       Δ%=-0.0122  prot_FC=  0.91  flux_FC=   0.83x  [Flux Fold Change Only]
+  BSU23380   diaminopimelate decarboxylase                 Δ%=-0.0160  prot_FC=  0.92  flux_FC=   0.84x  [Flux Fold Change Only]
+  BSU22700   3-dehydroquinate synthase                     Δ%=-0.0161  prot_FC=  0.92  flux_FC=   0.85x  [Flux Fold Change Only]
+  BSU11010   bifunctional homocysteine S-methyltransferase Δ%=-0.0184  prot_FC=  0.91  flux_FC=   0.83x  [Flux Fold Change Only]
+  BSU11870   cystathionine gamma-synthase/O-acetylhomoseri Δ%=-0.0267  prot_FC=  0.89  flux_FC=   0.82x  [Flux Fold Change Only]
+  BSU08820   vegetative catalase                           Δ%=-0.0280  prot_FC=  0.98  flux_FC=   0.90x  [Flux Fold Change Only]
+  BSU28300   acetolactate synthase small subunit           Δ%=-0.0313  prot_FC=  0.90  flux_FC=   0.82x  [Flux Fold Change Only]
+  BSU28310   acetolactate synthase large subunit           Δ%=-0.0313  prot_FC=  0.90  flux_FC=   0.82x  [Flux Fold Change Only]
+  BSU22600   3-phosphoshikimate 1-carboxyvinyltransferase  Δ%=-0.0336  prot_FC=  0.92  flux_FC=   0.85x  [Flux Fold Change Only]
+  BSU32260   homoserine dehydrogenase                      Δ%=-0.0347  prot_FC=  0.93  flux_FC=   0.85x  [Flux Fold Change Only]
+  BSU23070   D-3-phosphoglycerate dehydrogenase            Δ%=-0.0365  prot_FC=  0.95  flux_FC=   0.87x  [Flux Fold Change Only]
+  BSU36860   ATP synthase subunit c                        Δ%=-0.0376  prot_FC=  0.96  flux_FC=   0.88x  [Flux Fold Change Only]
+  BSU22710   chorismate synthase                           Δ%=-0.0398  prot_FC=  0.92  flux_FC=   0.85x  [Flux Fold Change Only]
+  BSU01370   adenylate kinase                              Δ%=-0.0412  prot_FC=  0.90  flux_FC=   0.82x  [Flux Fold Change Only]
+  BSU23850   glucose-6-phosphate 1-dehydrogenase           Δ%=-0.0462  prot_FC=  0.90  flux_FC=   0.82x  [Flux Fold Change Only]
+  BSU22620   histidinol-phosphate aminotransferase         Δ%=-0.0526  prot_FC=  0.95  flux_FC=   0.84x  [Flux Fold Change Only]
+  BSU21870   dihydroxy-acid dehydratase                    Δ%=-0.0839  prot_FC=  0.90  flux_FC=   0.82x  [Flux Fold Change Only]
+  BSU37110   transaldolase                                 Δ%=-0.1454  prot_FC=  0.93  flux_FC=   0.85x  [Flux Fold Change Only]
+  BSU13180   5-methyltetrahydropteroyltriglutamate--homocy Δ%=-0.1567  prot_FC=  0.91  flux_FC=   0.83x  [Flux Fold Change Only]
+  BSU23860   6-phosphogluconate dehydrogenase              Δ%=-0.1856  prot_FC=  0.90  flux_FC=   0.82x  [Flux Fold Change Only]
+  BSU16750   aspartate-semialdehyde dehydrogenase          Δ%=-0.1911  prot_FC=  0.90  flux_FC=   0.83x  [Flux Fold Change Only]
+  BSU29750   5-enolpyruvylshikimate-3-phosphate synthetase Δ%=-0.1972  prot_FC=  0.92  flux_FC=   0.85x  [Flux Fold Change Only]
+  BSU17890   transketolase                                 Δ%=-0.2483  prot_FC=  0.93  flux_FC=   0.85x  [Flux Fold Change Only]
+  BSU28290   ketol-acid reductoisomerase                   Δ%=-0.5746  prot_FC=  0.90  flux_FC=   0.82x  [Both]
+  BSU33940   glyceraldehyde-3-phosphate dehydrogenase 1    Δ%=-0.5807  prot_FC=  0.74  flux_FC=   0.68x  [Δ Proteome Only]
+  BSU35670   UTP--glucose-1-phosphate uridylyltransferase  Δ%=-0.6004  prot_FC=  0.59  flux_FC=   0.54x  [Δ Proteome Only]
+  BSU36900   serine hydroxymethyltransferase               Δ%=-0.6674  prot_FC=  0.80  flux_FC=   0.73x  [Δ Proteome Only]
+  BSU29130   isocitrate dehydrogenase                      Δ%=-0.6730  prot_FC=  0.79  flux_FC=   0.72x  [Δ Proteome Only]
+  BSU37120   fructose-bisphosphate aldolase                Δ%=-0.7305  prot_FC=  0.71  flux_FC=   0.65x  [Δ Proteome Only]
+  BSU29120   malate dehydrogenase                          Δ%=-0.7355  prot_FC=  0.79  flux_FC=   0.72x  [Δ Proteome Only]
+  BSU24570   aminomethyltransferase                        Δ%=-0.8963  prot_FC=  0.12  flux_FC=   0.11x  [Both]
+  BSU22730   nucleoside diphosphate kinase                 Δ%=-1.0061  prot_FC=  0.65  flux_FC=   0.83x  [Both]
+  BSU33040   fumarate hydratase class II                   Δ%=-1.2031  prot_FC=  0.71  flux_FC=   0.65x  [Δ Proteome Only]
+
+--- Biosynthesis of secondary metabolites (66 proteins: 7 Both, 52 Flux FC only, 7 Δ Proteome only) ---
+  BSU14610   dihydrolipoyl dehydrogenase                   Δ%=+5.3284  prot_FC=  2.09  flux_FC=   1.91x  [Both]
+  BSU14590   pyruvate dehydrogenase E1 component subunit b Δ%=+2.8209  prot_FC=  2.09  flux_FC=   1.91x  [Both]
+  BSU14580   pyruvate dehydrogenase E1 component subunit a Δ%=+2.8209  prot_FC=  2.09  flux_FC=   1.91x  [Both]
+  BSU14600   dihydrolipoyllysine-residue acetyltransferase Δ%=+2.8209  prot_FC=  2.09  flux_FC=   1.91x  [Both]
+  BSU22610   prephenate dehydrogenase                      Δ%=+0.0014  prot_FC=  1.06  flux_FC=   0.97x  [Flux Fold Change Only]
+  BSU22650   N-(5'-phosphoribosyl)anthranilate isomerase   Δ%=+0.0002  prot_FC=  1.01  flux_FC=   0.93x  [Flux Fold Change Only]
+  BSU22680   anthranilate synthase component 1             Δ%=+0.0002  prot_FC=  1.01  flux_FC=   0.93x  [Flux Fold Change Only]
+  BSU22640   tryptophan synthase beta chain                Δ%=+0.0001  prot_FC=  1.01  flux_FC=   0.93x  [Flux Fold Change Only]
+  BSU22630   tryptophan synthase alpha chain               Δ%=+0.0000  prot_FC=  1.01  flux_FC=   0.93x  [Flux Fold Change Only]
+  BSU22670   anthranilate phosphoribosyltransferase        Δ%=+0.0000  prot_FC=  1.01  flux_FC=   0.93x  [Flux Fold Change Only]
+  BSU22660   indole-3-glycerol phosphate synthase          Δ%=+0.0000  prot_FC=  1.01  flux_FC=   0.93x  [Flux Fold Change Only]
+  BSU32240   homoserine kinase                             Δ%=-0.0001  prot_FC=  1.00  flux_FC=   0.91x  [Flux Fold Change Only]
+  BSU23800   pyrroline-5-carboxylate reductase 2           Δ%=-0.0001  prot_FC=  0.94  flux_FC=   0.86x  [Flux Fold Change Only]
+  BSU13120   glutamate 5-kinase 1                          Δ%=-0.0008  prot_FC=  0.94  flux_FC=   0.86x  [Flux Fold Change Only]
+  BSU34920   ATP phosphoribosyltransferase                 Δ%=-0.0009  prot_FC=  0.94  flux_FC=   0.86x  [Flux Fold Change Only]
+  BSU34890   imidazole glycerol phosphate synthase subunit Δ%=-0.0011  prot_FC=  0.94  flux_FC=   0.86x  [Flux Fold Change Only]
+  BSU34870   imidazole glycerol phosphate synthase subunit Δ%=-0.0011  prot_FC=  0.94  flux_FC=   0.86x  [Flux Fold Change Only]
+  BSU34880   1-(5-phosphoribosyl)-5-[(5-phosphoribosylamin Δ%=-0.0013  prot_FC=  0.94  flux_FC=   0.86x  [Flux Fold Change Only]
+  BSU34860   histidine biosynthesis bifunctional protein H Δ%=-0.0016  prot_FC=  0.94  flux_FC=   0.86x  [Flux Fold Change Only]
+  BSU15790   ribulose-phosphate 3-epimerase                Δ%=-0.0017  prot_FC=  0.93  flux_FC=   0.85x  [Flux Fold Change Only]
+  BSU34910   histidinol dehydrogenase                      Δ%=-0.0018  prot_FC=  0.94  flux_FC=   0.86x  [Flux Fold Change Only]
+  BSU03150   shikimate kinase                              Δ%=-0.0018  prot_FC=  0.92  flux_FC=   0.85x  [Flux Fold Change Only]
+  BSU23080   3-dehydroquinase                              Δ%=-0.0018  prot_FC=  0.92  flux_FC=   0.85x  [Flux Fold Change Only]
+  BSU34900   imidazoleglycerol-phosphate dehydratase       Δ%=-0.0018  prot_FC=  0.94  flux_FC=   0.86x  [Flux Fold Change Only]
+  BSU29620   histidinol-phosphatase                        Δ%=-0.0018  prot_FC=  0.94  flux_FC=   0.86x  [Flux Fold Change Only]
+  BSU32250   threonine synthase                            Δ%=-0.0024  prot_FC=  1.00  flux_FC=   0.91x  [Flux Fold Change Only]
+  BSU25660   shikimate dehydrogenase                       Δ%=-0.0031  prot_FC=  0.92  flux_FC=   0.85x  [Flux Fold Change Only]
+  BSU27250   cystathionine gamma-lyase                     Δ%=-0.0041  prot_FC=  0.88  flux_FC=   0.81x  [Flux Fold Change Only]
+  BSU13130   gamma-glutamyl phosphate reductase            Δ%=-0.0053  prot_FC=  0.94  flux_FC=   0.86x  [Flux Fold Change Only]
+  BSU02390   branched-chain-amino acid transaminase 1      Δ%=-0.0060  prot_FC=  0.88  flux_FC=   0.82x  [Flux Fold Change Only]
+  BSU21910   homoserine O-succinyltransferase              Δ%=-0.0066  prot_FC=  0.89  flux_FC=   0.82x  [Flux Fold Change Only]
+  BSU11880   cystathionine beta-lyase MetC                 Δ%=-0.0091  prot_FC=  0.91  flux_FC=   0.84x  [Flux Fold Change Only]
+  BSU22690   chorismate mutase AroH                        Δ%=-0.0097  prot_FC=  0.91  flux_FC=   0.84x  [Flux Fold Change Only]
+  BSU10020   3-phosphoserine/phosphohydroxythreonine amino Δ%=-0.0101  prot_FC=  0.95  flux_FC=   0.87x  [Flux Fold Change Only]
+  BSU16760   aspartokinase 1                               Δ%=-0.0121  prot_FC=  0.90  flux_FC=   0.83x  [Flux Fold Change Only]
+  BSU23380   diaminopimelate decarboxylase                 Δ%=-0.0160  prot_FC=  0.92  flux_FC=   0.84x  [Flux Fold Change Only]
+  BSU22700   3-dehydroquinate synthase                     Δ%=-0.0161  prot_FC=  0.92  flux_FC=   0.85x  [Flux Fold Change Only]
+  BSU11010   bifunctional homocysteine S-methyltransferase Δ%=-0.0184  prot_FC=  0.91  flux_FC=   0.83x  [Flux Fold Change Only]
+  BSU11870   cystathionine gamma-synthase/O-acetylhomoseri Δ%=-0.0267  prot_FC=  0.89  flux_FC=   0.82x  [Flux Fold Change Only]
+  BSU08820   vegetative catalase                           Δ%=-0.0280  prot_FC=  0.98  flux_FC=   0.90x  [Flux Fold Change Only]
+  BSU28310   acetolactate synthase large subunit           Δ%=-0.0313  prot_FC=  0.90  flux_FC=   0.82x  [Flux Fold Change Only]
+  BSU28300   acetolactate synthase small subunit           Δ%=-0.0313  prot_FC=  0.90  flux_FC=   0.82x  [Flux Fold Change Only]
+  BSU22600   3-phosphoshikimate 1-carboxyvinyltransferase  Δ%=-0.0336  prot_FC=  0.92  flux_FC=   0.85x  [Flux Fold Change Only]
+  BSU32260   homoserine dehydrogenase                      Δ%=-0.0347  prot_FC=  0.93  flux_FC=   0.85x  [Flux Fold Change Only]
+  BSU23070   D-3-phosphoglycerate dehydrogenase            Δ%=-0.0365  prot_FC=  0.95  flux_FC=   0.87x  [Flux Fold Change Only]
+  BSU22710   chorismate synthase                           Δ%=-0.0398  prot_FC=  0.92  flux_FC=   0.85x  [Flux Fold Change Only]
+  BSU01370   adenylate kinase                              Δ%=-0.0412  prot_FC=  0.90  flux_FC=   0.82x  [Flux Fold Change Only]
+  BSU23850   glucose-6-phosphate 1-dehydrogenase           Δ%=-0.0462  prot_FC=  0.90  flux_FC=   0.82x  [Flux Fold Change Only]
+  BSU22620   histidinol-phosphate aminotransferase         Δ%=-0.0526  prot_FC=  0.95  flux_FC=   0.84x  [Flux Fold Change Only]
+  BSU21870   dihydroxy-acid dehydratase                    Δ%=-0.0839  prot_FC=  0.90  flux_FC=   0.82x  [Flux Fold Change Only]
+  BSU37110   transaldolase                                 Δ%=-0.1454  prot_FC=  0.93  flux_FC=   0.85x  [Flux Fold Change Only]
+  BSU13180   5-methyltetrahydropteroyltriglutamate--homocy Δ%=-0.1567  prot_FC=  0.91  flux_FC=   0.83x  [Flux Fold Change Only]
+  BSU23860   6-phosphogluconate dehydrogenase              Δ%=-0.1856  prot_FC=  0.90  flux_FC=   0.82x  [Flux Fold Change Only]
+  BSU16750   aspartate-semialdehyde dehydrogenase          Δ%=-0.1911  prot_FC=  0.90  flux_FC=   0.83x  [Flux Fold Change Only]
+  BSU29750   5-enolpyruvylshikimate-3-phosphate synthetase Δ%=-0.1972  prot_FC=  0.92  flux_FC=   0.85x  [Flux Fold Change Only]
+  BSU17890   transketolase                                 Δ%=-0.2483  prot_FC=  0.93  flux_FC=   0.85x  [Flux Fold Change Only]
+  BSU28290   ketol-acid reductoisomerase                   Δ%=-0.5746  prot_FC=  0.90  flux_FC=   0.82x  [Both]
+  BSU33940   glyceraldehyde-3-phosphate dehydrogenase 1    Δ%=-0.5807  prot_FC=  0.74  flux_FC=   0.68x  [Δ Proteome Only]
+  BSU35670   UTP--glucose-1-phosphate uridylyltransferase  Δ%=-0.6004  prot_FC=  0.59  flux_FC=   0.54x  [Δ Proteome Only]
+  BSU36900   serine hydroxymethyltransferase               Δ%=-0.6674  prot_FC=  0.80  flux_FC=   0.73x  [Δ Proteome Only]
+  BSU29130   isocitrate dehydrogenase                      Δ%=-0.6730  prot_FC=  0.79  flux_FC=   0.72x  [Δ Proteome Only]
+  BSU37120   fructose-bisphosphate aldolase                Δ%=-0.7305  prot_FC=  0.71  flux_FC=   0.65x  [Δ Proteome Only]
+  BSU29120   malate dehydrogenase                          Δ%=-0.7355  prot_FC=  0.79  flux_FC=   0.72x  [Δ Proteome Only]
+  BSU24570   aminomethyltransferase                        Δ%=-0.8963  prot_FC=  0.12  flux_FC=   0.11x  [Both]
+  BSU22730   nucleoside diphosphate kinase                 Δ%=-1.0061  prot_FC=  0.65  flux_FC=   0.83x  [Both]
+  BSU33040   fumarate hydratase class II                   Δ%=-1.2031  prot_FC=  0.71  flux_FC=   0.65x  [Δ Proteome Only]
+
+--- Carbon metabolism (21 proteins: 7 Both, 8 Flux FC only, 6 Δ Proteome only) ---
+  BSU14610   dihydrolipoyl dehydrogenase                   Δ%=+5.3284  prot_FC=  2.09  flux_FC=   1.91x  [Both]
+  BSU14600   dihydrolipoyllysine-residue acetyltransferase Δ%=+2.8209  prot_FC=  2.09  flux_FC=   1.91x  [Both]
+  BSU14590   pyruvate dehydrogenase E1 component subunit b Δ%=+2.8209  prot_FC=  2.09  flux_FC=   1.91x  [Both]
+  BSU14580   pyruvate dehydrogenase E1 component subunit a Δ%=+2.8209  prot_FC=  2.09  flux_FC=   1.91x  [Both]
+  BSU37660   phosphate acetyltransferase                   Δ%=+1.4784  prot_FC=  2.63  flux_FC=   2.41x  [Both]
+  BSU29470   acetate kinase                                Δ%=+0.8440  prot_FC=  2.63  flux_FC=   2.41x  [Both]
+  BSU15790   ribulose-phosphate 3-epimerase                Δ%=-0.0017  prot_FC=  0.93  flux_FC=   0.85x  [Flux Fold Change Only]
+  BSU10020   3-phosphoserine/phosphohydroxythreonine amino Δ%=-0.0101  prot_FC=  0.95  flux_FC=   0.87x  [Flux Fold Change Only]
+  BSU08820   vegetative catalase                           Δ%=-0.0280  prot_FC=  0.98  flux_FC=   0.90x  [Flux Fold Change Only]
+  BSU23070   D-3-phosphoglycerate dehydrogenase            Δ%=-0.0365  prot_FC=  0.95  flux_FC=   0.87x  [Flux Fold Change Only]
+  BSU23850   glucose-6-phosphate 1-dehydrogenase           Δ%=-0.0462  prot_FC=  0.90  flux_FC=   0.82x  [Flux Fold Change Only]
+  BSU37110   transaldolase                                 Δ%=-0.1454  prot_FC=  0.93  flux_FC=   0.85x  [Flux Fold Change Only]
+  BSU23860   6-phosphogluconate dehydrogenase              Δ%=-0.1856  prot_FC=  0.90  flux_FC=   0.82x  [Flux Fold Change Only]
+  BSU17890   transketolase                                 Δ%=-0.2483  prot_FC=  0.93  flux_FC=   0.85x  [Flux Fold Change Only]
+  BSU33940   glyceraldehyde-3-phosphate dehydrogenase 1    Δ%=-0.5807  prot_FC=  0.74  flux_FC=   0.68x  [Δ Proteome Only]
+  BSU36900   serine hydroxymethyltransferase               Δ%=-0.6674  prot_FC=  0.80  flux_FC=   0.73x  [Δ Proteome Only]
+  BSU29130   isocitrate dehydrogenase                      Δ%=-0.6730  prot_FC=  0.79  flux_FC=   0.72x  [Δ Proteome Only]
+  BSU37120   fructose-bisphosphate aldolase                Δ%=-0.7305  prot_FC=  0.71  flux_FC=   0.65x  [Δ Proteome Only]
+  BSU29120   malate dehydrogenase                          Δ%=-0.7355  prot_FC=  0.79  flux_FC=   0.72x  [Δ Proteome Only]
+  BSU24570   aminomethyltransferase                        Δ%=-0.8963  prot_FC=  0.12  flux_FC=   0.11x  [Both]
+  BSU33040   fumarate hydratase class II                   Δ%=-1.2031  prot_FC=  0.71  flux_FC=   0.65x  [Δ Proteome Only]
+
+--- Microbial metabolism in diverse environments (29 proteins: 6 Both, 16 Flux FC only, 7 Δ Proteome only) ---
+  BSU14610   dihydrolipoyl dehydrogenase                   Δ%=+5.3284  prot_FC=  2.09  flux_FC=   1.91x  [Both]
+  BSU14580   pyruvate dehydrogenase E1 component subunit a Δ%=+2.8209  prot_FC=  2.09  flux_FC=   1.91x  [Both]
+  BSU14590   pyruvate dehydrogenase E1 component subunit b Δ%=+2.8209  prot_FC=  2.09  flux_FC=   1.91x  [Both]
+  BSU14600   dihydrolipoyllysine-residue acetyltransferase Δ%=+2.8209  prot_FC=  2.09  flux_FC=   1.91x  [Both]
+  BSU37660   phosphate acetyltransferase                   Δ%=+1.4784  prot_FC=  2.63  flux_FC=   2.41x  [Both]
+  BSU29470   acetate kinase                                Δ%=+0.8440  prot_FC=  2.63  flux_FC=   2.41x  [Both]
+  BSU32240   homoserine kinase                             Δ%=-0.0001  prot_FC=  1.00  flux_FC=   0.91x  [Flux Fold Change Only]
+  BSU15790   ribulose-phosphate 3-epimerase                Δ%=-0.0017  prot_FC=  0.93  flux_FC=   0.85x  [Flux Fold Change Only]
+  BSU32250   threonine synthase                            Δ%=-0.0024  prot_FC=  1.00  flux_FC=   0.91x  [Flux Fold Change Only]
+  BSU21910   homoserine O-succinyltransferase              Δ%=-0.0066  prot_FC=  0.89  flux_FC=   0.82x  [Flux Fold Change Only]
+  BSU10020   3-phosphoserine/phosphohydroxythreonine amino Δ%=-0.0101  prot_FC=  0.95  flux_FC=   0.87x  [Flux Fold Change Only]
+  BSU16760   aspartokinase 1                               Δ%=-0.0121  prot_FC=  0.90  flux_FC=   0.83x  [Flux Fold Change Only]
+  BSU23380   diaminopimelate decarboxylase                 Δ%=-0.0160  prot_FC=  0.92  flux_FC=   0.84x  [Flux Fold Change Only]
+  BSU11010   bifunctional homocysteine S-methyltransferase Δ%=-0.0184  prot_FC=  0.91  flux_FC=   0.83x  [Flux Fold Change Only]
+  BSU11870   cystathionine gamma-synthase/O-acetylhomoseri Δ%=-0.0267  prot_FC=  0.89  flux_FC=   0.82x  [Flux Fold Change Only]
+  BSU32260   homoserine dehydrogenase                      Δ%=-0.0347  prot_FC=  0.93  flux_FC=   0.85x  [Flux Fold Change Only]
+  BSU23070   D-3-phosphoglycerate dehydrogenase            Δ%=-0.0365  prot_FC=  0.95  flux_FC=   0.87x  [Flux Fold Change Only]
+  BSU23850   glucose-6-phosphate 1-dehydrogenase           Δ%=-0.0462  prot_FC=  0.90  flux_FC=   0.82x  [Flux Fold Change Only]
+  BSU37110   transaldolase                                 Δ%=-0.1454  prot_FC=  0.93  flux_FC=   0.85x  [Flux Fold Change Only]
+  BSU23860   6-phosphogluconate dehydrogenase              Δ%=-0.1856  prot_FC=  0.90  flux_FC=   0.82x  [Flux Fold Change Only]
+  BSU16750   aspartate-semialdehyde dehydrogenase          Δ%=-0.1911  prot_FC=  0.90  flux_FC=   0.83x  [Flux Fold Change Only]
+  BSU17890   transketolase                                 Δ%=-0.2483  prot_FC=  0.93  flux_FC=   0.85x  [Flux Fold Change Only]
+  BSU33940   glyceraldehyde-3-phosphate dehydrogenase 1    Δ%=-0.5807  prot_FC=  0.74  flux_FC=   0.68x  [Δ Proteome Only]
+  BSU35670   UTP--glucose-1-phosphate uridylyltransferase  Δ%=-0.6004  prot_FC=  0.59  flux_FC=   0.54x  [Δ Proteome Only]
+  BSU36900   serine hydroxymethyltransferase               Δ%=-0.6674  prot_FC=  0.80  flux_FC=   0.73x  [Δ Proteome Only]
+  BSU29130   isocitrate dehydrogenase                      Δ%=-0.6730  prot_FC=  0.79  flux_FC=   0.72x  [Δ Proteome Only]
+  BSU37120   fructose-bisphosphate aldolase                Δ%=-0.7305  prot_FC=  0.71  flux_FC=   0.65x  [Δ Proteome Only]
+  BSU29120   malate dehydrogenase                          Δ%=-0.7355  prot_FC=  0.79  flux_FC=   0.72x  [Δ Proteome Only]
+  BSU33040   fumarate hydratase class II                   Δ%=-1.2031  prot_FC=  0.71  flux_FC=   0.65x  [Δ Proteome Only]
+
+--- Pyruvate metabolism (8 proteins: 6 Both, 0 Flux FC only, 2 Δ Proteome only) ---
+  BSU14610   dihydrolipoyl dehydrogenase                   Δ%=+5.3284  prot_FC=  2.09  flux_FC=   1.91x  [Both]
+  BSU14580   pyruvate dehydrogenase E1 component subunit a Δ%=+2.8209  prot_FC=  2.09  flux_FC=   1.91x  [Both]
+  BSU14590   pyruvate dehydrogenase E1 component subunit b Δ%=+2.8209  prot_FC=  2.09  flux_FC=   1.91x  [Both]
+  BSU14600   dihydrolipoyllysine-residue acetyltransferase Δ%=+2.8209  prot_FC=  2.09  flux_FC=   1.91x  [Both]
+  BSU37660   phosphate acetyltransferase                   Δ%=+1.4784  prot_FC=  2.63  flux_FC=   2.41x  [Both]
+  BSU29470   acetate kinase                                Δ%=+0.8440  prot_FC=  2.63  flux_FC=   2.41x  [Both]
+  BSU29120   malate dehydrogenase                          Δ%=-0.7355  prot_FC=  0.79  flux_FC=   0.72x  [Δ Proteome Only]
+  BSU33040   fumarate hydratase class II                   Δ%=-1.2031  prot_FC=  0.71  flux_FC=   0.65x  [Δ Proteome Only]
+
+--- Citrate cycle (TCA cycle) (7 proteins: 4 Both, 0 Flux FC only, 3 Δ Proteome only) ---
+  BSU14610   dihydrolipoyl dehydrogenase                   Δ%=+5.3284  prot_FC=  2.09  flux_FC=   1.91x  [Both]
+  BSU14590   pyruvate dehydrogenase E1 component subunit b Δ%=+2.8209  prot_FC=  2.09  flux_FC=   1.91x  [Both]
+  BSU14580   pyruvate dehydrogenase E1 component subunit a Δ%=+2.8209  prot_FC=  2.09  flux_FC=   1.91x  [Both]
+  BSU14600   dihydrolipoyllysine-residue acetyltransferase Δ%=+2.8209  prot_FC=  2.09  flux_FC=   1.91x  [Both]
+  BSU29130   isocitrate dehydrogenase                      Δ%=-0.6730  prot_FC=  0.79  flux_FC=   0.72x  [Δ Proteome Only]
+  BSU29120   malate dehydrogenase                          Δ%=-0.7355  prot_FC=  0.79  flux_FC=   0.72x  [Δ Proteome Only]
+  BSU33040   fumarate hydratase class II                   Δ%=-1.2031  prot_FC=  0.71  flux_FC=   0.65x  [Δ Proteome Only]
+
+--- 2-Oxocarboxylic acid metabolism (12 proteins: 5 Both, 6 Flux FC only, 1 Δ Proteome only) ---
+  BSU14610   dihydrolipoyl dehydrogenase                   Δ%=+5.3284  prot_FC=  2.09  flux_FC=   1.91x  [Both]
+  BSU14580   pyruvate dehydrogenase E1 component subunit a Δ%=+2.8209  prot_FC=  2.09  flux_FC=   1.91x  [Both]
+  BSU14600   dihydrolipoyllysine-residue acetyltransferase Δ%=+2.8209  prot_FC=  2.09  flux_FC=   1.91x  [Both]
+  BSU14590   pyruvate dehydrogenase E1 component subunit b Δ%=+2.8209  prot_FC=  2.09  flux_FC=   1.91x  [Both]
+  BSU02390   branched-chain-amino acid transaminase 1      Δ%=-0.0060  prot_FC=  0.88  flux_FC=   0.82x  [Flux Fold Change Only]
+  BSU16760   aspartokinase 1                               Δ%=-0.0121  prot_FC=  0.90  flux_FC=   0.83x  [Flux Fold Change Only]
+  BSU28310   acetolactate synthase large subunit           Δ%=-0.0313  prot_FC=  0.90  flux_FC=   0.82x  [Flux Fold Change Only]
+  BSU28300   acetolactate synthase small subunit           Δ%=-0.0313  prot_FC=  0.90  flux_FC=   0.82x  [Flux Fold Change Only]
+  BSU21870   dihydroxy-acid dehydratase                    Δ%=-0.0839  prot_FC=  0.90  flux_FC=   0.82x  [Flux Fold Change Only]
+  BSU16750   aspartate-semialdehyde dehydrogenase          Δ%=-0.1911  prot_FC=  0.90  flux_FC=   0.83x  [Flux Fold Change Only]
+  BSU28290   ketol-acid reductoisomerase                   Δ%=-0.5746  prot_FC=  0.90  flux_FC=   0.82x  [Both]
+  BSU29130   isocitrate dehydrogenase                      Δ%=-0.6730  prot_FC=  0.79  flux_FC=   0.72x  [Δ Proteome Only]
+
+--- Glycolysis / Gluconeogenesis (6 proteins: 4 Both, 0 Flux FC only, 2 Δ Proteome only) ---
+  BSU14610   dihydrolipoyl dehydrogenase                   Δ%=+5.3284  prot_FC=  2.09  flux_FC=   1.91x  [Both]
+  BSU14580   pyruvate dehydrogenase E1 component subunit a Δ%=+2.8209  prot_FC=  2.09  flux_FC=   1.91x  [Both]
+  BSU14590   pyruvate dehydrogenase E1 component subunit b Δ%=+2.8209  prot_FC=  2.09  flux_FC=   1.91x  [Both]
+  BSU14600   dihydrolipoyllysine-residue acetyltransferase Δ%=+2.8209  prot_FC=  2.09  flux_FC=   1.91x  [Both]
+  BSU33940   glyceraldehyde-3-phosphate dehydrogenase 1    Δ%=-0.5807  prot_FC=  0.74  flux_FC=   0.68x  [Δ Proteome Only]
+  BSU37120   fructose-bisphosphate aldolase                Δ%=-0.7305  prot_FC=  0.71  flux_FC=   0.65x  [Δ Proteome Only]
+
+--- Lipoic acid metabolism (5 proteins: 5 Both, 0 Flux FC only, 0 Δ Proteome only) ---
+  BSU14610   dihydrolipoyl dehydrogenase                   Δ%=+5.3284  prot_FC=  2.09  flux_FC=   1.91x  [Both]
+  BSU14580   pyruvate dehydrogenase E1 component subunit a Δ%=+2.8209  prot_FC=  2.09  flux_FC=   1.91x  [Both]
+  BSU14590   pyruvate dehydrogenase E1 component subunit b Δ%=+2.8209  prot_FC=  2.09  flux_FC=   1.91x  [Both]
+  BSU14600   dihydrolipoyllysine-residue acetyltransferase Δ%=+2.8209  prot_FC=  2.09  flux_FC=   1.91x  [Both]
+  BSU24570   aminomethyltransferase                        Δ%=-0.8963  prot_FC=  0.12  flux_FC=   0.11x  [Both]
+
+--- Biosynthesis of cofactors (7 proteins: 2 Both, 3 Flux FC only, 2 Δ Proteome only) ---
+  BSU14610   dihydrolipoyl dehydrogenase                   Δ%=+5.3284  prot_FC=  2.09  flux_FC=   1.91x  [Both]
+  BSU02390   branched-chain-amino acid transaminase 1      Δ%=-0.0060  prot_FC=  0.88  flux_FC=   0.82x  [Flux Fold Change Only]
+  BSU10020   3-phosphoserine/phosphohydroxythreonine amino Δ%=-0.0101  prot_FC=  0.95  flux_FC=   0.87x  [Flux Fold Change Only]
+  BSU01370   adenylate kinase                              Δ%=-0.0412  prot_FC=  0.90  flux_FC=   0.82x  [Flux Fold Change Only]
+  BSU35670   UTP--glucose-1-phosphate uridylyltransferase  Δ%=-0.6004  prot_FC=  0.59  flux_FC=   0.54x  [Δ Proteome Only]
+  BSU36900   serine hydroxymethyltransferase               Δ%=-0.6674  prot_FC=  0.80  flux_FC=   0.73x  [Δ Proteome Only]
+  BSU22730   nucleoside diphosphate kinase                 Δ%=-1.0061  prot_FC=  0.65  flux_FC=   0.83x  [Both]
+
+--- Glyoxylate and dicarboxylate metabolism (5 proteins: 2 Both, 1 Flux FC only, 2 Δ Proteome only) ---
+  BSU14610   dihydrolipoyl dehydrogenase                   Δ%=+5.3284  prot_FC=  2.09  flux_FC=   1.91x  [Both]
+  BSU08820   vegetative catalase                           Δ%=-0.0280  prot_FC=  0.98  flux_FC=   0.90x  [Flux Fold Change Only]
+  BSU36900   serine hydroxymethyltransferase               Δ%=-0.6674  prot_FC=  0.80  flux_FC=   0.73x  [Δ Proteome Only]
+  BSU29120   malate dehydrogenase                          Δ%=-0.7355  prot_FC=  0.79  flux_FC=   0.72x  [Δ Proteome Only]
+  BSU24570   aminomethyltransferase                        Δ%=-0.8963  prot_FC=  0.12  flux_FC=   0.11x  [Both]
+
+--- Propanoate metabolism (3 proteins: 3 Both, 0 Flux FC only, 0 Δ Proteome only) ---
+  BSU14610   dihydrolipoyl dehydrogenase                   Δ%=+5.3284  prot_FC=  2.09  flux_FC=   1.91x  [Both]
+  BSU37660   phosphate acetyltransferase                   Δ%=+1.4784  prot_FC=  2.63  flux_FC=   2.41x  [Both]
+  BSU29470   acetate kinase                                Δ%=+0.8440  prot_FC=  2.63  flux_FC=   2.41x  [Both]
+
+--- Glycine, serine and threonine metabolism (13 proteins: 2 Both, 10 Flux FC only, 1 Δ Proteome only) ---
+  BSU14610   dihydrolipoyl dehydrogenase                   Δ%=+5.3284  prot_FC=  2.09  flux_FC=   1.91x  [Both]
+  BSU22640   tryptophan synthase beta chain                Δ%=+0.0001  prot_FC=  1.01  flux_FC=   0.93x  [Flux Fold Change Only]
+  BSU22630   tryptophan synthase alpha chain               Δ%=+0.0000  prot_FC=  1.01  flux_FC=   0.93x  [Flux Fold Change Only]
+  BSU32240   homoserine kinase                             Δ%=-0.0001  prot_FC=  1.00  flux_FC=   0.91x  [Flux Fold Change Only]
+  BSU32250   threonine synthase                            Δ%=-0.0024  prot_FC=  1.00  flux_FC=   0.91x  [Flux Fold Change Only]
+  BSU27250   cystathionine gamma-lyase                     Δ%=-0.0041  prot_FC=  0.88  flux_FC=   0.81x  [Flux Fold Change Only]
+  BSU10020   3-phosphoserine/phosphohydroxythreonine amino Δ%=-0.0101  prot_FC=  0.95  flux_FC=   0.87x  [Flux Fold Change Only]
+  BSU16760   aspartokinase 1                               Δ%=-0.0121  prot_FC=  0.90  flux_FC=   0.83x  [Flux Fold Change Only]
+  BSU32260   homoserine dehydrogenase                      Δ%=-0.0347  prot_FC=  0.93  flux_FC=   0.85x  [Flux Fold Change Only]
+  BSU23070   D-3-phosphoglycerate dehydrogenase            Δ%=-0.0365  prot_FC=  0.95  flux_FC=   0.87x  [Flux Fold Change Only]
+  BSU16750   aspartate-semialdehyde dehydrogenase          Δ%=-0.1911  prot_FC=  0.90  flux_FC=   0.83x  [Flux Fold Change Only]
+  BSU36900   serine hydroxymethyltransferase               Δ%=-0.6674  prot_FC=  0.80  flux_FC=   0.73x  [Δ Proteome Only]
+  BSU24570   aminomethyltransferase                        Δ%=-0.8963  prot_FC=  0.12  flux_FC=   0.11x  [Both]
+
+--- One carbon pool by folate (5 proteins: 2 Both, 2 Flux FC only, 1 Δ Proteome only) ---
+  BSU14610   dihydrolipoyl dehydrogenase                   Δ%=+5.3284  prot_FC=  2.09  flux_FC=   1.91x  [Both]
+  BSU27250   cystathionine gamma-lyase                     Δ%=-0.0041  prot_FC=  0.88  flux_FC=   0.81x  [Flux Fold Change Only]
+  BSU11010   bifunctional homocysteine S-methyltransferase Δ%=-0.0184  prot_FC=  0.91  flux_FC=   0.83x  [Flux Fold Change Only]
+  BSU36900   serine hydroxymethyltransferase               Δ%=-0.6674  prot_FC=  0.80  flux_FC=   0.73x  [Δ Proteome Only]
+  BSU24570   aminomethyltransferase                        Δ%=-0.8963  prot_FC=  0.12  flux_FC=   0.11x  [Both]
+
+--- Tryptophan metabolism (2 proteins: 1 Both, 1 Flux FC only, 0 Δ Proteome only) ---
+  BSU14610   dihydrolipoyl dehydrogenase                   Δ%=+5.3284  prot_FC=  2.09  flux_FC=   1.91x  [Both]
+  BSU08820   vegetative catalase                           Δ%=-0.0280  prot_FC=  0.98  flux_FC=   0.90x  [Flux Fold Change Only]
+
+--- Valine, leucine and isoleucine degradation (2 proteins: 1 Both, 1 Flux FC only, 0 Δ Proteome only) ---
+  BSU14610   dihydrolipoyl dehydrogenase                   Δ%=+5.3284  prot_FC=  2.09  flux_FC=   1.91x  [Both]
+  BSU02390   branched-chain-amino acid transaminase 1      Δ%=-0.0060  prot_FC=  0.88  flux_FC=   0.82x  [Flux Fold Change Only]
+
+--- Lysine degradation (1 proteins: 1 Both, 0 Flux FC only, 0 Δ Proteome only) ---
+  BSU14610   dihydrolipoyl dehydrogenase                   Δ%=+5.3284  prot_FC=  2.09  flux_FC=   1.91x  [Both]
+
+--- Other carbon fixation pathways (5 proteins: 2 Both, 0 Flux FC only, 3 Δ Proteome only) ---
+  BSU37660   phosphate acetyltransferase                   Δ%=+1.4784  prot_FC=  2.63  flux_FC=   2.41x  [Both]
+  BSU29470   acetate kinase                                Δ%=+0.8440  prot_FC=  2.63  flux_FC=   2.41x  [Both]
+  BSU29130   isocitrate dehydrogenase                      Δ%=-0.6730  prot_FC=  0.79  flux_FC=   0.72x  [Δ Proteome Only]
+  BSU29120   malate dehydrogenase                          Δ%=-0.7355  prot_FC=  0.79  flux_FC=   0.72x  [Δ Proteome Only]
+  BSU33040   fumarate hydratase class II                   Δ%=-1.2031  prot_FC=  0.71  flux_FC=   0.65x  [Δ Proteome Only]
+
+--- Biosynthesis of amino acids (53 proteins: 1 Both, 48 Flux FC only, 4 Δ Proteome only) ---
+  BSU22610   prephenate dehydrogenase                      Δ%=+0.0014  prot_FC=  1.06  flux_FC=   0.97x  [Flux Fold Change Only]
+  BSU22650   N-(5'-phosphoribosyl)anthranilate isomerase   Δ%=+0.0002  prot_FC=  1.01  flux_FC=   0.93x  [Flux Fold Change Only]
+  BSU22680   anthranilate synthase component 1             Δ%=+0.0002  prot_FC=  1.01  flux_FC=   0.93x  [Flux Fold Change Only]
+  BSU22640   tryptophan synthase beta chain                Δ%=+0.0001  prot_FC=  1.01  flux_FC=   0.93x  [Flux Fold Change Only]
+  BSU22630   tryptophan synthase alpha chain               Δ%=+0.0000  prot_FC=  1.01  flux_FC=   0.93x  [Flux Fold Change Only]
+  BSU22670   anthranilate phosphoribosyltransferase        Δ%=+0.0000  prot_FC=  1.01  flux_FC=   0.93x  [Flux Fold Change Only]
+  BSU22660   indole-3-glycerol phosphate synthase          Δ%=+0.0000  prot_FC=  1.01  flux_FC=   0.93x  [Flux Fold Change Only]
+  BSU32240   homoserine kinase                             Δ%=-0.0001  prot_FC=  1.00  flux_FC=   0.91x  [Flux Fold Change Only]
+  BSU23800   pyrroline-5-carboxylate reductase 2           Δ%=-0.0001  prot_FC=  0.94  flux_FC=   0.86x  [Flux Fold Change Only]
+  BSU13120   glutamate 5-kinase 1                          Δ%=-0.0008  prot_FC=  0.94  flux_FC=   0.86x  [Flux Fold Change Only]
+  BSU34920   ATP phosphoribosyltransferase                 Δ%=-0.0009  prot_FC=  0.94  flux_FC=   0.86x  [Flux Fold Change Only]
+  BSU34890   imidazole glycerol phosphate synthase subunit Δ%=-0.0011  prot_FC=  0.94  flux_FC=   0.86x  [Flux Fold Change Only]
+  BSU34870   imidazole glycerol phosphate synthase subunit Δ%=-0.0011  prot_FC=  0.94  flux_FC=   0.86x  [Flux Fold Change Only]
+  BSU34880   1-(5-phosphoribosyl)-5-[(5-phosphoribosylamin Δ%=-0.0013  prot_FC=  0.94  flux_FC=   0.86x  [Flux Fold Change Only]
+  BSU34860   histidine biosynthesis bifunctional protein H Δ%=-0.0016  prot_FC=  0.94  flux_FC=   0.86x  [Flux Fold Change Only]
+  BSU15790   ribulose-phosphate 3-epimerase                Δ%=-0.0017  prot_FC=  0.93  flux_FC=   0.85x  [Flux Fold Change Only]
+  BSU34910   histidinol dehydrogenase                      Δ%=-0.0018  prot_FC=  0.94  flux_FC=   0.86x  [Flux Fold Change Only]
+  BSU03150   shikimate kinase                              Δ%=-0.0018  prot_FC=  0.92  flux_FC=   0.85x  [Flux Fold Change Only]
+  BSU23080   3-dehydroquinase                              Δ%=-0.0018  prot_FC=  0.92  flux_FC=   0.85x  [Flux Fold Change Only]
+  BSU34900   imidazoleglycerol-phosphate dehydratase       Δ%=-0.0018  prot_FC=  0.94  flux_FC=   0.86x  [Flux Fold Change Only]
+  BSU29620   histidinol-phosphatase                        Δ%=-0.0018  prot_FC=  0.94  flux_FC=   0.86x  [Flux Fold Change Only]
+  BSU32250   threonine synthase                            Δ%=-0.0024  prot_FC=  1.00  flux_FC=   0.91x  [Flux Fold Change Only]
+  BSU25660   shikimate dehydrogenase                       Δ%=-0.0031  prot_FC=  0.92  flux_FC=   0.85x  [Flux Fold Change Only]
+  BSU27250   cystathionine gamma-lyase                     Δ%=-0.0041  prot_FC=  0.88  flux_FC=   0.81x  [Flux Fold Change Only]
+  BSU13130   gamma-glutamyl phosphate reductase            Δ%=-0.0053  prot_FC=  0.94  flux_FC=   0.86x  [Flux Fold Change Only]
+  BSU02390   branched-chain-amino acid transaminase 1      Δ%=-0.0060  prot_FC=  0.88  flux_FC=   0.82x  [Flux Fold Change Only]
+  BSU21910   homoserine O-succinyltransferase              Δ%=-0.0066  prot_FC=  0.89  flux_FC=   0.82x  [Flux Fold Change Only]
+  BSU11880   cystathionine beta-lyase MetC                 Δ%=-0.0091  prot_FC=  0.91  flux_FC=   0.84x  [Flux Fold Change Only]
+  BSU22690   chorismate mutase AroH                        Δ%=-0.0097  prot_FC=  0.91  flux_FC=   0.84x  [Flux Fold Change Only]
+  BSU10020   3-phosphoserine/phosphohydroxythreonine amino Δ%=-0.0101  prot_FC=  0.95  flux_FC=   0.87x  [Flux Fold Change Only]
+  BSU16760   aspartokinase 1                               Δ%=-0.0121  prot_FC=  0.90  flux_FC=   0.83x  [Flux Fold Change Only]
+  BSU23380   diaminopimelate decarboxylase                 Δ%=-0.0160  prot_FC=  0.92  flux_FC=   0.84x  [Flux Fold Change Only]
+  BSU22700   3-dehydroquinate synthase                     Δ%=-0.0161  prot_FC=  0.92  flux_FC=   0.85x  [Flux Fold Change Only]
+  BSU11010   bifunctional homocysteine S-methyltransferase Δ%=-0.0184  prot_FC=  0.91  flux_FC=   0.83x  [Flux Fold Change Only]
+  BSU11870   cystathionine gamma-synthase/O-acetylhomoseri Δ%=-0.0267  prot_FC=  0.89  flux_FC=   0.82x  [Flux Fold Change Only]
+  BSU28310   acetolactate synthase large subunit           Δ%=-0.0313  prot_FC=  0.90  flux_FC=   0.82x  [Flux Fold Change Only]
+  BSU28300   acetolactate synthase small subunit           Δ%=-0.0313  prot_FC=  0.90  flux_FC=   0.82x  [Flux Fold Change Only]
+  BSU22600   3-phosphoshikimate 1-carboxyvinyltransferase  Δ%=-0.0336  prot_FC=  0.92  flux_FC=   0.85x  [Flux Fold Change Only]
+  BSU32260   homoserine dehydrogenase                      Δ%=-0.0347  prot_FC=  0.93  flux_FC=   0.85x  [Flux Fold Change Only]
+  BSU23070   D-3-phosphoglycerate dehydrogenase            Δ%=-0.0365  prot_FC=  0.95  flux_FC=   0.87x  [Flux Fold Change Only]
+  BSU22710   chorismate synthase                           Δ%=-0.0398  prot_FC=  0.92  flux_FC=   0.85x  [Flux Fold Change Only]
+  BSU22620   histidinol-phosphate aminotransferase         Δ%=-0.0526  prot_FC=  0.95  flux_FC=   0.84x  [Flux Fold Change Only]
+  BSU21870   dihydroxy-acid dehydratase                    Δ%=-0.0839  prot_FC=  0.90  flux_FC=   0.82x  [Flux Fold Change Only]
+  BSU37110   transaldolase                                 Δ%=-0.1454  prot_FC=  0.93  flux_FC=   0.85x  [Flux Fold Change Only]
+  BSU13180   5-methyltetrahydropteroyltriglutamate--homocy Δ%=-0.1567  prot_FC=  0.91  flux_FC=   0.83x  [Flux Fold Change Only]
+  BSU16750   aspartate-semialdehyde dehydrogenase          Δ%=-0.1911  prot_FC=  0.90  flux_FC=   0.83x  [Flux Fold Change Only]
+  BSU29750   5-enolpyruvylshikimate-3-phosphate synthetase Δ%=-0.1972  prot_FC=  0.92  flux_FC=   0.85x  [Flux Fold Change Only]
+  BSU17890   transketolase                                 Δ%=-0.2483  prot_FC=  0.93  flux_FC=   0.85x  [Flux Fold Change Only]
+  BSU28290   ketol-acid reductoisomerase                   Δ%=-0.5746  prot_FC=  0.90  flux_FC=   0.82x  [Both]
+  BSU33940   glyceraldehyde-3-phosphate dehydrogenase 1    Δ%=-0.5807  prot_FC=  0.74  flux_FC=   0.68x  [Δ Proteome Only]
+  BSU36900   serine hydroxymethyltransferase               Δ%=-0.6674  prot_FC=  0.80  flux_FC=   0.73x  [Δ Proteome Only]
+  BSU29130   isocitrate dehydrogenase                      Δ%=-0.6730  prot_FC=  0.79  flux_FC=   0.72x  [Δ Proteome Only]
+  BSU37120   fructose-bisphosphate aldolase                Δ%=-0.7305  prot_FC=  0.71  flux_FC=   0.65x  [Δ Proteome Only]
+
+--- Methane metabolism (7 proteins: 2 Both, 2 Flux FC only, 3 Δ Proteome only) ---
+  BSU37660   phosphate acetyltransferase                   Δ%=+1.4784  prot_FC=  2.63  flux_FC=   2.41x  [Both]
+  BSU29470   acetate kinase                                Δ%=+0.8440  prot_FC=  2.63  flux_FC=   2.41x  [Both]
+  BSU10020   3-phosphoserine/phosphohydroxythreonine amino Δ%=-0.0101  prot_FC=  0.95  flux_FC=   0.87x  [Flux Fold Change Only]
+  BSU23070   D-3-phosphoglycerate dehydrogenase            Δ%=-0.0365  prot_FC=  0.95  flux_FC=   0.87x  [Flux Fold Change Only]
+  BSU36900   serine hydroxymethyltransferase               Δ%=-0.6674  prot_FC=  0.80  flux_FC=   0.73x  [Δ Proteome Only]
+  BSU37120   fructose-bisphosphate aldolase                Δ%=-0.7305  prot_FC=  0.71  flux_FC=   0.65x  [Δ Proteome Only]
+  BSU29120   malate dehydrogenase                          Δ%=-0.7355  prot_FC=  0.79  flux_FC=   0.72x  [Δ Proteome Only]
+
+--- Carbon fixation by Calvin cycle (6 proteins: 0 Both, 3 Flux FC only, 3 Δ Proteome only) ---
+  BSU15790   ribulose-phosphate 3-epimerase                Δ%=-0.0017  prot_FC=  0.93  flux_FC=   0.85x  [Flux Fold Change Only]
+  BSU37110   transaldolase                                 Δ%=-0.1454  prot_FC=  0.93  flux_FC=   0.85x  [Flux Fold Change Only]
+  BSU17890   transketolase                                 Δ%=-0.2483  prot_FC=  0.93  flux_FC=   0.85x  [Flux Fold Change Only]
+  BSU33940   glyceraldehyde-3-phosphate dehydrogenase 1    Δ%=-0.5807  prot_FC=  0.74  flux_FC=   0.68x  [Δ Proteome Only]
+  BSU37120   fructose-bisphosphate aldolase                Δ%=-0.7305  prot_FC=  0.71  flux_FC=   0.65x  [Δ Proteome Only]
+  BSU29120   malate dehydrogenase                          Δ%=-0.7355  prot_FC=  0.79  flux_FC=   0.72x  [Δ Proteome Only]
+
+--- Taurine and hypotaurine metabolism (2 proteins: 2 Both, 0 Flux FC only, 0 Δ Proteome only) ---
+  BSU37660   phosphate acetyltransferase                   Δ%=+1.4784  prot_FC=  2.63  flux_FC=   2.41x  [Both]
+  BSU29470   acetate kinase                                Δ%=+0.8440  prot_FC=  2.63  flux_FC=   2.41x  [Both]
+
+--- Pentose phosphate pathway (6 proteins: 0 Both, 5 Flux FC only, 1 Δ Proteome only) ---
+  BSU15790   ribulose-phosphate 3-epimerase                Δ%=-0.0017  prot_FC=  0.93  flux_FC=   0.85x  [Flux Fold Change Only]
+  BSU23850   glucose-6-phosphate 1-dehydrogenase           Δ%=-0.0462  prot_FC=  0.90  flux_FC=   0.82x  [Flux Fold Change Only]
+  BSU37110   transaldolase                                 Δ%=-0.1454  prot_FC=  0.93  flux_FC=   0.85x  [Flux Fold Change Only]
+  BSU23860   6-phosphogluconate dehydrogenase              Δ%=-0.1856  prot_FC=  0.90  flux_FC=   0.82x  [Flux Fold Change Only]
+  BSU17890   transketolase                                 Δ%=-0.2483  prot_FC=  0.93  flux_FC=   0.85x  [Flux Fold Change Only]
+  BSU37120   fructose-bisphosphate aldolase                Δ%=-0.7305  prot_FC=  0.71  flux_FC=   0.65x  [Δ Proteome Only]
+
+--- Cysteine and methionine metabolism (14 proteins: 0 Both, 13 Flux FC only, 1 Δ Proteome only) ---
+  BSU32240   homoserine kinase                             Δ%=-0.0001  prot_FC=  1.00  flux_FC=   0.91x  [Flux Fold Change Only]
+  BSU27250   cystathionine gamma-lyase                     Δ%=-0.0041  prot_FC=  0.88  flux_FC=   0.81x  [Flux Fold Change Only]
+  BSU02390   branched-chain-amino acid transaminase 1      Δ%=-0.0060  prot_FC=  0.88  flux_FC=   0.82x  [Flux Fold Change Only]
+  BSU21910   homoserine O-succinyltransferase              Δ%=-0.0066  prot_FC=  0.89  flux_FC=   0.82x  [Flux Fold Change Only]
+  BSU11880   cystathionine beta-lyase MetC                 Δ%=-0.0091  prot_FC=  0.91  flux_FC=   0.84x  [Flux Fold Change Only]
+  BSU10020   3-phosphoserine/phosphohydroxythreonine amino Δ%=-0.0101  prot_FC=  0.95  flux_FC=   0.87x  [Flux Fold Change Only]
+  BSU16760   aspartokinase 1                               Δ%=-0.0121  prot_FC=  0.90  flux_FC=   0.83x  [Flux Fold Change Only]
+  BSU11010   bifunctional homocysteine S-methyltransferase Δ%=-0.0184  prot_FC=  0.91  flux_FC=   0.83x  [Flux Fold Change Only]
+  BSU11870   cystathionine gamma-synthase/O-acetylhomoseri Δ%=-0.0267  prot_FC=  0.89  flux_FC=   0.82x  [Flux Fold Change Only]
+  BSU32260   homoserine dehydrogenase                      Δ%=-0.0347  prot_FC=  0.93  flux_FC=   0.85x  [Flux Fold Change Only]
+  BSU23070   D-3-phosphoglycerate dehydrogenase            Δ%=-0.0365  prot_FC=  0.95  flux_FC=   0.87x  [Flux Fold Change Only]
+  BSU13180   5-methyltetrahydropteroyltriglutamate--homocy Δ%=-0.1567  prot_FC=  0.91  flux_FC=   0.83x  [Flux Fold Change Only]
+  BSU16750   aspartate-semialdehyde dehydrogenase          Δ%=-0.1911  prot_FC=  0.90  flux_FC=   0.83x  [Flux Fold Change Only]
+  BSU29120   malate dehydrogenase                          Δ%=-0.7355  prot_FC=  0.79  flux_FC=   0.72x  [Δ Proteome Only]
+
+--- Nucleotide metabolism (3 proteins: 1 Both, 2 Flux FC only, 0 Δ Proteome only) ---
+  BSU22890   cytidylate kinase                             Δ%=+0.0022  prot_FC=  1.03  flux_FC=   1.26x  [Flux Fold Change Only]
+  BSU01370   adenylate kinase                              Δ%=-0.0412  prot_FC=  0.90  flux_FC=   0.82x  [Flux Fold Change Only]
+  BSU22730   nucleoside diphosphate kinase                 Δ%=-1.0061  prot_FC=  0.65  flux_FC=   0.83x  [Both]
+
+--- Purine metabolism (2 proteins: 1 Both, 1 Flux FC only, 0 Δ Proteome only) ---
+  BSU01370   adenylate kinase                              Δ%=-0.0412  prot_FC=  0.90  flux_FC=   0.82x  [Flux Fold Change Only]
+  BSU22730   nucleoside diphosphate kinase                 Δ%=-1.0061  prot_FC=  0.65  flux_FC=   0.83x  [Both]
+
+--- Pyrimidine metabolism (2 proteins: 1 Both, 1 Flux FC only, 0 Δ Proteome only) ---
+  BSU22890   cytidylate kinase                             Δ%=+0.0022  prot_FC=  1.03  flux_FC=   1.26x  [Flux Fold Change Only]
+  BSU22730   nucleoside diphosphate kinase                 Δ%=-1.0061  prot_FC=  0.65  flux_FC=   0.83x  [Both]
+
+--- Glutathione metabolism (3 proteins: 0 Both, 2 Flux FC only, 1 Δ Proteome only) ---
+  BSU23850   glucose-6-phosphate 1-dehydrogenase           Δ%=-0.0462  prot_FC=  0.90  flux_FC=   0.82x  [Flux Fold Change Only]
+  BSU23860   6-phosphogluconate dehydrogenase              Δ%=-0.1856  prot_FC=  0.90  flux_FC=   0.82x  [Flux Fold Change Only]
+  BSU29130   isocitrate dehydrogenase                      Δ%=-0.6730  prot_FC=  0.79  flux_FC=   0.72x  [Δ Proteome Only]
+
+--- Fructose and mannose metabolism (1 proteins: 0 Both, 0 Flux FC only, 1 Δ Proteome only) ---
+  BSU37120   fructose-bisphosphate aldolase                Δ%=-0.7305  prot_FC=  0.71  flux_FC=   0.65x  [Δ Proteome Only]
+
+--- Pantothenate and CoA biosynthesis (5 proteins: 1 Both, 4 Flux FC only, 0 Δ Proteome only) ---
+  BSU02390   branched-chain-amino acid transaminase 1      Δ%=-0.0060  prot_FC=  0.88  flux_FC=   0.82x  [Flux Fold Change Only]
+  BSU28310   acetolactate synthase large subunit           Δ%=-0.0313  prot_FC=  0.90  flux_FC=   0.82x  [Flux Fold Change Only]
+  BSU28300   acetolactate synthase small subunit           Δ%=-0.0313  prot_FC=  0.90  flux_FC=   0.82x  [Flux Fold Change Only]
+  BSU21870   dihydroxy-acid dehydratase                    Δ%=-0.0839  prot_FC=  0.90  flux_FC=   0.82x  [Flux Fold Change Only]
+  BSU28290   ketol-acid reductoisomerase                   Δ%=-0.5746  prot_FC=  0.90  flux_FC=   0.82x  [Both]
+
+--- Valine, leucine and isoleucine biosynthesis (5 proteins: 1 Both, 4 Flux FC only, 0 Δ Proteome only) ---
+  BSU02390   branched-chain-amino acid transaminase 1      Δ%=-0.0060  prot_FC=  0.88  flux_FC=   0.82x  [Flux Fold Change Only]
+  BSU28310   acetolactate synthase large subunit           Δ%=-0.0313  prot_FC=  0.90  flux_FC=   0.82x  [Flux Fold Change Only]
+  BSU28300   acetolactate synthase small subunit           Δ%=-0.0313  prot_FC=  0.90  flux_FC=   0.82x  [Flux Fold Change Only]
+  BSU21870   dihydroxy-acid dehydratase                    Δ%=-0.0839  prot_FC=  0.90  flux_FC=   0.82x  [Flux Fold Change Only]
+  BSU28290   ketol-acid reductoisomerase                   Δ%=-0.5746  prot_FC=  0.90  flux_FC=   0.82x  [Both]
+
+--- Peroxisome (3 proteins: 0 Both, 2 Flux FC only, 1 Δ Proteome only) ---
+  BSU25020   superoxide dismutase                          Δ%=-0.0154  prot_FC=  0.98  flux_FC=   0.90x  [Flux Fold Change Only]
+  BSU08820   vegetative catalase                           Δ%=-0.0280  prot_FC=  0.98  flux_FC=   0.90x  [Flux Fold Change Only]
+  BSU29130   isocitrate dehydrogenase                      Δ%=-0.6730  prot_FC=  0.79  flux_FC=   0.72x  [Δ Proteome Only]
+
+--- Cyanoamino acid metabolism (1 proteins: 0 Both, 0 Flux FC only, 1 Δ Proteome only) ---
+  BSU36900   serine hydroxymethyltransferase               Δ%=-0.6674  prot_FC=  0.80  flux_FC=   0.73x  [Δ Proteome Only]
+
+--- Folate transport and metabolism (1 proteins: 0 Both, 0 Flux FC only, 1 Δ Proteome only) ---
+  BSU36900   serine hydroxymethyltransferase               Δ%=-0.6674  prot_FC=  0.80  flux_FC=   0.73x  [Δ Proteome Only]
+
+--- Pentose and glucuronate interconversions (2 proteins: 0 Both, 1 Flux FC only, 1 Δ Proteome only) ---
+  BSU15790   ribulose-phosphate 3-epimerase                Δ%=-0.0017  prot_FC=  0.93  flux_FC=   0.85x  [Flux Fold Change Only]
+  BSU35670   UTP--glucose-1-phosphate uridylyltransferase  Δ%=-0.6004  prot_FC=  0.59  flux_FC=   0.54x  [Δ Proteome Only]
+
+--- Amino sugar and nucleotide sugar metabolism (1 proteins: 0 Both, 0 Flux FC only, 1 Δ Proteome only) ---
+  BSU35670   UTP--glucose-1-phosphate uridylyltransferase  Δ%=-0.6004  prot_FC=  0.59  flux_FC=   0.54x  [Δ Proteome Only]
+
+--- Galactose metabolism (1 proteins: 0 Both, 0 Flux FC only, 1 Δ Proteome only) ---
+  BSU35670   UTP--glucose-1-phosphate uridylyltransferase  Δ%=-0.6004  prot_FC=  0.59  flux_FC=   0.54x  [Δ Proteome Only]
+
+--- Starch and sucrose metabolism (1 proteins: 0 Both, 0 Flux FC only, 1 Δ Proteome only) ---
+  BSU35670   UTP--glucose-1-phosphate uridylyltransferase  Δ%=-0.6004  prot_FC=  0.59  flux_FC=   0.54x  [Δ Proteome Only]
+
+--- Biosynthesis of various nucleotide sugars (1 proteins: 0 Both, 0 Flux FC only, 1 Δ Proteome only) ---
+  BSU35670   UTP--glucose-1-phosphate uridylyltransferase  Δ%=-0.6004  prot_FC=  0.59  flux_FC=   0.54x  [Δ Proteome Only]
+
+--- Biosynthesis of nucleotide sugars (1 proteins: 0 Both, 0 Flux FC only, 1 Δ Proteome only) ---
+  BSU35670   UTP--glucose-1-phosphate uridylyltransferase  Δ%=-0.6004  prot_FC=  0.59  flux_FC=   0.54x  [Δ Proteome Only]
+
+--- Phenylalanine, tyrosine and tryptophan biosynthesis (16 proteins: 0 Both, 16 Flux FC only, 0 Δ Proteome only) ---
+  BSU22610   prephenate dehydrogenase                      Δ%=+0.0014  prot_FC=  1.06  flux_FC=   0.97x  [Flux Fold Change Only]
+  BSU22650   N-(5'-phosphoribosyl)anthranilate isomerase   Δ%=+0.0002  prot_FC=  1.01  flux_FC=   0.93x  [Flux Fold Change Only]
+  BSU22680   anthranilate synthase component 1             Δ%=+0.0002  prot_FC=  1.01  flux_FC=   0.93x  [Flux Fold Change Only]
+  BSU22640   tryptophan synthase beta chain                Δ%=+0.0001  prot_FC=  1.01  flux_FC=   0.93x  [Flux Fold Change Only]
+  BSU22630   tryptophan synthase alpha chain               Δ%=+0.0000  prot_FC=  1.01  flux_FC=   0.93x  [Flux Fold Change Only]
+  BSU22670   anthranilate phosphoribosyltransferase        Δ%=+0.0000  prot_FC=  1.01  flux_FC=   0.93x  [Flux Fold Change Only]
+  BSU22660   indole-3-glycerol phosphate synthase          Δ%=+0.0000  prot_FC=  1.01  flux_FC=   0.93x  [Flux Fold Change Only]
+  BSU03150   shikimate kinase                              Δ%=-0.0018  prot_FC=  0.92  flux_FC=   0.85x  [Flux Fold Change Only]
+  BSU23080   3-dehydroquinase                              Δ%=-0.0018  prot_FC=  0.92  flux_FC=   0.85x  [Flux Fold Change Only]
+  BSU25660   shikimate dehydrogenase                       Δ%=-0.0031  prot_FC=  0.92  flux_FC=   0.85x  [Flux Fold Change Only]
+  BSU22690   chorismate mutase AroH                        Δ%=-0.0097  prot_FC=  0.91  flux_FC=   0.84x  [Flux Fold Change Only]
+  BSU22700   3-dehydroquinate synthase                     Δ%=-0.0161  prot_FC=  0.92  flux_FC=   0.85x  [Flux Fold Change Only]
+  BSU22600   3-phosphoshikimate 1-carboxyvinyltransferase  Δ%=-0.0336  prot_FC=  0.92  flux_FC=   0.85x  [Flux Fold Change Only]
+  BSU22710   chorismate synthase                           Δ%=-0.0398  prot_FC=  0.92  flux_FC=   0.85x  [Flux Fold Change Only]
+  BSU22620   histidinol-phosphate aminotransferase         Δ%=-0.0526  prot_FC=  0.95  flux_FC=   0.84x  [Flux Fold Change Only]
+  BSU29750   5-enolpyruvylshikimate-3-phosphate synthetase Δ%=-0.1972  prot_FC=  0.92  flux_FC=   0.85x  [Flux Fold Change Only]
+
+--- Lysine biosynthesis (4 proteins: 0 Both, 4 Flux FC only, 0 Δ Proteome only) ---
+  BSU16760   aspartokinase 1                               Δ%=-0.0121  prot_FC=  0.90  flux_FC=   0.83x  [Flux Fold Change Only]
+  BSU23380   diaminopimelate decarboxylase                 Δ%=-0.0160  prot_FC=  0.92  flux_FC=   0.84x  [Flux Fold Change Only]
+  BSU32260   homoserine dehydrogenase                      Δ%=-0.0347  prot_FC=  0.93  flux_FC=   0.85x  [Flux Fold Change Only]
+  BSU16750   aspartate-semialdehyde dehydrogenase          Δ%=-0.1911  prot_FC=  0.90  flux_FC=   0.83x  [Flux Fold Change Only]
+
+--- Selenocompound metabolism (5 proteins: 0 Both, 5 Flux FC only, 0 Δ Proteome only) ---
+  BSU11880   cystathionine beta-lyase MetC                 Δ%=-0.0091  prot_FC=  0.91  flux_FC=   0.84x  [Flux Fold Change Only]
+  BSU00380   methionine--tRNA ligase                       Δ%=-0.0122  prot_FC=  0.91  flux_FC=   0.83x  [Flux Fold Change Only]
+  BSU11010   bifunctional homocysteine S-methyltransferase Δ%=-0.0184  prot_FC=  0.91  flux_FC=   0.83x  [Flux Fold Change Only]
+  BSU11870   cystathionine gamma-synthase/O-acetylhomoseri Δ%=-0.0267  prot_FC=  0.89  flux_FC=   0.82x  [Flux Fold Change Only]
+  BSU13180   5-methyltetrahydropteroyltriglutamate--homocy Δ%=-0.1567  prot_FC=  0.91  flux_FC=   0.83x  [Flux Fold Change Only]
+
+--- Monobactam biosynthesis (2 proteins: 0 Both, 2 Flux FC only, 0 Δ Proteome only) ---
+  BSU16760   aspartokinase 1                               Δ%=-0.0121  prot_FC=  0.90  flux_FC=   0.83x  [Flux Fold Change Only]
+  BSU16750   aspartate-semialdehyde dehydrogenase          Δ%=-0.1911  prot_FC=  0.90  flux_FC=   0.83x  [Flux Fold Change Only]
+
+--- Oxidative phosphorylation (13 proteins: 0 Both, 13 Flux FC only, 0 Δ Proteome only) ---
+  BSU12290   NADH dehydrogenase-like protein YjlD          Δ%=-0.0023  prot_FC=  0.98  flux_FC=   0.90x  [Flux Fold Change Only]
+  BSU38140   quinol oxidase subunit 4                      Δ%=-0.0026  prot_FC=  0.98  flux_FC=   0.90x  [Flux Fold Change Only]
+  BSU38150   quinol oxidase subunit 3                      Δ%=-0.0026  prot_FC=  0.98  flux_FC=   0.90x  [Flux Fold Change Only]
+  BSU38160   quinol oxidase subunit 1                      Δ%=-0.0026  prot_FC=  0.98  flux_FC=   0.90x  [Flux Fold Change Only]
+  BSU38170   quinol oxidase subunit 2                      Δ%=-0.0026  prot_FC=  0.98  flux_FC=   0.90x  [Flux Fold Change Only]
+  BSU36870   ATP synthase subunit a                        Δ%=-0.0038  prot_FC=  0.96  flux_FC=   0.88x  [Flux Fold Change Only]
+  BSU36840   ATP synthase subunit delta                    Δ%=-0.0038  prot_FC=  0.96  flux_FC=   0.88x  [Flux Fold Change Only]
+  BSU36820   ATP synthase gamma chain                      Δ%=-0.0038  prot_FC=  0.96  flux_FC=   0.88x  [Flux Fold Change Only]
+  BSU36800   ATP synthase epsilon chain                    Δ%=-0.0038  prot_FC=  0.96  flux_FC=   0.88x  [Flux Fold Change Only]
+  BSU36850   ATP synthase subunit b                        Δ%=-0.0075  prot_FC=  0.96  flux_FC=   0.88x  [Flux Fold Change Only]
+  BSU36810   ATP synthase subunit beta                     Δ%=-0.0113  prot_FC=  0.96  flux_FC=   0.88x  [Flux Fold Change Only]
+  BSU36830   ATP synthase subunit alpha                    Δ%=-0.0113  prot_FC=  0.96  flux_FC=   0.88x  [Flux Fold Change Only]
+  BSU36860   ATP synthase subunit c                        Δ%=-0.0376  prot_FC=  0.96  flux_FC=   0.88x  [Flux Fold Change Only]
+
+--- Aminoacyl-tRNA biosynthesis (17 proteins: 0 Both, 17 Flux FC only, 0 Δ Proteome only) ---
+  BSU00130   serine--tRNA ligase                           Δ%=+0.0111  prot_FC=  1.34  flux_FC=   1.23x  [Flux Fold Change Only]
+  BSU27410   alanine--tRNA ligase                          Δ%=+0.0043  prot_FC=  1.12  flux_FC=   1.03x  [Flux Fold Change Only]
+  BSU29670   tyrosine--tRNA ligase 1                       Δ%=+0.0033  prot_FC=  1.06  flux_FC=   0.97x  [Flux Fold Change Only]
+  BSU25260   glycine--tRNA ligase beta subunit             Δ%=+0.0013  prot_FC=  1.04  flux_FC=   0.96x  [Flux Fold Change Only]
+  BSU25270   glycine--tRNA ligase alpha subunit            Δ%=+0.0013  prot_FC=  1.04  flux_FC=   0.96x  [Flux Fold Change Only]
+  BSU22360   asparagine--tRNA ligase                       Δ%=+0.0004  prot_FC=  1.01  flux_FC=   0.92x  [Flux Fold Change Only]
+  BSU11420   tryptophan--tRNA ligase                       Δ%=+0.0000  prot_FC=  1.01  flux_FC=   0.93x  [Flux Fold Change Only]
+  BSU28950   threonine--tRNA ligase 1                      Δ%=-0.0001  prot_FC=  1.00  flux_FC=   0.91x  [Flux Fold Change Only]
+  BSU28090   valine--tRNA ligase                           Δ%=-0.0002  prot_FC=  0.99  flux_FC=   0.91x  [Flux Fold Change Only]
+  BSU27560   histidine--tRNA ligase                        Δ%=-0.0012  prot_FC=  0.94  flux_FC=   0.86x  [Flux Fold Change Only]
+  BSU16570   proline--tRNA ligase                          Δ%=-0.0016  prot_FC=  0.94  flux_FC=   0.86x  [Flux Fold Change Only]
+  BSU06670   glutamyl-tRNA(Gln) amidotransferase subunit C Δ%=-0.0048  prot_FC=  0.96  flux_FC=   0.88x  [Flux Fold Change Only]
+  BSU06680   glutamyl-tRNA(Gln) amidotransferase subunit A Δ%=-0.0048  prot_FC=  0.96  flux_FC=   0.88x  [Flux Fold Change Only]
+  BSU06690   aspartyl/glutamyl-tRNA amidotransferase subun Δ%=-0.0048  prot_FC=  0.96  flux_FC=   0.88x  [Flux Fold Change Only]
+  BSU00820   lysine--tRNA ligase                           Δ%=-0.0080  prot_FC=  0.92  flux_FC=   0.84x  [Flux Fold Change Only]
+  BSU15430   isoleucine--tRNA ligase                       Δ%=-0.0109  prot_FC=  0.88  flux_FC=   0.81x  [Flux Fold Change Only]
+  BSU00380   methionine--tRNA ligase                       Δ%=-0.0122  prot_FC=  0.91  flux_FC=   0.83x  [Flux Fold Change Only]
+
+--- Histidine metabolism (9 proteins: 0 Both, 9 Flux FC only, 0 Δ Proteome only) ---
+  BSU34920   ATP phosphoribosyltransferase                 Δ%=-0.0009  prot_FC=  0.94  flux_FC=   0.86x  [Flux Fold Change Only]
+  BSU34890   imidazole glycerol phosphate synthase subunit Δ%=-0.0011  prot_FC=  0.94  flux_FC=   0.86x  [Flux Fold Change Only]
+  BSU34870   imidazole glycerol phosphate synthase subunit Δ%=-0.0011  prot_FC=  0.94  flux_FC=   0.86x  [Flux Fold Change Only]
+  BSU34880   1-(5-phosphoribosyl)-5-[(5-phosphoribosylamin Δ%=-0.0013  prot_FC=  0.94  flux_FC=   0.86x  [Flux Fold Change Only]
+  BSU34860   histidine biosynthesis bifunctional protein H Δ%=-0.0016  prot_FC=  0.94  flux_FC=   0.86x  [Flux Fold Change Only]
+  BSU34910   histidinol dehydrogenase                      Δ%=-0.0018  prot_FC=  0.94  flux_FC=   0.86x  [Flux Fold Change Only]
+  BSU34900   imidazoleglycerol-phosphate dehydratase       Δ%=-0.0018  prot_FC=  0.94  flux_FC=   0.86x  [Flux Fold Change Only]
+  BSU29620   histidinol-phosphatase                        Δ%=-0.0018  prot_FC=  0.94  flux_FC=   0.86x  [Flux Fold Change Only]
+  BSU22620   histidinol-phosphate aminotransferase         Δ%=-0.0526  prot_FC=  0.95  flux_FC=   0.84x  [Flux Fold Change Only]
+
+--- C5-Branched dibasic acid metabolism (2 proteins: 0 Both, 2 Flux FC only, 0 Δ Proteome only) ---
+  BSU28300   acetolactate synthase small subunit           Δ%=-0.0313  prot_FC=  0.90  flux_FC=   0.82x  [Flux Fold Change Only]
+  BSU28310   acetolactate synthase large subunit           Δ%=-0.0313  prot_FC=  0.90  flux_FC=   0.82x  [Flux Fold Change Only]
+
+--- Butanoate metabolism (2 proteins: 0 Both, 2 Flux FC only, 0 Δ Proteome only) ---
+  BSU28300   acetolactate synthase small subunit           Δ%=-0.0313  prot_FC=  0.90  flux_FC=   0.82x  [Flux Fold Change Only]
+  BSU28310   acetolactate synthase large subunit           Δ%=-0.0313  prot_FC=  0.90  flux_FC=   0.82x  [Flux Fold Change Only]
+
+--- Novobiocin biosynthesis (2 proteins: 0 Both, 2 Flux FC only, 0 Δ Proteome only) ---
+  BSU22610   prephenate dehydrogenase                      Δ%=+0.0014  prot_FC=  1.06  flux_FC=   0.97x  [Flux Fold Change Only]
+  BSU22620   histidinol-phosphate aminotransferase         Δ%=-0.0526  prot_FC=  0.95  flux_FC=   0.84x  [Flux Fold Change Only]
+
+--- Tyrosine metabolism (1 proteins: 0 Both, 1 Flux FC only, 0 Δ Proteome only) ---
+  BSU22620   histidinol-phosphate aminotransferase         Δ%=-0.0526  prot_FC=  0.95  flux_FC=   0.84x  [Flux Fold Change Only]
+
+--- Phenylalanine metabolism (1 proteins: 0 Both, 1 Flux FC only, 0 Δ Proteome only) ---
+  BSU22620   histidinol-phosphate aminotransferase         Δ%=-0.0526  prot_FC=  0.95  flux_FC=   0.84x  [Flux Fold Change Only]
+
+--- Thiamine metabolism (1 proteins: 0 Both, 1 Flux FC only, 0 Δ Proteome only) ---
+  BSU01370   adenylate kinase                              Δ%=-0.0412  prot_FC=  0.90  flux_FC=   0.82x  [Flux Fold Change Only]
+
+--- Sulfur metabolism (3 proteins: 0 Both, 3 Flux FC only, 0 Δ Proteome only) ---
+  BSU27250   cystathionine gamma-lyase                     Δ%=-0.0041  prot_FC=  0.88  flux_FC=   0.81x  [Flux Fold Change Only]
+  BSU21910   homoserine O-succinyltransferase              Δ%=-0.0066  prot_FC=  0.89  flux_FC=   0.82x  [Flux Fold Change Only]
+  BSU11870   cystathionine gamma-synthase/O-acetylhomoseri Δ%=-0.0267  prot_FC=  0.89  flux_FC=   0.82x  [Flux Fold Change Only]
+
+--- D-Amino acid metabolism (1 proteins: 0 Both, 1 Flux FC only, 0 Δ Proteome only) ---
+  BSU23380   diaminopimelate decarboxylase                 Δ%=-0.0160  prot_FC=  0.92  flux_FC=   0.84x  [Flux Fold Change Only]
+
+--- Vitamin B6 metabolism (2 proteins: 0 Both, 2 Flux FC only, 0 Δ Proteome only) ---
+  BSU32250   threonine synthase                            Δ%=-0.0024  prot_FC=  1.00  flux_FC=   0.91x  [Flux Fold Change Only]
+  BSU10020   3-phosphoserine/phosphohydroxythreonine amino Δ%=-0.0101  prot_FC=  0.95  flux_FC=   0.87x  [Flux Fold Change Only]
+
+--- Arginine and proline metabolism (3 proteins: 0 Both, 3 Flux FC only, 0 Δ Proteome only) ---
+  BSU23800   pyrroline-5-carboxylate reductase 2           Δ%=-0.0001  prot_FC=  0.94  flux_FC=   0.86x  [Flux Fold Change Only]
+  BSU13120   glutamate 5-kinase 1                          Δ%=-0.0008  prot_FC=  0.94  flux_FC=   0.86x  [Flux Fold Change Only]
+  BSU13130   gamma-glutamyl phosphate reductase            Δ%=-0.0053  prot_FC=  0.94  flux_FC=   0.86x  [Flux Fold Change Only]
+
+--- Carbapenem biosynthesis (2 proteins: 0 Both, 2 Flux FC only, 0 Δ Proteome only) ---
+  BSU13120   glutamate 5-kinase 1                          Δ%=-0.0008  prot_FC=  0.94  flux_FC=   0.86x  [Flux Fold Change Only]
+  BSU13130   gamma-glutamyl phosphate reductase            Δ%=-0.0053  prot_FC=  0.94  flux_FC=   0.86x  [Flux Fold Change Only]
+
+--- Biosynthesis of various plant secondary metabolites (1 proteins: 0 Both, 1 Flux FC only, 0 Δ Proteome only) ---
+  BSU25660   shikimate dehydrogenase                       Δ%=-0.0031  prot_FC=  0.92  flux_FC=   0.85x  [Flux Fold Change Only]
+
+--- Quorum sensing (1 proteins: 0 Both, 1 Flux FC only, 0 Δ Proteome only) ---
+  BSU22680   anthranilate synthase component 1             Δ%=+0.0002  prot_FC=  1.01  flux_FC=   0.93x  [Flux Fold Change Only]
+
+--- Folate biosynthesis (1 proteins: 0 Both, 1 Flux FC only, 0 Δ Proteome only) ---
+  BSU00750   para-aminobenzoate/anthranilate synthase glut Δ%=+0.0000  prot_FC=  1.00  flux_FC=   0.92x  [Flux Fold Change Only]
+
+--- Unclassified (1 proteins: 0 Both, 1 Flux FC only, 0 Δ Proteome only) ---
+  BSU07920   cation exchanger YfkE                         Δ%=-0.0000  prot_FC=  0.31  flux_FC=   0.29x  [Flux Fold Change Only]
+
+##########################################################################################
+# END OF REPORT
+##########################################################################################

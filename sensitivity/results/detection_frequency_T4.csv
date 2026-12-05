@@ -1,0 +1,378 @@
+bsu,gene_name,n_variants,n_both,n_flux_only,n_delta_only,n_unique_low,n_unique_high
+BSU14580,pyruvate dehydrogenase E1 component subunit alpha,9,9,0,0,0,0
+BSU14590,pyruvate dehydrogenase E1 component subunit beta,9,9,0,0,0,0
+BSU14600,dihydrolipoyllysine-residue acetyltransferase component of pyruvate dehydrogenase complex,9,9,0,0,0,0
+BSU14610,dihydrolipoyl dehydrogenase,9,9,0,0,0,0
+BSU22730,nucleoside diphosphate kinase,9,9,0,0,0,0
+BSU37660,phosphate acetyltransferase,9,9,0,0,0,0
+BSU24570,aminomethyltransferase,9,7,0,0,2,0
+BSU28290,ketol-acid reductoisomerase,9,6,3,0,0,0
+BSU29470,acetate kinase,9,5,4,0,0,0
+BSU31350,glucose-6-phosphate isomerase,9,3,0,0,0,0
+BSU33040,fumarate hydratase class II,9,3,0,6,0,0
+BSU33900,enolase,9,3,1,0,0,0
+BSU33920,triosephosphate isomerase,9,3,1,0,0,0
+BSU33930,phosphoglycerate kinase,9,3,1,0,0,0
+BSU33940,glyceraldehyde-3-phosphate dehydrogenase 1,9,3,1,3,0,0
+BSU37120,fructose-bisphosphate aldolase,9,3,0,4,0,0
+BSU29180,pyruvate kinase,9,2,3,0,2,1
+BSU33910,2,9,2,2,0,0,0
+BSU17890,transketolase,9,1,8,0,0,0
+BSU14890,cytochrome c oxidase subunit 2,6,0,0,0,0,6
+BSU14900,cytochrome c oxidase subunit 1,6,0,0,0,0,6
+BSU14910,cytochrome c oxidase subunit 3,6,0,0,0,0,6
+BSU14920,cytochrome c oxidase subunit 4B,6,0,0,0,0,6
+BSU14930,cytochrome c oxidase assembly factor CtaG,6,0,0,0,0,6
+BSU22540,menaquinol-cytochrome c reductase cytochrome b/c subunit,6,0,0,0,0,6
+BSU22550,menaquinol-cytochrome c reductase cytochrome b subunit,6,0,0,0,0,6
+BSU22560,menaquinol-cytochrome c reductase iron-sulfur subunit,6,0,0,0,0,6
+BSU00090,inosine-5'-monophosphate dehydrogenase,9,0,0,0,0,0
+BSU00110,pyridoxal biosynthesis lyase PdxS,9,0,0,0,0,0
+BSU00120,glutamine amidotransferase subunit PdxT,9,0,0,0,0,0
+BSU00130,serine--tRNA ligase,9,0,9,0,0,0
+BSU00280,thymidylate kinase,9,0,0,0,0,0
+BSU00380,methionine--tRNA ligase,9,0,9,0,0,0
+BSU00460,4-diphosphocytidyl-2C-methyl-D-erythritol kinase,9,0,0,0,0,0
+BSU00500,bifunctional N-acetylglucosamine-1-phosphate uridyltransferase/glucosamine-1-phosphate acetyltransferase,9,0,0,0,0,0
+BSU00510,ribose-phosphate pyrophosphokinase,9,0,0,0,0,0
+BSU00700,type III pantothenate kinase,9,0,0,0,0,0
+BSU00730,cysteine synthase,9,0,0,0,0,0
+BSU00740,para-aminobenzoate synthase component 1,9,0,0,0,0,0
+BSU00750,para-aminobenzoate/anthranilate synthase glutamine amidotransferase component II,9,0,9,0,0,0
+BSU00760,4-amino-4-deoxychorismate lyase,9,0,0,0,0,0
+BSU00770,dihydropteroate synthase,9,0,0,0,0,0
+BSU00780,dihydroneopterin aldolase,9,0,0,0,0,0
+BSU00820,lysine--tRNA ligase,9,0,9,0,0,0
+BSU00900,2-D-methyl-D-erythritol 4-phosphate cytidylyltransferase,9,0,0,0,0,0
+BSU00910,2-D-methyl-D-erythritol 2,9,0,0,0,0,0
+BSU00920,glutamate--tRNA ligase,9,0,0,0,0,0
+BSU00930,serine acetyltransferase,9,0,0,0,0,0
+BSU00940,cysteine--tRNA ligase,9,0,0,0,0,0
+BSU01000,preprotein translocase subunit SecE,9,0,0,0,0,0
+BSU01360,protein translocase subunit SecY,9,0,0,0,0,0
+BSU01370,adenylate kinase,9,0,9,0,0,0
+BSU01610,iron-uptake system permease protein FeuC,9,0,0,0,0,0
+BSU01620,iron-uptake system permease protein FeuB,9,0,0,0,0,0
+BSU01630,iron-uptake system-binding protein,9,0,0,0,0,0
+BSU01770,phosphoglucosamine mutase,9,0,0,0,0,0
+BSU01780,glutamine--fructose-6-phosphate aminotransferase,9,0,0,0,0,0
+BSU02270,CDP-diacylglycerol--serine O-phosphatidyltransferase,9,0,0,0,0,0
+BSU02290,phosphatidylserine decarboxylase proenzyme,9,0,0,0,0,0
+BSU02390,branched-chain-amino acid transaminase 1,9,0,9,0,0,0
+BSU02850,zinc transport system zinc-binding lipoprotein AdcA,9,0,0,0,0,0
+BSU02860,zinc transport system ATP-binding protein AdcC,9,0,0,0,0,0
+BSU02870,zinc transport system permease protein AdcB,9,0,0,0,0,0
+BSU03130,NH(3)-dependent NAD(+) synthetase,9,0,0,0,0,0
+BSU03150,shikimate kinase,9,0,9,0,0,0
+BSU03270,ferredoxin--NADP reductase 1,9,0,0,0,0,0
+BSU04560,D-alanine--D-alanine ligase,9,0,0,0,0,0
+BSU04570,UDP-N-acetylmuramoyl-tripeptide--D-alanyl-D-alanine ligase,9,0,0,0,0,0
+BSU04640,alanine racemase 1,9,0,0,0,0,0
+BSU05900,thiamine-monophosphate kinase,9,0,0,0,0,0
+BSU06360,GMP synthase,9,0,0,0,0,0
+BSU06420,5-(carboxyamino)imidazole ribonucleotide mutase,9,0,0,0,0,0
+BSU06430,5-(carboxyamino)imidazole ribonucleotide synthase,9,0,0,0,0,0
+BSU06440,adenylosuccinate lyase,9,0,0,1,0,0
+BSU06450,phosphoribosylaminoimidazole-succinocarboxamide synthase,9,0,0,0,0,0
+BSU06470,phosphoribosylformylglycinamidine synthase,9,0,0,0,0,0
+BSU06480,phosphoribosylformylglycinamidine synthase,9,0,0,0,0,0
+BSU06490,amidophosphoribosyltransferase,9,0,0,0,0,0
+BSU06500,phosphoribosylformylglycinamidine cyclo-ligase,9,0,0,0,0,0
+BSU06510,phosphoribosylglycinamide formyltransferase,9,0,0,0,0,0
+BSU06520,bifunctional purine biosynthesis protein PurH,9,0,0,0,0,0
+BSU06530,phosphoribosylamine--glycine ligase,9,0,0,0,0,0
+BSU06670,glutamyl-tRNA(Gln) amidotransferase subunit C,9,0,9,0,0,0
+BSU06680,glutamyl-tRNA(Gln) amidotransferase subunit A,9,0,9,0,0,0
+BSU06690,aspartyl/glutamyl-tRNA amidotransferase subunit B,9,0,9,0,0,0
+BSU07490,Fe(3+)-citrate import ATP-binding protein YfmF,9,0,0,0,0,0
+BSU07500,Fe(3+)-citrate import system permease protein YfmE,9,0,0,0,0,0
+BSU07510,Fe(3+)-citrate import system permease protein YfmD,9,0,0,0,0,0
+BSU07520,Fe(3+)-citrate-binding protein YfmC,9,0,0,0,0,0
+BSU07920,cation exchanger YfkE,9,0,9,0,0,0
+BSU08650,enoyl-[acyl-carrier-protein] reductase [NADPH] FabL,9,0,0,0,0,0
+BSU08790,phosphomethylpyrimidine synthase,9,0,0,0,0,0
+BSU08820,vegetative catalase,9,0,7,0,0,0
+BSU09290,glycerol kinase,9,0,0,0,0,0
+BSU09310,phosphoglucomutase,9,0,0,0,0,0
+BSU09410,alkaline phosphatase,9,0,0,0,0,0
+BSU09540,1-acyl-sn-glycerol-3-phosphate acyltransferase,9,0,0,0,0,0
+BSU09840,oxygen-independent coproporphyrinogen-III oxidase,9,0,0,0,0,0
+BSU10020,3-phosphoserine/phosphohydroxythreonine aminotransferase,9,0,9,0,0,0
+BSU10130,ferrochelatase,9,0,0,0,0,0
+BSU10140,protoporphyrinogen oxidase,9,0,0,0,0,0
+BSU10170,3-oxoacyl-ACP synthase III,9,0,0,0,0,0
+BSU11010,bifunctional homocysteine S-methyltransferase/5,9,0,9,0,0,0
+BSU11190,N-acetyl-gamma-glutamyl-phosphate reductase,9,0,0,0,0,0
+BSU11200,arginine biosynthesis bifunctional protein ArgJ,9,0,0,0,0,0
+BSU11210,acetylglutamate kinase,9,0,0,0,0,0
+BSU11220,acetylornithine aminotransferase,9,0,0,0,0,0
+BSU11230,carbamoyl-phosphate synthase arginine-specific small chain,9,0,0,0,0,0
+BSU11240,carbamoyl-phosphate synthase arginine-specific large chain,9,0,0,0,0,0
+BSU11250,ornithine carbamoyltransferase,9,0,0,0,0,0
+BSU11330,3-oxoacyl-ACP synthase III,9,0,0,0,0,0
+BSU11340,3-oxoacyl-[acyl-carrier-protein] synthase 2,9,0,0,0,0,0
+BSU11420,tryptophan--tRNA ligase,9,0,9,0,0,0
+BSU11610,inorganic polyphosphate/ATP-NAD kinase 1,9,0,0,0,0,0
+BSU11670,glycine oxidase,9,0,0,0,0,0
+BSU11690,thiazole synthase,9,0,0,0,0,0
+BSU11700,sulfur carrier protein ThiS adenylyltransferase,9,0,0,0,0,0
+BSU11710,hydroxymethylpyrimidine/phosphomethylpyrimidine kinase,9,0,0,0,0,0
+BSU11870,cystathionine gamma-synthase/O-acetylhomoserine,9,0,9,0,0,0
+BSU11880,cystathionine beta-lyase MetC,9,0,9,0,0,0
+BSU12290,NADH dehydrogenase-like protein YjlD,9,0,7,0,0,0
+BSU12840,low-affinity inorganic phosphate transporter,9,0,0,0,0,0
+BSU13120,glutamate 5-kinase 1,9,0,9,0,0,0
+BSU13130,gamma-glutamyl phosphate reductase,9,0,9,0,0,0
+BSU13180,5-methyltetrahydropteroyltriglutamate--homocysteine methyltransferase,9,0,9,0,0,0
+BSU13300,magnesium transporter MgtE,9,0,0,0,0,0
+BSU13550,methylthioribose-1-phosphate isomerase,9,0,0,0,0,0
+BSU13560,methylthioribose kinase,9,0,0,0,0,0
+BSU13580,transaminase MtnE,9,0,0,0,0,0
+BSU13590,2,9,0,0,0,0,0
+BSU13600,2-hydroxy-3-keto-5-methylthiopentenyl-1-phosphate phosphatase,9,0,0,0,0,0
+BSU13610,methylthioribulose-1-phosphate dehydratase,9,0,0,0,0,0
+BSU13620,acireductone dioxygenase,9,0,0,0,0,0
+BSU13890,PTS system-glucose-specific transporter subunit EIICBA,9,0,3,0,0,0
+BSU13900,phosphocarrier protein HPr,9,0,3,0,0,0
+BSU13910,phosphoenolpyruvate-protein phosphotransferase,9,0,3,0,0,0
+BSU14000,N-acetyl-LL-diaminopimelate aminotransferase,9,0,0,0,0,0
+BSU14180,2,9,0,0,0,0,0
+BSU14190,N-acetyldiaminopimelate deacetylase,9,0,0,0,0,0
+BSU14210,MscS family protein YkuT,9,0,0,0,0,0
+BSU14410,signal peptidase I T,9,0,0,0,0,0
+BSU14440,oxidoreductase,9,0,0,0,0,0
+BSU14630,arginine decarboxylase,9,0,0,0,0,0
+BSU14870,heme A synthase,9,0,0,0,0,0
+BSU14880,protoheme IX farnesyltransferase 2,9,0,0,0,0,0
+BSU15020,phosphopantetheine adenylyltransferase,9,0,0,0,0,0
+BSU15180,UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2,9,0,0,0,0,0
+BSU15190,phospho-n-acetylmuramoyl-pentapeptide-transferase,9,0,0,0,0,0
+BSU15200,UDP-N-acetylmuramoylalanine--D-glutamate ligase,9,0,0,0,0,0
+BSU15220,UDP-N-acetylglucosamine--N-acetylmuramyl-(pentapeptide) pyrophosphoryl-undecaprenol N-acetylglucosamine transferase,9,0,0,0,0,0
+BSU15230,UDP-N-acetylenolpyruvoylglucosamine reductase,9,0,0,0,0,0
+BSU15430,isoleucine--tRNA ligase,9,0,8,0,0,0
+BSU15490,aspartate carbamoyltransferase,9,0,0,0,0,0
+BSU15500,dihydroorotase,9,0,0,0,0,0
+BSU15530,dihydroorotate dehydrogenase B,9,0,0,0,0,0
+BSU15540,dihydroorotate dehydrogenase B,9,0,0,0,0,0
+BSU15550,orotidine 5'-phosphate decarboxylase,9,0,0,0,0,0
+BSU15560,orotate phosphoribosyltransferase,9,0,0,0,0,0
+BSU15570,phosphoadenosine phosphosulfate reductase,9,0,0,0,0,0
+BSU15580,sulfate permease CysP,9,0,0,0,0,0
+BSU15590,sulfate adenylyltransferase,9,0,0,0,0,0
+BSU15600,adenylyl-sulfate kinase,9,0,0,0,0,0
+BSU15610,uroporphyrinogen-iii C-methyltransferase,9,0,0,0,1,0
+BSU15620,sirohydrochlorin ferrochelatase,9,0,0,0,0,0
+BSU15630,precorrin-2 dehydrogenase,9,0,0,0,0,0
+BSU15680,guanylate kinase,9,0,0,0,0,0
+BSU15700,coenzyme A biosynthesis bifunctional protein CoaBC,9,0,0,0,0,0
+BSU15720,peptide deformylase,9,0,5,0,0,0
+BSU15730,methionyl-tRNA formyltransferase,9,0,5,0,0,0
+BSU15790,ribulose-phosphate 3-epimerase,9,0,9,0,0,0
+BSU15890,phosphate acyltransferase,9,0,0,0,0,0
+BSU15900,malonyl CoA-acyl carrier protein transacylase,9,0,0,0,0,0
+BSU15910,3-oxoacyl-[acyl-carrier-protein] reductase FabG,9,0,0,0,0,0
+BSU15950,signal recognition particle receptor FtsY,9,0,0,0,0,0
+BSU15980,signal recognition particle protein,9,0,0,0,0,0
+BSU16510,uridylate kinase,9,0,0,0,0,0
+BSU16540,phosphatidate cytidylyltransferase,9,0,0,0,0,0
+BSU16550,1-deoxy-D-xylulose 5-phosphate reductoisomerase,9,0,0,0,0,0
+BSU16570,proline--tRNA ligase,9,0,9,0,0,0
+BSU16670,riboflavin biosynthesis protein RibC,9,0,0,0,0,0
+BSU16750,aspartate-semialdehyde dehydrogenase,9,0,9,0,0,0
+BSU16760,aspartokinase 1,9,0,9,0,0,0
+BSU16770,4-hydroxy-tetrahydrodipicolinate synthase,9,0,0,0,0,0
+BSU17370,ribonucleotide reductase stimulatory protein NrdI,9,0,0,0,0,0
+BSU17380,ribonucleoside-diphosphate reductase subunit alpha,9,0,0,0,0,0
+BSU17390,ribonucleoside-diphosphate reductase subunit beta,9,0,0,0,0,0
+BSU17460,glutamine synthetase,9,0,0,0,0,0
+BSU18000,aconitate hydratase,9,0,0,0,0,0
+BSU18070,glycerol-3-phosphate acyltransferase,9,0,0,0,0,0
+BSU18440,glutamate synthase [NADPH] small chain,9,0,0,0,0,0
+BSU18450,glutamate synthase [NADPH] large chain,9,0,0,0,0,0
+BSU21810,dihydrofolate reductase,9,0,0,0,0,0
+BSU21820,thymidylate synthase,9,0,0,0,0,0
+BSU21870,dihydroxy-acid dehydratase,9,0,9,0,0,0
+BSU21910,homoserine O-succinyltransferase,9,0,9,0,0,0
+BSU21920,processive diacylglycerol glucosyltransferase,9,0,0,0,0,0
+BSU22360,asparagine--tRNA ligase,9,0,9,0,0,0
+BSU22410,aspartate 1-decarboxylase,9,0,0,0,0,0
+BSU22420,pantothenate synthetase,9,0,0,0,0,0
+BSU22430,3-methyl-2-oxobutanoate hydroxymethyltransferase,9,0,0,0,0,0
+BSU22490,4-hydroxy-tetrahydrodipicolinate reductase,9,0,0,0,0,0
+BSU22600,3-phosphoshikimate 1-carboxyvinyltransferase,9,0,9,0,0,0
+BSU22610,prephenate dehydrogenase,9,0,9,0,0,0
+BSU22620,histidinol-phosphate aminotransferase,9,0,9,0,0,0
+BSU22630,tryptophan synthase alpha chain,9,0,9,0,0,0
+BSU22640,tryptophan synthase beta chain,9,0,9,0,0,0
+BSU22650,N-(5'-phosphoribosyl)anthranilate isomerase,9,0,9,0,0,0
+BSU22660,indole-3-glycerol phosphate synthase,9,0,9,0,0,0
+BSU22670,anthranilate phosphoribosyltransferase,9,0,9,0,0,0
+BSU22680,anthranilate synthase component 1,9,0,9,0,0,0
+BSU22690,chorismate mutase AroH,9,0,9,0,0,0
+BSU22700,3-dehydroquinate synthase,9,0,9,0,0,0
+BSU22710,chorismate synthase,9,0,9,0,0,0
+BSU22740,heptaprenyl diphosphate synthase component 2,9,0,0,0,0,0
+BSU22750,demethylmenaquinone methyltransferase,9,0,0,0,0,0
+BSU22760,heptaprenyl diphosphate synthase component 1,9,0,0,0,0,0
+BSU22780,GTP cyclohydrolase 1,9,0,0,0,0,0
+BSU22830,glycerol-3-phosphate dehydrogenase,9,0,1,0,0,0
+BSU22870,isopentenyl-diphosphate delta-isomerase,9,0,0,0,0,0
+BSU22890,cytidylate kinase,9,0,9,0,0,0
+BSU23070,D-3-phosphoglycerate dehydrogenase,9,0,9,0,0,0
+BSU23080,3-dehydroquinase,9,0,9,0,0,0
+BSU23250,6,9,0,0,0,0,0
+BSU23260,riboflavin biosynthesis protein RibBA,9,0,0,0,0,0
+BSU23270,riboflavin synthase,9,0,0,0,0,0
+BSU23280,riboflavin biosynthesis protein RibD,9,0,0,0,0,0
+BSU23310,signal peptidase I S,9,0,0,0,0,0
+BSU23380,diaminopimelate decarboxylase,9,0,9,0,0,0
+BSU23550,NAD-dependent malic enzyme 1,9,0,1,0,2,0
+BSU23570,aspartate ammonia-lyase,9,0,3,0,0,0
+BSU23580,L-asparaginase 1,9,0,3,0,0,0
+BSU23800,pyrroline-5-carboxylate reductase 2,9,0,9,0,0,0
+BSU23850,glucose-6-phosphate 1-dehydrogenase,9,0,9,0,0,0
+BSU23860,6-phosphogluconate dehydrogenase,9,0,9,0,0,0
+BSU23890,membrane protein insertase MisCB,9,0,0,0,0,0
+BSU24030,lipoamide acyltransferase component of branched-chain alpha-keto acid dehydrogenase complex,9,0,0,0,0,0
+BSU24040,2-oxoisovalerate dehydrogenase subunit beta,9,0,0,0,0,0
+BSU24050,2-oxoisovalerate dehydrogenase subunit alpha,9,0,0,0,0,0
+BSU24060,dihydrolipoyl dehydrogenase,9,0,0,0,0,0
+BSU24270,1-deoxy-D-xylulose-5-phosphate synthase,9,0,0,0,0,0
+BSU24280,farnesyl diphosphate synthase,9,0,0,0,0,0
+BSU24310,bifunctional protein FolD,9,0,0,0,0,0
+BSU24340,acetyl-CoA carboxylase biotin carboxylase subunit,9,0,0,0,0,0
+BSU24350,acetyl-CoA carboxylase biotin carboxyl carrier protein subunit,9,0,0,0,0,0
+BSU25020,superoxide dismutase,9,0,7,0,0,0
+BSU25070,4-hydroxy-3-methylbut-2-en-1-yl diphosphate synthase (flavodoxin),9,0,0,0,0,0
+BSU25160,4-hydroxy-3-methylbut-2-enyl diphosphate reductase,9,0,0,0,0,0
+BSU25260,glycine--tRNA ligase beta subunit,9,0,9,0,0,0
+BSU25270,glycine--tRNA ligase alpha subunit,9,0,9,0,0,0
+BSU25580,ComE operon protein 2,9,0,0,0,2,0
+BSU25640,nicotinate-nucleotide adenylyltransferase,9,0,0,0,0,0
+BSU25660,shikimate dehydrogenase,9,0,9,0,0,0
+BSU27250,cystathionine gamma-lyase,9,0,8,0,0,0
+BSU27270,5'-methylthioadenosine/s-adenosylhomocysteine nucleosidase,9,0,0,0,0,0
+BSU27410,alanine--tRNA ligase,9,0,9,0,0,0
+BSU27550,aspartate--tRNA ligase,9,0,0,0,0,0
+BSU27560,histidine--tRNA ligase,9,0,9,0,0,0
+BSU27610,adenine phosphoribosyltransferase,9,0,0,0,0,0
+BSU27650,protein translocase subunit SecDF,9,0,0,0,0,0
+BSU27700,preprotein translocase subunit YajC,9,0,0,0,0,0
+BSU27850,quinolinate synthase A,9,0,0,0,0,0
+BSU27860,nicotinate-nucleotide pyrophosphorylase,9,0,0,0,0,0
+BSU27870,L-aspartate oxidase,9,0,0,0,0,0
+BSU27900,prephenate dehydratase,9,0,0,0,0,0
+BSU28080,folylpolyglutamate synthase,9,0,0,0,0,0
+BSU28090,valine--tRNA ligase,9,0,9,0,0,0
+BSU28120,glutamate-1-semialdehyde 2,9,0,0,0,0,0
+BSU28130,delta-aminolevulinic acid dehydratase,9,0,0,0,0,0
+BSU28140,uroporphyrinogen-iii synthase,9,0,0,0,0,0
+BSU28150,porphobilinogen deaminase,9,0,0,0,0,0
+BSU28170,glutamyl-tRNA reductase,9,0,0,0,0,0
+BSU28250,3-isopropylmalate dehydratase small subunit,9,0,0,0,0,0
+BSU28260,3-isopropylmalate dehydratase large subunit,9,0,0,0,0,0
+BSU28270,3-isopropylmalate dehydrogenase,9,0,0,0,0,0
+BSU28280,2-isopropylmalate synthase,9,0,0,0,0,0
+BSU28300,acetolactate synthase small subunit,9,0,8,0,0,0
+BSU28310,acetolactate synthase large subunit,9,0,8,0,0,0
+BSU28390,glutamate racemase,9,0,0,0,0,0
+BSU28630,phenylalanine--tRNA ligase beta subunit,9,0,0,0,0,0
+BSU28640,phenylalanine--tRNA ligase alpha subunit,9,0,0,0,0,0
+BSU28950,threonine--tRNA ligase 1,9,0,9,0,0,0
+BSU29010,S-adenosylmethionine decarboxylase proenzyme,9,0,0,0,0,0
+BSU29060,dephospho-CoA kinase,9,0,0,0,0,0
+BSU29120,malate dehydrogenase,9,0,0,8,0,0
+BSU29130,isocitrate dehydrogenase,9,0,0,8,0,0
+BSU29140,citrate synthase 2,9,0,0,0,0,0
+BSU29190,6-phosphofructokinase,9,0,3,0,0,0
+BSU29200,acetyl-CoA carboxylase carboxyltransferase subunit alpha,9,0,0,0,0,0
+BSU29210,acetyl-CoA carboxylase carboxyltransferase subunit beta,9,0,0,0,0,0
+BSU29440,argininosuccinate lyase,9,0,0,0,0,0
+BSU29450,argininosuccinate synthase,9,0,0,0,0,0
+BSU29620,histidinol-phosphatase,9,0,9,0,0,0
+BSU29670,tyrosine--tRNA ligase 1,9,0,9,0,0,0
+BSU29750,5-enolpyruvylshikimate-3-phosphate synthetase AroA,9,0,9,0,0,0
+BSU29790,UDP-N-acetylmuramate--L-alanine ligase,9,0,0,0,0,0
+BSU30320,leucine--tRNA ligase,9,0,0,0,0,0
+BSU30550,S-adenosylmethionine synthase,9,0,0,0,0,0
+BSU30670,S-ribosylhomocysteine lyase,9,0,0,0,0,0
+BSU30690,carbonic anhydrase YtiB,9,0,0,0,0,0
+BSU30740,manganese transport system membrane protein MntD,9,0,0,0,0,0
+BSU30750,manganese transport system membrane protein MntC,9,0,0,0,0,0
+BSU30760,manganese transport system ATP-binding protein MntB,9,0,0,0,0,0
+BSU30770,manganese-binding lipoprotein MntA,9,0,0,0,0,0
+BSU30780,o-succinylbenzoate synthase,9,0,0,0,0,0
+BSU30790,2-succinylbenzoate-CoA ligase,9,0,0,0,0,0
+BSU30800,1,9,0,0,0,0,0
+BSU30810,esterase,9,0,0,0,0,0
+BSU30820,2-succinyl-5-enolpyruvyl-6-hydroxy-3-cyclohexene-1-carboxylate synthase,9,0,0,0,0,0
+BSU31400,aminotransferase YugH,9,0,0,0,0,0
+BSU31960,dimodular nonribosomal peptide synthase,9,0,0,0,0,0
+BSU31970,isochorismatase,9,0,0,0,0,0
+BSU31980,2,9,0,0,0,0,0
+BSU31990,isochorismate synthase DhbC,9,0,0,0,1,0
+BSU32010,ferri-bacillibactin esterase BesA,9,0,0,0,0,0
+BSU32170,diaminopimelate epimerase,9,0,0,0,0,0
+BSU32240,homoserine kinase,9,0,9,0,0,0
+BSU32250,threonine synthase,9,0,9,0,0,0
+BSU32260,homoserine dehydrogenase,9,0,9,0,0,0
+BSU32690,cysteine desulfurase,9,0,0,0,0,0
+BSU32940,siderophore transport system ATP-binding protein YusV,9,0,0,0,0,0
+BSU33430,sulfite reductase [NADPH] hemoprotein beta-component,9,0,0,0,0,0
+BSU33440,sulfite reductase [NADPH] flavoprotein alpha-component,9,0,0,0,0,0
+BSU33630,protein-export membrane protein SecG,9,0,0,0,0,0
+BSU34860,histidine biosynthesis bifunctional protein HisIE,9,0,9,0,0,0
+BSU34870,imidazole glycerol phosphate synthase subunit HisF,9,0,9,0,0,0
+BSU34880,1-(5-phosphoribosyl)-5-[(5-phosphoribosylamino)methylideneamino] imidazole-4-carboxamide isomerase,9,0,9,0,0,0
+BSU34890,imidazole glycerol phosphate synthase subunit HisH,9,0,9,0,0,0
+BSU34900,imidazoleglycerol-phosphate dehydratase,9,0,9,0,0,0
+BSU34910,histidinol dehydrogenase,9,0,9,0,0,0
+BSU34920,ATP phosphoribosyltransferase,9,0,9,0,0,0
+BSU35300,protein translocase subunit SecA,9,0,0,0,0,0
+BSU35530,undecaprenyl-phosphate N-acetylglucosaminyl 1-phosphate transferase,9,0,0,0,0,0
+BSU35660,UDP-N-acetylglucosamine 2-epimerase,9,0,0,0,0,0
+BSU35670,UTP--glucose-1-phosphate uridylyltransferase,9,0,0,9,0,0
+BSU35700,teichoic acids export ATP-binding protein TagH,9,0,0,0,0,0
+BSU35710,teichoic acid translocation permease protein TagG,9,0,0,0,0,0
+BSU35720,CDP-glycerol:poly,9,0,0,0,0,0
+BSU35730,poly(glycerol-phosphate) alpha-glucosyltransferase,9,0,0,0,0,0
+BSU35740,glycerol-3-phosphate cytidylyltransferase,9,0,0,0,0,0
+BSU35750,N-acetylmannosaminyltransferase,9,0,0,0,0,0
+BSU35760,CDP-glycerol:glycerophosphate glycerophosphotransferase,9,0,0,0,0,0
+BSU35880,PGA biosynthesis protein CapA,9,0,0,0,0,0
+BSU36370,3-hydroxyacyl-[acyl-carrier-protein] dehydratase FabZ,9,0,0,0,0,0
+BSU36590,cardiolipin synthase,9,0,0,0,0,0
+BSU36640,urease subunit alpha,9,0,0,0,0,0
+BSU36650,urease subunit beta,9,0,0,0,0,0
+BSU36660,urease subunit gamma,9,0,0,0,0,0
+BSU36760,UDP-N-acetylglucosamine 1-carboxyvinyltransferase 1,9,0,0,0,0,0
+BSU36800,ATP synthase epsilon chain,9,0,6,0,0,0
+BSU36810,ATP synthase subunit beta,9,0,6,0,0,0
+BSU36820,ATP synthase gamma chain,9,0,6,0,0,0
+BSU36830,ATP synthase subunit alpha,9,0,6,0,0,0
+BSU36840,ATP synthase subunit delta,9,0,6,0,0,0
+BSU36850,ATP synthase subunit b,9,0,6,0,0,0
+BSU36860,ATP synthase subunit c,9,0,6,0,0,0
+BSU36870,ATP synthase subunit a,9,0,6,0,0,0
+BSU36900,serine hydroxymethyltransferase,9,0,0,8,0,0
+BSU36920,sugar phosphate isomerase YwlF,9,0,0,0,0,0
+BSU37110,transaldolase,9,0,9,0,0,0
+BSU37150,CTP synthase,9,0,0,0,0,0
+BSU37330,arginine--tRNA ligase,9,0,0,0,0,0
+BSU37490,agmatinase,9,0,0,0,0,0
+BSU37500,spermidine synthase,9,0,0,0,0,0
+BSU38140,quinol oxidase subunit 4,9,0,7,0,0,0
+BSU38150,quinol oxidase subunit 3,9,0,7,0,0,0
+BSU38160,quinol oxidase subunit 1,9,0,7,0,0,0
+BSU38170,quinol oxidase subunit 2,9,0,7,0,0,0
+BSU38270,iron uptake system component EfeM,9,0,0,0,0,0
+BSU38290,thiamine-phosphate synthase,9,0,0,0,0,0
+BSU38490,1,9,0,0,0,0,0
+BSU38500,D-alanine--poly(phosphoribitol) ligase subunit 1,9,0,0,0,0,0
+BSU38510,protein DltB,9,0,0,0,0,0
+BSU38520,D-alanine--poly(phosphoribitol) ligase subunit 2,9,0,0,0,0,0
+BSU38530,poly D-alanine transfer protein DltD,9,0,0,0,0,0
+BSU38540,oxidoreductase,9,0,0,0,0,0
+BSU40420,adenylosuccinate synthase,9,0,0,0,0,0
+BSU40550,manganese-dependent inorganic pyrophosphatase,9,0,0,0,0,0
