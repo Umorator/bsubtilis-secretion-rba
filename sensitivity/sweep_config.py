@@ -9,9 +9,8 @@ The two load-bearing RBA parameters under test:
    M_adp_c / M_p_c (products) inside <processingMap id="secretion"> in
    processes.xml. Nominal = 7.0 ATP per secreted residue.
 
-NOTE: the thesis text (Sec. 3.2.x) states 6 ATP/aa; the model uses 7.0.
-7.0 is used here as the nominal because it is what the model actually
-implements (and it sits inside the literature range of ~4-10 ATP/aa).
+The implemented nominal value of 7.0 ATP/aa is used consistently throughout
+this sensitivity analysis.
 
 Sweep grid: full 3x3 (each parameter at 0.5x / 1.0x / 1.5x of nominal).
 """
@@ -19,9 +18,8 @@ Sweep grid: full 3x3 (each parameter at 0.5x / 1.0x / 1.5x of nominal).
 import os
 
 # ---------------------------------------------------------------------------
-# Paths (relative to this file, so the pipeline works both in the workspace
-# copy and in the real project folder, as long as it sits at
-# <repo>/sensitivity/)
+# Paths resolve relative to this file, so the pipeline works from any checkout
+# location as long as it sits at <repo>/sensitivity/.
 # ---------------------------------------------------------------------------
 
 THIS_DIR = os.path.dirname(os.path.abspath(__file__))

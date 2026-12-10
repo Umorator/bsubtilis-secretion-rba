@@ -23,7 +23,7 @@ synthetic_proteins/outputs/sensitivity_sweep/<variant_id>/
           (Jaccard >= 0.5) and pyruvate kinase (BSU29180) stays LOW-only
   C11 T4: Epdh, Epta and EackA reaction fluxes increase HIGH vs LOW
 
-Outputs (in sensitivity_analysis/results/):
+Outputs (in sensitivity/results/):
   per_variant_claims.csv     variant x claim boolean matrix + key values
   robustness_table.csv       one row per claim: support n/N, failing variants
   rank_agreement.csv         Spearman rho of each variant's rankings vs nominal

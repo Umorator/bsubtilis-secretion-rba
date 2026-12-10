@@ -5,11 +5,11 @@ Date_download_proteome_annotation	N/A
 Date_of_model_update_to_v3_or_higher	2026-07-27 12:57:58.117505
 RBApy_version_model_update	3.0
 RBAML_version	2
-Model	TBD
-Organism/Tissue	TBD
-Taxon_ID	TBD
-Author(s)	TBD
-Copyright_holder	TBD
-License	TBD
+Model	Bacillus subtilis 168 WT with secretory machinery
+Organism/Tissue	Bacillus subtilis 168
+Taxon_ID	224308
+Author(s)	Anne Goelzer (INRAE); secretory-machinery modifications by Rafael Moran (HU Berlin)
+Copyright_holder	Copyright (c) 2019 Anne Goelzer (INRAE)
+License	cc-by-nc (https://creativecommons.org/licenses/by-nc/4.0/)
 Localised_Macromolecules	True
 Macromolecule_location_separator	_loc_

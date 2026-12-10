@@ -11,46 +11,47 @@ Full 3×3 grid → 9 parameter combinations. The nominal combination
 (`cap1x_atp1x`) is **not re-simulated**: the existing Chapter 3 outputs are
 ingested instead (`03_ingest_nominal.py`). Only 8 variants need new runs.
 
-> **Note on the ATP nominal.** The thesis text states 6 ATP/residue, but the
-> model implements 7.0 (all four species in the secretion processing map).
-> 7.0 is therefore the nominal here; the ±50 % sweep (3.5–10.5) brackets both
-> values and the literature range (~4–10 ATP/aa). Fix the thesis text to say
-> 7, or justify 6.
+> **Nominal ATP cost.** The implemented model uses **7.0 ATP per secreted
+> residue**. All scripts and outputs in this directory therefore use 7.0 as
+> the nominal value; the ±50 % sweep covers 3.5–10.5 ATP per residue.
 
 ## Files
 
 ```
-sensitivity_analysis/
+sensitivity/
   sweep_config.py        shared paths, grid, constants, AA maps
   01_make_variants.py    builds the 8 patched model copies (no solver needed)
-  02_run_sweep.py        runs the T1-T4 task battery on variant(s) (needs rbapy+gurobi)
+  02_run_sweep.py        runs the T1-T4 task battery on variant(s) (needs rba + Gurobi)
   03_ingest_nominal.py   converts existing Chapter 3 outputs -> nominal variant
   04_analyze_sweep.py    claims battery -> robustness table, tornado, detection freq.
-  bsu_pathway_map.csv    static BSU -> gene/pathway annotation (written by 03)
-  results/               analysis outputs (written by 04)
+  05_plot_claims_grid.py plots the per-claim robustness grid
+  bsu_pathway_map.csv    static BSU -> gene/pathway annotation
+  results/               analysis outputs
 ```
 
-All paths are relative to this folder: it works unchanged as long as it sits
-at `<Chapter_3_MetabolicEng>/sensitivity_analysis/` next to `RBA_approach/`
-and `synthetic_proteins/`.
+All paths resolve relative to the repository root and this folder, so the
+pipeline can be run unchanged from any checkout location.
 
 ## What is run per variant (mirrors the Chapter 3 scripts exactly)
 
 | Task | Design | Runs | Mirrors |
 |---|---|---|---|
-| T1 | 4 natural proteins × (NONE + 20 supplements), POI 0.01 | 84 | `simulate_POIs_cosine_similarity.py` |
-| T2 | poly-Lys control × (NONE + 20 supplements), POI 0 | 21 | `single_0_protein_aa_supplementation.py` |
-| T3 | 20 homopolypeptides × (NONE + 20 supplements), POI 0.01 | 420 | `amino_acid_supplementation_heatmaps.py` |
-| T4 | subtilisin + Asn, POI 0.01 (HIGH) and 0.001 (LOW), full outputs | 2 | `Pathway_changeFold_analysis.py` inputs |
+| T1 | 4 natural proteins × (NONE + 20 supplements), POI 0.01 | 84 | `src/07_natural_protein_simulations.py` |
+| T2 | poly-Lys control × (NONE + 20 supplements), POI 0 | 21 | `src/06_relative_benefit_control.py` |
+| T3 | 20 homopolypeptides × (NONE + 20 supplements), POI 0.01 | 420 | `src/02_homopolypeptide_supplementation_sweep.py` |
+| T4 | subtilisin + Asn, POI 0.01 (HIGH) and 0.001 (LOW), full outputs | 2 | Inputs to `src/09_pathway_changefold_analysis.py` |
 
 ≈ 527 RBA solves per variant, ~4 200 for the whole sweep.
 
-## How to run (on the machine with rbapy + gurobi)
+## How to run
 
-Use the same Python environment you used for the Chapter 3 scripts.
+Use the repository's `rba_gurobi` Conda environment and an activated Gurobi
+license.
+
+From the repository root:
 
 ```bash
-cd <Chapter_3_MetabolicEng>/sensitivity_analysis
+cd sensitivity
 
 # 1. create the 8 model variants (seconds, no solver)
 python 01_make_variants.py
@@ -84,7 +85,7 @@ Practical tips:
 - `--force` re-runs rows that already have results.
 - `--dry-run` prints the plan without solving.
 
-## Outputs (`sensitivity_analysis/results/`)
+## Outputs (`sensitivity/results/`)
 
 - **`robustness_table.csv`** — the table for the thesis: one row per claim,
   support n/9, and which variants fail it.
@@ -115,23 +116,9 @@ Epdh/Epta/EackA fluxes increase HIGH vs LOW (T4).
 
 All 11 reproduce exactly on the ingested nominal data.
 
-## Suggested thesis text (new short subsection, e.g. §3.2.8)
+## Interpreting the results
 
-> **Sensitivity of the secretion parameters.** Two model parameters were
-> set from literature estimates rather than fitted: the secretion capacity
-> (40 aa s⁻¹ per machinery unit) and the ATP cost of secretion
-> (7 ATP per residue). Both were varied independently by ±50 %
-> (3 × 3 grid, nine combinations) and the complete simulation battery of
-> Sections 3.2.1–3.2.6 was repeated for each combination. The qualitative
-> conclusions were robust: [X] of [11] pre-registered claims held in all
-> nine combinations, and [Y] held in at least [Z] (Table 3.X). Quantitative
-> outputs varied modestly (e.g. the Asn supplementation benefit ranged from
-> a to b %; Fig. 3.X), and protein rankings were preserved (median Spearman
-> ρ = r). Gene-level flux reallocations were detected stably: the PDH/PDH-
-> bypass proteins passed the dual threshold in [n]/9 combinations
-> (Table 3.Y). We therefore conclude that the results of this chapter depend
-> on the structure of the secretion allocation problem rather than on the
-> precise parameter values.
-
-Report the claims qualitatively (robust/not robust), the scalars
-quantitatively (tornado), and the gene lists as detection frequencies.
+Use `robustness_table.csv` and `per_variant_claims.csv` to assess claim-level
+robustness, `tornado_data.csv` for quantitative changes, and
+`detection_frequency_T4.csv` for the stability of protein-level
+classifications. The figures in `results/` summarize these outputs.

@@ -8,8 +8,8 @@ from _runtime import RUNTIME, DATA_DIR, OUTPUTS_DIR, _rp
 """
 10_threshold_sensitivity.py — robustness of the dual-threshold classification.
 
-Fills the chapter TODO: reclassifies proteins and pathways over a 3x3 grid of
-thresholds (flux fold change x proteome-fraction shift) using the SAME
+Reclassifies proteins and pathways over a 3x3 grid of thresholds
+(flux fold change x proteome-fraction shift) using the SAME
 growth-rate-normalised rule as 09_pathway_changefold_analysis.py, and reports
 min/max counts plus whether the six Table 3.1 proteins are recovered as
 'Both' (upregulated) under every threshold combination.
@@ -34,7 +34,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 
-# --- Grid (mirrors the chapter TODO) ----------------------------------------
+# --- Threshold grid ----------------------------------------------------------
 FC_GRID = [1.3, 1.5, 2.0]
 DELTA_GRID = [0.0025, 0.005, 0.01]          # fraction units = 0.25 / 0.5 / 1.0 pp
 
@@ -155,7 +155,7 @@ def main():
     fig.savefig(os.path.join(out_dir, "threshold_sensitivity.png"),
                 dpi=300, bbox_inches="tight")
 
-    # ---- console summary (numbers for the chapter TODO sentence) ------------
+    # ---- console summary of threshold-robustness ranges ---------------------
     print("=" * 72)
     print("THRESHOLD SENSITIVITY (protein level, growth-normalised flux FC)")
     print("=" * 72)

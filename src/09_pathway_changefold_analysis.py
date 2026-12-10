@@ -60,8 +60,8 @@ DELTA_THRESHOLD = 0.005
 # high load (bulk median raw flux FC ~0.59x). Dividing by the growth-rate
 # ratio removes this background (bulk median becomes ~1.0) and allows a
 # SYMMETRIC 1.5-fold criterion in both directions.
-# TODO: fill in the predicted growth rates from the two subtilisin simulations
-#       (same runs that produced the input CSVs), then rerun.
+# Predicted growth rates from the same two subtilisin simulations that
+# produced the input CSVs.
 MU_LOW  = 0.612   # growth rate at 0.001 mmol/gDW subtilisin + 10 mM Asn  (h^-1)
 MU_HIGH = 0.329   # growth rate at 0.01  mmol/gDW subtilisin + 10 mM Asn  (h^-1)
 if MU_LOW is None or MU_HIGH is None:

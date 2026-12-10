@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software, please cite it using these metadata and also cite
+  the upstream RBA model and software listed in the repository README.
+title: "Resource-based metabolic engineering of protein secretion in Bacillus subtilis"
+abstract: >-
+  Analysis code, models, results, and figures for a Resource Balance Analysis
+  study of heterologous protein secretion and amino-acid supplementation in
+  Bacillus subtilis 168. Code accompanying Rafael Moran's dissertation at
+  Humboldt-Universität zu Berlin, currently under examination.
+type: software
+authors:
+  - given-names: Rafael
+    family-names: Moran
+    affiliation: Humboldt-Universität zu Berlin
+repository-code: https://github.com/Umorator/bsubtilis-secretion-rba
+date-released: 2026-12-10
+license: MIT
+keywords:
+  - Bacillus subtilis
+  - Resource Balance Analysis
+  - protein secretion
+  - metabolic engineering
+  - proteome allocation

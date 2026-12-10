@@ -1,5 +1,14 @@
 # Resource-based metabolic engineering of protein secretion in *Bacillus subtilis*
 
+- **Author:** [Rafael Moran](https://github.com/Umorator)
+- **Affiliation:** Humboldt-Universität zu Berlin (HU Berlin)
+- **Year:** 2026
+- **Status:** Code accompanying the dissertation, **under examination**.
+
+> **Please cite:** this repository using `CITATION.cff` or GitHub's “Cite this
+> repository” button, together with the upstream RBA publications listed under
+> [Citation](#citation).
+
 Genome-scale **RBA (Resource Balance Analysis)** study of how heterologous
 protein secretion reshapes metabolism and proteome allocation in
 *B. subtilis* 168, and how amino-acid supplementation can relieve the
@@ -33,6 +42,9 @@ corresponding thesis chapter (Chapter 3).
 
 ```
 ├── README.md
+├── LICENSE                  # MIT license for original analysis code
+├── CITATION.cff             # machine-readable citation metadata
+├── THIRD_PARTY_NOTICES.md   # upstream model and data attribution/licenses
 ├── environment.yml          # conda environment (rba 3.0 + gurobipy + analysis stack)
 ├── figures/                 # the final chapter figures (Fig 0-8)
 ├── results/                 # key result tables behind the chapter numbers
@@ -69,19 +81,44 @@ corresponding thesis chapter (Chapter 3).
     ├── 02_run_sweep.py
     ├── 03_ingest_nominal.py
     ├── 04_analyze_sweep.py
+    ├── 05_plot_claims_grid.py
     └── README.md
 ```
 
-## Setup
+## Requirements and setup
+
+### Gurobi — required for simulations
+
+A working **Gurobi Optimizer installation and valid license** are required for
+every RBA solve. Installing the `gurobipy` Python package alone is not enough.
+Free licenses are available to eligible academic users through the
+[Gurobi academic program](https://www.gurobi.com/academia/academic-program-and-licenses/).
+Follow Gurobi's installation and license-activation instructions before running
+the simulation scripts.
+
+All RBA solves use `lp_solver="gurobi"` with `mu_min=0, mu_max=2.5` and
+`bissection_tol=1e-4`, matching the analysis pipeline.
+
+### Conda environment
+
+From the repository root:
 
 ```bash
 conda env create -f environment.yml
 conda activate rba_gurobi
 ```
 
-A **Gurobi license** is required (free academic licenses available). All RBA
-solves use `lp_solver="gurobi"` with `mu_min=0, mu_max=2.5`,
-`bissection_tol=1e-4`, matching the chapter pipeline.
+The environment pins Python 3.11 and `rba` 3.0 and installs the remaining
+analysis dependencies. No GPU is used. A desktop-class CPU is sufficient, but
+a minimum RAM requirement has not been benchmarked.
+
+### Runtime expectations
+
+The main rebuild requires hundreds of RBA solves and should be expected to take
+**several hours**, not minutes. The optional sensitivity sweep adds roughly
+4,200 solves and can take substantially longer. Individual scripts and their
+approximate costs are described below; generated models and outputs are cached
+under paths ignored by Git.
 
 ## Reproducing the chapter
 
@@ -95,7 +132,7 @@ solves use `lp_solver="gurobi"` with `mu_min=0, mu_max=2.5`,
 | Fig 3.6 — natural proteins (P42305, O31510, subtilisin E, proteome average) | `src/07_natural_protein_simulations.py` | `POIs_simulations_cosine_similarity/` |
 | Fig 3.7 — proteomaps at low / high subtilisin load | `src/run_rba_model.py` on the two `M_Subtilisin_BestSupp_ASN_*` models, then `src/supporting/export_proteomap.py` + `proteomap_bionicvis_tsv.py`; render at [bionic-vis](https://bionic-vis.biologie.uni-greifswald.de/) | model `outputs/` |
 | Fig 3.8 + 3.9, Table 3.1 — pathway & protein dual-threshold analysis | `src/08_flux_proteome_match.py` (KEGG mapping + flux bridge; needs internet for KEGG), then `src/09_pathway_changefold_analysis.py` | `pathway_changefold_analysis/` |
-| Chapter TODO — threshold robustness (3×3 grid) | `src/10_threshold_sensitivity.py` | `results/threshold_sensitivity/` |
+| Threshold robustness (3×3 grid) | `src/10_threshold_sensitivity.py` | `results/threshold_sensitivity/` |
 | Parameter robustness (±50 % capacity × ATP cost) | `sensitivity/` pipeline (see its README) | `sensitivity/results/` |
 
 **Run order for a full rebuild from scratch**
@@ -116,9 +153,16 @@ python src/09_pathway_changefold_analysis.py
 python src/10_threshold_sensitivity.py
 ```
 
-Typical runtimes on a desktop: scripts 01, 03, 04, 05, 08–10 take seconds to
-minutes; 02, 06, 07 run hundreds of RBA solves each (order of one to a few
-hours total).
+Scripts 01, 03, 04, 05 and 08–10 generally take seconds to minutes on a
+desktop; 02, 06 and 07 each perform many RBA solves. Run times depend strongly
+on the CPU and Gurobi configuration.
+
+For a quick installation check that uses the shipped results and does **not**
+require a solver license:
+
+```bash
+python src/10_threshold_sensitivity.py
+```
 
 ## Model facts a reader should know
 
@@ -136,7 +180,28 @@ hours total).
 
 ## Citation
 
-If you use this model or pipeline, please cite the thesis chapter and the
-original RBA model: Goelzer et al., *Metab. Eng.* 2015
-(doi:10.1016/j.ymben.2015.09.002), and the RBA software
-(rbapy / rbatools).
+If you use this repository, please cite the software and the upstream work:
+
+- **This repository:** Moran, R. (2026). *Resource-based metabolic engineering
+  of protein secretion in Bacillus subtilis* [Computer software]. Code
+  accompanying a dissertation under examination at Humboldt-Universität zu
+  Berlin. https://github.com/Umorator/bsubtilis-secretion-rba
+- **RBApy and the base model:** Bulović, A. et al. (2019). Automated generation
+  of bacterial resource allocation models. *Metabolic Engineering*, 55, 12–22.
+  [doi:10.1016/j.ymben.2019.06.001](https://doi.org/10.1016/j.ymben.2019.06.001).
+- **Original RBA model:** Goelzer, A. et al. (2015). Quantitative prediction of
+  genome-wide resource allocation in bacteria. *Metabolic Engineering*, 32,
+  232–243.
+  [doi:10.1016/j.ymben.2015.10.003](https://doi.org/10.1016/j.ymben.2015.10.003).
+
+Machine-readable metadata are provided in `CITATION.cff`. Once a release is
+archived on Zenodo, its DOI can be added here and to `CITATION.cff`.
+
+## License and third-party components
+
+The original analysis code is available under the [MIT License](LICENSE).
+The adapted base RBA model in `runtime/data/M_base/` remains under
+**CC BY-NC 4.0**, and the bundled UniProt data are under **CC BY 4.0**.
+These licenses must be retained when redistributing the relevant files. See
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for attribution, upstream
+sources, and the base-model license.

@@ -10,7 +10,7 @@ produces for every other variant:
   outputs/sensitivity_sweep/cap1x_atp1x/taskT3.csv   <- aa_supplementation/heatmap_POI_0_010000.csv
   outputs/sensitivity_sweep/cap1x_atp1x/taskT4/HIGH|LOW/  <- M_Subtilisin_BestSupp_ASN_POI0.01|0.001 outputs
 
-Also writes sensitivity_analysis/bsu_pathway_map.csv, the static
+Also writes sensitivity/bsu_pathway_map.csv, the static
 bsu -> (gene_name, definition, KEGG pathways) annotation used by
 04_analyze_sweep.py (gene annotation does not depend on the sweep
 parameters, so it is extracted once from the nominal run).

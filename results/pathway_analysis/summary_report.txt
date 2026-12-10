@@ -3,11 +3,11 @@
 # COMPREHENSIVE SUMMARY: PROTEOME + FLUX CHANGES (LOW 0.001 vs HIGH 0.01)
 ##########################################################################################
 
-✅ Saved: C:\Users\rafae\OneDrive\Documents\PhD_2026\Thesis\Chapter_3_MetabolicEng\synthetic_proteins\outputs\pathway_changefold_analysis\summary_pathways.csv
-✅ Saved: C:\Users\rafae\OneDrive\Documents\PhD_2026\Thesis\Chapter_3_MetabolicEng\synthetic_proteins\outputs\pathway_changefold_analysis\summary_proteins_with_flux.csv
-✅ Saved: C:\Users\rafae\OneDrive\Documents\PhD_2026\Thesis\Chapter_3_MetabolicEng\synthetic_proteins\outputs\pathway_changefold_analysis\summary_unique_low.csv (1 proteins)
-✅ Saved: C:\Users\rafae\OneDrive\Documents\PhD_2026\Thesis\Chapter_3_MetabolicEng\synthetic_proteins\outputs\pathway_changefold_analysis\summary_unique_high.csv (8 proteins)
-✅ Saved: C:\Users\rafae\OneDrive\Documents\PhD_2026\Thesis\Chapter_3_MetabolicEng\synthetic_proteins\outputs\pathway_changefold_analysis\summary_flux_movers.csv
+✅ Saved: runtime/outputs/pathway_changefold_analysis\summary_pathways.csv
+✅ Saved: runtime/outputs/pathway_changefold_analysis\summary_proteins_with_flux.csv
+✅ Saved: runtime/outputs/pathway_changefold_analysis\summary_unique_low.csv (1 proteins)
+✅ Saved: runtime/outputs/pathway_changefold_analysis\summary_unique_high.csv (8 proteins)
+✅ Saved: runtime/outputs/pathway_changefold_analysis\summary_flux_movers.csv
 
 ==========================================================================================
 1. OVERALL COUNTS
@@ -498,7 +498,7 @@ BSU22560   menaquinol-cytochrome c reductase iron-sulfur subu         0.0002
 ==========================================================================================
 7. PATHWAYS WITH FLUX-CLASSIFIED PROTEINS (from KEGG annotation)
 ==========================================================================================
-✅ Saved: C:\Users\rafae\OneDrive\Documents\PhD_2026\Thesis\Chapter_3_MetabolicEng\synthetic_proteins\outputs\pathway_changefold_analysis\summary_pathway_proteins.csv (494 rows)
+✅ Saved: runtime/outputs/pathway_changefold_analysis\summary_pathway_proteins.csv (494 rows)
 
 --- Metabolic pathways (86 proteins: 9 Both, 70 Flux FC only, 7 Δ Proteome only) ---
   BSU14610   dihydrolipoyl dehydrogenase                   Δ%=+5.3284  prot_FC=  2.09  flux_FC=   1.91x  [Both]
